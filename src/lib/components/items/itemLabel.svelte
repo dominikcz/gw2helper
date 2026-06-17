@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
+	import Item from '$lib/components/items/item.svelte';
 
 	interface Props {
 		id?: number;
@@ -15,6 +16,7 @@
 		linkTitle?: string;
 		linkCaption?: boolean;
 		crossed?: boolean;
+		showRarity?: boolean;
 		class?: string;
 	}
 
@@ -32,13 +34,14 @@
 		linkTitle,
 		linkCaption = false,
 		crossed = false,
+		showRarity = true,
 		class: className = ''
 	}: Props = $props();
 
-	const rarityClass = $derived(rarity ? `rarity-${rarity.toLowerCase()}` : '');
+	const rarityClass = $derived(showRarity && rarity ? `rarity-${rarity.toLowerCase()}` : '');
 	const label = $derived(name || (id != null ? `#${id}` : '?'));
-	const finalHref = $derived(href);
-	const resolvedHref = $derived(finalHref ? (finalHref.startsWith('http') ? finalHref : resolve(finalHref)) : undefined);
+	const resolvedHref = $derived(href ? (href.startsWith('http') ? href : resolve(href)) : undefined);
+	const iconItem = $derived({ id: id ?? 0, name, icon, rarity, count: showCount && countOnIcon ? count : 0 });
 
 	function formatCount(n: number): string {
 		if (n < 2000) return String(n);
@@ -47,26 +50,7 @@
 </script>
 
 <span class="item-label {className}">
-	<span class="icon-frame rarity {rarityClass}" style={`--item-icon-size: ${iconSize};`}>
-		{#if resolvedHref}
-			<a class="item-link" href={resolvedHref} target="_blank" rel="noopener noreferrer" title={linkTitle}>
-				{#if icon}
-					<img src={icon} alt={label} loading="lazy" decoding="async" fetchpriority="low" />
-				{:else}
-					<span class="icon-placeholder"></span>
-				{/if}
-			</a>
-		{:else}
-			{#if icon}
-				<img src={icon} alt={label} loading="lazy" decoding="async" fetchpriority="low" />
-			{:else}
-				<span class="icon-placeholder"></span>
-			{/if}
-		{/if}
-		{#if showCount && count > 1 && countOnIcon}
-			<span class="count-badge" aria-label={`count ${count}`}>{formatCount(count)}</span>
-		{/if}
-	</span>
+	<Item item={iconItem} href={resolvedHref} {iconSize} {showRarity} />
 	{#if resolvedHref && linkCaption}
 		<a class="caption-link" href={resolvedHref} target="_blank" rel="noopener noreferrer" title={linkTitle}>
 			<span class="caption {rarityClass}" class:crossed>
@@ -88,13 +72,6 @@
 		min-width: 0;
 	}
 
-	.item-link {
-		display: inline-flex;
-		align-items: center;
-		width: var(--item-icon-size);
-		height: var(--item-icon-size);
-	}
-
 	.caption-link {
 		color: inherit;
 		text-decoration: none;
@@ -103,38 +80,6 @@
 
 	.caption-link:hover {
 		text-decoration: underline;
-	}
-
-	.icon-frame {
-		width: var(--item-icon-size);
-		height: var(--item-icon-size);
-		outline-width: 0.1875em;
-		outline-style: solid;
-		position: relative;
-		flex: 0 0 auto;
-	}
-
-	.count-badge {
-		position: absolute;
-		top: 0;
-		right: 0;
-		padding: 0 0.2em;
-		font-size: 80%;
-		line-height: 1.2;
-		color: #fff;
-		background: rgba(0, 0, 0, 0.65);
-	}
-
-	img,
-	.icon-placeholder {
-		width: var(--item-icon-size);
-		height: var(--item-icon-size);
-		display: block;
-	}
-
-	.icon-placeholder {
-		display: inline-block;
-		background: rgba(255, 255, 255, 0.15);
 	}
 
 	.caption {

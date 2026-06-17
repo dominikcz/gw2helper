@@ -52,7 +52,7 @@
 		{#if ci > 0}<span class="acq-sep"> + </span>{/if}
 		<span class="acq-cost-entry">
 			<ItemLabel
-				class="neutral-label"
+				showRarity={false}
 				id={c.item_id}
 				name={(c.item_id ? itemInfo(c.item_id)?.name : null) ?? decodeHtmlEntities(c.item_name)}
 				icon={(c.item_id ? itemInfo(c.item_id)?.icon : null) ?? c.icon_url}

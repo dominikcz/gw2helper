@@ -89,7 +89,7 @@
 				<td class="ingredient-cell">
 					<div class="ingredient-main-line">
 						<ItemLabel
-							class="neutral-label"
+							showRarity={false}
 							id={row.id}
 							name={info?.name || `#${row.id}`}
 							icon={info?.icon}

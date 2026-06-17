@@ -46,3 +46,30 @@ export function itemTooltipRenderer(node: HTMLElement, id: string | number | nul
         },
     };
 }
+
+export function makeItemTooltipRenderer(fallbackItems?: Record<number, ItemTooltipData | null | undefined>) {
+    return (node: HTMLElement, id: string | number | null, params: unknown) => {
+        if (id == null || id === '') return false;
+
+        const itemId = Number(id);
+        if (!Number.isFinite(itemId) || itemId === 0) return false;
+
+        const item = api.itemsCache(itemId) ?? fallbackItems?.[itemId] ?? null;
+        if (!item) return false;
+        const rendererParams = toRendererParams(params);
+        const tooltipItem = {
+            ...item,
+            count: rendererParams.count ?? item.count,
+            detailsHref: rendererParams.detailsHref,
+        };
+        const component = mount(ItemTooltip as never, {
+            props: { item: tooltipItem },
+            target: node,
+        });
+
+        return {
+            update() { },
+            destroy() { unmount(component); },
+        };
+    };
+}

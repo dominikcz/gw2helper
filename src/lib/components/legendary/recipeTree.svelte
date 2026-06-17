@@ -159,7 +159,7 @@
 			<span class="tree-leaf" aria-hidden="true"></span>
 		{/if}
 		<ItemLabel
-			class="neutral-label"
+			showRarity={false}
 			id={node.id > 0 ? node.id : undefined}
 			name={node.id > 0 ? itemInfo(node.id)?.name : decodeHtmlEntities(node.name ?? '')}
 			icon={node.id > 0 ? itemInfo(node.id)?.icon : node.icon_url}

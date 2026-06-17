@@ -9,6 +9,8 @@
 	import type { RecipeTreeNode } from '$lib/legendary/calculator-types';
 	import RecipeTree from '$lib/components/legendary/recipeTree.svelte';
 	import IngredientsTable from '$lib/components/legendary/ingredientsTable.svelte';
+	import { autotooltip } from '$lib/actions/autotooltip';
+	import { makeItemTooltipRenderer } from '$lib/components/items/itemTooltipRenderer';
 
 	interface Props {
 		data: PageData;
@@ -59,6 +61,10 @@
 	function setDecision(id: number, decision: 'tp' | 'craft' | 'vendor') {
 		decisionOverrides.set(`${priceMode}:${id}`, decision);
 	}
+
+	const tooltipOptions = $derived({
+		customRenderers: { 'img.item': makeItemTooltipRenderer(resolvedDetails?.itemsById) }
+	});
 </script>
 
 <svelte:head>
@@ -69,6 +75,7 @@
 	<h1>{$_('legendary.legendary')}</h1>
 	<p>{$_('layout.no_token')}</p>
 {:else}
+	<div use:autotooltip={tooltipOptions}>
 	<p>
 		<a class="back-link" href={resolve('/legendary/')}>
 			<img src={asset('/assets/Game_menu_return_icon.png')} alt="" aria-hidden="true" />
@@ -79,7 +86,8 @@
 	<section class="legendary-hero grunge-border">
 		<img class="hero-art" src={asset('/assets/550px-Legendary_unlock_book.png')} alt="" aria-hidden="true" />
 		<ItemLabel
-			class="neutral-label hero-item"
+			class="hero-item"
+			showRarity={false}
 			id={resolvedDetails?.targetItemId || data.targetItemId}
 			name={resolvedDetails?.targetItem?.name || `${$_('legendary.legendary')} #${data.targetItemId}`}
 			icon={resolvedDetails?.targetItem?.icon}
@@ -137,6 +145,7 @@
 			{/snippet}
 		</Awaiter>
 	</section>
+	</div>
 {/if}
 
 <style lang="scss">
@@ -213,14 +222,6 @@
 		display: flex;
 		align-items: center;
 		gap: 0.5rem;
-	}
-
-	:global(.neutral-label .icon-frame) {
-		outline-color: #000;
-	}
-
-	:global(.neutral-label .caption) {
-		color: inherit;
 	}
 
 	:global(.decision) {
