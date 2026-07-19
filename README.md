@@ -29,6 +29,20 @@ Key functionality includes:
 
 As part of an ongoing improvement, we're transitioning the legendary weapon system to use data directly from the Guild Wars 2 Wiki. This approach provides more precise information about weapon recipes compared to what's available through the official API, which has limitations in its legendary item data coverage. The new implementation will maintain compatibility with existing UI components while using wiki-based data as the source for recipe information and BOM (Bill of Materials) structures. This change is being implemented in stages, starting with weapons and then expanding to other legendary item types (armor, back items, trinkets, runes, sigils, relics).
 
+### Running Wiki Data Scripts
+
+To process wiki data for Stage 1:
+
+1. **Run the parser script** (it will automatically fetch the wiki content):
+   ```bash
+   node scripts/parse-weapon-wiki.mjs
+   ```
+
+2. **Verify the output**:
+   ```bash
+   node scripts/demo-wiki-data.mjs
+   ```
+
 Data returned by API, as well as your API key, are cached in browser data. Default cache timeout is 15 minutes. You can, however, ignore that by providing parameter `ignore-cache=1` in browser's query string. There are more options like that described in the [Debugging section](#debugging).
 
 ### What is it not?

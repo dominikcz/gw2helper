@@ -1,6 +1,6 @@
 {
   "name": "gw2helper",
-  "version": "0.9.180",
+  "version": "0.9.181",
   "private": true,
   "type": "module",
   "scripts": {
@@ -62,8 +62,7 @@
   "dependencies": {
     "@sveltekit-i18n/parser-icu": "^1.0.8",
     "howler": "^2.2.4",
-    "idb-keyval": "^6.2.5",
-    "jsdom": "^29.1.1",
+    "idb-keyval": "^6.2.2",
     "sveltekit-i18n": "^2.4.2"
   },
   "overrides": {
