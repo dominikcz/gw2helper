@@ -76,6 +76,19 @@ export type CacheRecipe = {
 	acquisition?: ItemAcquisition | null;
 };
 
+// Wiki-based weapon recipe structure
+export type WikiWeaponRecipe = {
+	id: number;
+	name: string;
+	recipe: {
+		ingredients: Array<{
+			item_id: number;
+			count: number;
+			name: string;
+		}>;
+	};
+};
+
 export type PriceEntry = {
 	buys?: { unit_price: number };
 	sells?: { unit_price: number };

@@ -1,10 +1,22 @@
 import type { PageLoad } from './$types';
-import { EMPTY_LEGENDARIES_DATA } from '$lib/types/gw2-api';
+import { buildLegendariesData, loadLegendaryWeaponsFromWiki } from '$lib/services/api/domains/legendaries';
 
 export const load: PageLoad = async ({ fetch, parent }) => {
-	const { apiService } = await parent();
-	const key = apiService.getApiKey();
-	return {
-		legendaries: key ? apiService.legendaries() : EMPTY_LEGENDARIES_DATA,
-	};
+        const { apiService } = await parent();
+        const key = apiService.getApiKey();
+        
+        if (key) {
+                return {
+                        legendaries: apiService.legendaries(),
+                };
+        }
+        
+        // Fallback to wiki data if no API key
+        try {
+                const legendaries = await loadLegendaryWeaponsFromWiki();
+                return { legendaries };
+        } catch (error) {
+                console.error('Failed to load legendary weapons from wiki:', error);
+                return { legendaries: buildLegendariesData([]) };
+        }
 };

@@ -1,7 +1,7 @@
 export const ssr = false;
 
-import { asset } from '$app/paths';
 import type { PageLoad } from './$types';
+import { asset } from '$app/paths';
 import type { CharacterWithItems, ExpandedItem } from '$lib/types/gw2-api';
 import {
 	normalizeRecipeEntry,
@@ -51,26 +51,39 @@ function pickBestRecipeEntry(entries: unknown): unknown | null {
 async function loadLegendaryRecipePack(
 	fetchFn: (input: string) => Promise<Response>
 ): Promise<Map<number, CacheRecipe>> {
-	const packUrl = asset('/data/recipies/legendary-pack.json');
-	const res = await fetchFn(packUrl).catch(() => null);
+	// Try static data first (for development), then assets
+	const res = await fetchFn(asset('/data/legendary/weapons.json')).catch(() => null);
 	if (!res?.ok) return new Map<number, CacheRecipe>();
 
-	const rawPack: unknown = await res.json().catch(() => null);
-	if (!rawPack || typeof rawPack !== 'object') return new Map<number, CacheRecipe>();
+	const raw: unknown = await res.json().catch(() => null);
+	if (!raw || typeof raw !== 'object') return new Map<number, CacheRecipe>();
 
-	const pack = rawPack as LegendaryRecipePack;
-	const byId = pack.recipesByItemId;
-	if (!byId || typeof byId !== 'object') return new Map<number, CacheRecipe>();
+	const data = raw as { weapons: Array<{ id: number; ingredients?: unknown[] }> };
+	if (!data.weapons || !Array.isArray(data.weapons)) return new Map<number, CacheRecipe>();
 
 	const map = new Map<number, CacheRecipe>();
-	for (const [id, entry] of Object.entries(byId)) {
-		const itemId = Number(id);
-		if (!Number.isInteger(itemId) || itemId <= 0 || !entry) continue;
+	for (const weapon of data.weapons) {
+		const itemId = Number(weapon.id);
+		if (!Number.isInteger(itemId) || itemId <= 0) continue;
 
-		const picked = pickBestRecipeEntry(entry);
-		const source = picked ?? entry;
-		const normalized = normalizeRecipeEntry(source);
-		if (normalized) map.set(itemId, normalized);
+		const ingredients = Array.isArray(weapon.ingredients)
+			? weapon.ingredients.map((ing: unknown) => {
+					if (!ing || typeof ing !== 'object') return null;
+					const i = ing as Record<string, unknown>;
+					return {
+						item_id: Number(i.item_id) || null,
+						count: Number(i.count) || 1,
+						name: i.name ?? null
+					};
+			  })
+			: [];
+
+		map.set(itemId, {
+			source: 'wiki',
+			output_item_id: itemId,
+			output_item_count: weapon.output_count ?? 1,
+			ingredients
+		});
 	}
 
 	return map;

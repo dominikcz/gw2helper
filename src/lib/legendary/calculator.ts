@@ -3,6 +3,7 @@
  * No framework dependencies — safe to import in unit tests.
  */
 
+import { asset } from '$app/paths';
 import type {
 	RecipeTreeNode,
 	ItemSummary,
@@ -30,6 +31,87 @@ export type {
 	CalculatorContext,
 	LegendaryResult,
 };
+
+// ─── Data loading from wiki-based JSON files ─────────────────────────────────────
+
+export interface WeaponRecipe {
+	name: string;
+	id: number;
+	recipeId?: number | null;
+	output_count: number;
+	ingredients: { item_id: number; count: number; name: string }[];
+}
+
+export async function loadWikiWeaponRecipes(): Promise<Map<number, CacheRecipe>> {
+	const recipes = new Map<number, CacheRecipe>();
+	
+	try {
+		console.log('Loading wiki weapon recipes...');
+		
+		const response = await fetch(asset('/data/legendary/weapons.json'));
+		if (!response.ok) {
+			throw new Error(`Failed to load weapons.json: ${response.status}`);
+		}
+		
+		const data = await response.json() as { weapons: WeaponRecipe[] };
+		
+		for (const weapon of data.weapons) {
+			if (!weapon.id || weapon.id <= 0) continue;
+			
+			const cacheRecipe: CacheRecipe = {
+				source: 'wiki',
+				output_item_id: weapon.id,
+				recipe_id: weapon.recipeId !== undefined ? (weapon.recipeId as number | null) : null,
+				output_item_count: weapon.output_count || 1,
+				ingredients: (weapon.ingredients as CacheIngredient[]).map(ing => ({
+					item_id: ing.item_id,
+					count: ing.count,
+					name: ing.name ?? null
+				}))
+			};
+			
+			recipes.set(weapon.id, cacheRecipe);
+		}
+		
+		console.log(`Loaded ${recipes.size} weapon recipes from wiki data`);
+		return recipes;
+	} catch (error) {
+		console.error('Failed to load wiki weapon recipes:', error);
+		return recipes;
+	}
+}
+
+export interface ComponentData {
+	id: number | null;
+	name: string;
+	quantity: string;
+}
+
+export async function loadWikiComponents(): Promise<Map<number, ComponentData>> {
+	const components = new Map<number, ComponentData>();
+	
+	try {
+		console.log('Loading wiki components...');
+		
+		const response = await fetch(asset('/data/legendary/common.json'));
+		if (!response.ok) {
+			throw new Error(`Failed to load common.json: ${response.status}`);
+		}
+		
+		const data = await response.json() as { components: ComponentData[] };
+		
+		for (const comp of data.components) {
+			if (!comp.id || comp.id <= 0) continue;
+			components.set(comp.id, { id: comp.id, name: comp.name, quantity: comp.quantity });
+		}
+		
+		console.log(`Loaded ${components.size} components from wiki data`);
+		return components;
+	} catch (error) {
+		console.error('Failed to load wiki components:', error);
+		return components;
+	}
+}
 
 // ─── Low-level guards ─────────────────────────────────────────────────────────
 
@@ -96,19 +178,19 @@ export function normalizeRecipeEntry(entry: unknown): CacheRecipe | null {
 	const outputId = Number(raw.output_item_id);
 	if (!isFinitePositiveInt(outputId)) return null;
 
-	const ingredients: CacheIngredient[] = Array.isArray(raw.ingredients)
+	const ingredients: CacheIngredient[] = (Array.isArray(raw.ingredients)
 		? raw.ingredients
-				.map((ing: unknown) => {
-					if (!ing || typeof ing !== 'object') return null;
+				.map((ing) => {
+					if (!ing || typeof ing !== 'object') return undefined;
 					const i = ing as Record<string, unknown>;
 					const item_id = Number(i.item_id);
+					if (!Number.isFinite(item_id)) return undefined;
 					const count = Number(i.count);
-					if (!isFinitePositiveInt(item_id)) return null;
-					if (!Number.isFinite(count) || count <= 0) return null;
-					return { item_id, count, name: null };
+					if (!Number.isFinite(count) || count <= 0) return undefined;
+					return { item_id, count, name: i.name ?? null };
 				})
-				.filter((i): i is CacheIngredient => i !== null)
-		: [];
+				.filter((ing): ing is Exclude<CacheIngredient, undefined> => ing !== undefined)
+		: []) as CacheIngredient[];
 
 	const acquisition = normalizeAcquisition(raw.acquisition);
 	const entryId = Number(raw.id ?? -1);
@@ -564,3 +646,4 @@ export const mapToObj = (source: Map<number, number>): Record<number, number> =>
 	}
 	return out;
 };
+

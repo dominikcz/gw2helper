@@ -180,3 +180,12 @@ export function computeTreeMetrics(
 	visit(root, 'root');
 	return out;
 }
+
+/**
+ * Determines whether to use wiki-based data for a specific item type
+ */
+export function shouldUseWikiData(itemType: string): boolean {
+	// For now, we'll default to using API data
+	// In the future, this could be configured or determined by environment
+	return false;
+}
