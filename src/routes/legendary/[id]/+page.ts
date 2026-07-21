@@ -51,39 +51,83 @@ function pickBestRecipeEntry(entries: unknown): unknown | null {
 async function loadLegendaryRecipePack(
 	fetchFn: (input: string) => Promise<Response>
 ): Promise<Map<number, CacheRecipe>> {
-	// Try static data first (for development), then assets
-	const res = await fetchFn(asset('/data/legendary/weapons.json')).catch(() => null);
-	if (!res?.ok) return new Map<number, CacheRecipe>();
-
-	const raw: unknown = await res.json().catch(() => null);
-	if (!raw || typeof raw !== 'object') return new Map<number, CacheRecipe>();
-
-	const data = raw as { weapons: Array<{ id: number; ingredients?: unknown[] }> };
-	if (!data.weapons || !Array.isArray(data.weapons)) return new Map<number, CacheRecipe>();
-
 	const map = new Map<number, CacheRecipe>();
-	for (const weapon of data.weapons) {
-		const itemId = Number(weapon.id);
-		if (!Number.isInteger(itemId) || itemId <= 0) continue;
 
-		const ingredients = Array.isArray(weapon.ingredients)
-			? weapon.ingredients.map((ing: unknown) => {
-					if (!ing || typeof ing !== 'object') return null;
-					const i = ing as Record<string, unknown>;
-					return {
-						item_id: Number(i.item_id) || null,
-						count: Number(i.count) || 1,
-						name: i.name ?? null
-					};
-			  })
-			: [];
+	// Load from weapons.json (legendary weapons)
+	const res = await fetchFn(asset('/data/legendary/weapons.json')).catch(() => null);
+	if (res?.ok) {
+		const raw: unknown = await res.json().catch(() => null);
+		if (raw && typeof raw === 'object') {
+			const data = raw as { weapons: Array<{ id: number; ingredients?: unknown[]; output_count?: number; disciplines?: string }> };
+			if (data.weapons && Array.isArray(data.weapons)) {
+				for (const weapon of data.weapons) {
+					const itemId = Number(weapon.id);
+					if (!Number.isInteger(itemId) || itemId <= 0) continue;
 
-		map.set(itemId, {
-			source: 'wiki',
-			output_item_id: itemId,
-			output_item_count: weapon.output_count ?? 1,
-			ingredients
-		});
+					const ingredients: Array<{ item_id: number | null; count: number; name: string | null }> = [];
+					if (Array.isArray(weapon.ingredients)) {
+						for (const ing of weapon.ingredients) {
+							if (!ing || typeof ing !== 'object') continue;
+							const i = ing as Record<string, unknown>;
+							const ingId = Number(i.item_id) || null;
+							ingredients.push({
+								item_id: Number.isInteger(ingId ?? 0) ? (ingId as number) : null,
+								count: Number(i.count) || 1,
+								name: typeof i.name === 'string' ? i.name : null
+							});
+						}
+					}
+
+					map.set(itemId, {
+						source: 'wiki',
+						output_item_id: itemId,
+						recipe_id: null,
+						output_item_count: weapon.output_count ?? 1,
+						ingredients
+					});
+				}
+			}
+		}
+	}
+
+	// Load from common.json (common components with recipes)
+	const commonRes = await fetchFn(asset('/data/legendary/common.json')).catch(() => null);
+	if (commonRes?.ok) {
+		const raw: unknown = await commonRes.json().catch(() => null);
+		if (raw && typeof raw === 'object') {
+			const data = raw as { components?: Array<{ id: number; ingredients?: unknown[] }> };
+			if (data.components && Array.isArray(data.components)) {
+				for (const component of data.components) {
+					const itemId = Number(component.id);
+					if (!Number.isInteger(itemId) || itemId <= 0) continue;
+					if (map.has(itemId)) continue; // Skip if already loaded
+
+					if (Array.isArray(component.ingredients)) {
+						const ingredients: Array<{ item_id: number | null; count: number; name: string | null }> = [];
+						for (const ing of component.ingredients) {
+							if (!ing || typeof ing !== 'object') continue;
+							const i = ing as Record<string, unknown>;
+							const ingId = Number(i.item_id) || null;
+							ingredients.push({
+								item_id: Number.isInteger(ingId ?? 0) ? (ingId as number) : null,
+								count: Number(i.count) || 1,
+								name: typeof i.name === 'string' ? i.name : null
+							});
+						}
+
+						if (ingredients.length > 0) {
+							map.set(itemId, {
+								source: 'wiki',
+								output_item_id: itemId,
+								recipe_id: null,
+								output_item_count: 1,
+								ingredients
+							});
+						}
+					}
+				}
+			}
+		}
 	}
 
 	return map;

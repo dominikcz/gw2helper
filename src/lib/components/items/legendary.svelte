@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
 	import helperUtils from '$lib/utils/helper-utils';
 
 	interface Props {
@@ -19,7 +20,7 @@
 	data-autotooltip-id={item.id}
 	data-autotooltip-params={JSON.stringify({ detailsHref: `/legendary/${item.id}/` })}
 >
-	<a href={helperUtils.wikiLink(item.name)} target="_blank">
+	<a href={resolve(`/legendary/${item.id}/`)}>
 		<img alt={item.name} src={item.icon} class:locked={!item.count} loading="lazy" decoding="async" fetchpriority="low" />
 	</a>
 	{#if item.count && item.max_count > 1}<figcaption>{item.count}/{item.max_count}</figcaption>{/if}

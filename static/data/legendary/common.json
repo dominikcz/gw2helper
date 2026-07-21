@@ -1,718 +1,6085 @@
 {
-  "metadata": {
-    "generatedAt": "2026-07-19T09:39:24.802Z",
-    "description": "Component data for legendary weapons parsed from GW2 Wiki",
-    "componentsWithoutDetails": 0,
-    "totalComponents": 118
-  },
   "components": [
+    {
+      "id": 12128,
+      "name": "Omnomberry",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 12545,
+      "name": "Orrian Truffle",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 19621,
+      "name": "Gift of Metal",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19685,
+          "count": 250,
+          "name": "Orichalcum Ingot"
+        },
+        {
+          "item_id": 19684,
+          "count": 250,
+          "name": "Mithril Ingot"
+        },
+        {
+          "item_id": 19681,
+          "count": 250,
+          "name": "Darksteel Ingot"
+        },
+        {
+          "item_id": 19686,
+          "count": 250,
+          "name": "Platinum Ingot"
+        }
+      ]
+    },
+    {
+      "id": 19622,
+      "name": "Gift of Wood",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19714,
+          "count": 250,
+          "name": "Seasoned Wood Plank"
+        },
+        {
+          "item_id": 19711,
+          "count": 250,
+          "name": "Hard Wood Plank"
+        },
+        {
+          "item_id": 19709,
+          "count": 250,
+          "name": "Elder Wood Plank"
+        },
+        {
+          "item_id": 19712,
+          "count": 250,
+          "name": "Ancient Wood Plank"
+        }
+      ]
+    },
+    {
+      "id": 19623,
+      "name": "Gift of Energy",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24274,
+          "count": 250,
+          "name": "Pile of Radiant Dust"
+        },
+        {
+          "item_id": 24275,
+          "count": 250,
+          "name": "Pile of Luminous Dust"
+        },
+        {
+          "item_id": 24276,
+          "count": 250,
+          "name": "Pile of Incandescent Dust"
+        },
+        {
+          "item_id": 24277,
+          "count": 250,
+          "name": "Pile of Crystalline Dust"
+        }
+      ]
+    },
+    {
+      "id": 19624,
+      "name": "Gift of Ice",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19670,
+          "count": 1,
+          "name": "Gift of the Sanctuary"
+        },
+        {
+          "item_id": 19685,
+          "count": 250,
+          "name": "Orichalcum Ingot"
+        },
+        {
+          "item_id": 24320,
+          "count": 100,
+          "name": "Glacial Lodestone"
+        },
+        {
+          "item_id": 24340,
+          "count": 100,
+          "name": "Corrupted Lodestone"
+        }
+      ]
+    },
     {
       "id": 19625,
       "name": "Gift of Frostfang",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/044F250F27EF97CFC2BD4AC4E61E650EEA3E0E05/455806.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19621,
+          "count": 1,
+          "name": "Gift of Metal"
+        },
+        {
+          "item_id": 19624,
+          "count": 1,
+          "name": "Gift of Ice"
+        },
+        {
+          "item_id": 19676,
+          "count": 100,
+          "name": "Icy Runestone"
+        },
+        {
+          "item_id": 24555,
+          "count": 1,
+          "name": "Superior Sigil of Ice"
+        }
+      ]
     },
     {
       "id": 19626,
       "name": "Gift of Fortune",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19675,
+          "count": 77,
+          "name": "Mystic Clover"
+        },
+        {
+          "item_id": 19721,
+          "count": 250,
+          "name": "Glob of Ectoplasm"
+        },
+        {
+          "item_id": 19673,
+          "count": 1,
+          "name": "Gift of Magic"
+        },
+        {
+          "item_id": 19672,
+          "count": 1,
+          "name": "Gift of Might"
+        }
+      ]
+    },
+    {
+      "id": 19627,
+      "name": "Gift of Nature",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 12128,
+          "count": 250,
+          "name": "Omnomberry"
+        },
+        {
+          "item_id": 19667,
+          "count": 1,
+          "name": "Gift of Thorns"
+        },
+        {
+          "item_id": 19712,
+          "count": 250,
+          "name": "Ancient Wood Plank"
+        },
+        {
+          "item_id": 19737,
+          "count": 250,
+          "name": "Cured Hardened Leather Square"
+        }
+      ]
+    },
+    {
+      "id": 19628,
+      "name": "Unicorn Statue",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19667,
+          "count": 1,
+          "name": "Gift of Thorns"
+        },
+        {
+          "item_id": 19685,
+          "count": 250,
+          "name": "Orichalcum Ingot"
+        },
+        {
+          "item_id": 24512,
+          "count": 100,
+          "name": "Chrysocola Orb"
+        },
+        {
+          "item_id": 24522,
+          "count": 100,
+          "name": "Opal Orb"
+        }
+      ]
+    },
+    {
+      "id": 19629,
+      "name": "Gift of History",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19664,
+          "count": 1,
+          "name": "Gift of Ascalon"
+        },
+        {
+          "item_id": 19737,
+          "count": 250,
+          "name": "Cured Hardened Leather Square"
+        },
+        {
+          "item_id": 24277,
+          "count": 250,
+          "name": "Pile of Crystalline Dust"
+        },
+        {
+          "item_id": 24310,
+          "count": 100,
+          "name": "Onyx Lodestone"
+        }
+      ]
+    },
+    {
+      "id": 19630,
+      "name": "Gift of Music",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19665,
+          "count": 1,
+          "name": "Gift of the Nobleman"
+        },
+        {
+          "item_id": 19685,
+          "count": 250,
+          "name": "Orichalcum Ingot"
+        },
+        {
+          "item_id": 19746,
+          "count": 250,
+          "name": "Bolt of Gossamer"
+        },
+        {
+          "item_id": 24522,
+          "count": 100,
+          "name": "Opal Orb"
+        }
+      ]
+    },
+    {
+      "id": 19631,
+      "name": "Gift of Darkness",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19664,
+          "count": 1,
+          "name": "Gift of Ascalon"
+        },
+        {
+          "item_id": 19685,
+          "count": 250,
+          "name": "Orichalcum Ingot"
+        },
+        {
+          "item_id": 19737,
+          "count": 250,
+          "name": "Cured Hardened Leather Square"
+        },
+        {
+          "item_id": 24310,
+          "count": 100,
+          "name": "Onyx Lodestone"
+        }
+      ]
+    },
+    {
+      "id": 19632,
+      "name": "Gift of Light",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19664,
+          "count": 1,
+          "name": "Gift of Ascalon"
+        },
+        {
+          "item_id": 19685,
+          "count": 250,
+          "name": "Orichalcum Ingot"
+        },
+        {
+          "item_id": 19737,
+          "count": 250,
+          "name": "Cured Hardened Leather Square"
+        },
+        {
+          "item_id": 24305,
+          "count": 100,
+          "name": "Charged Lodestone"
+        }
+      ]
+    },
+    {
+      "id": 19633,
+      "name": "Vial of Quicksilver",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19666,
+          "count": 1,
+          "name": "Gift of the Forgeman"
+        },
+        {
+          "item_id": 19688,
+          "count": 250,
+          "name": "Steel Ingot"
+        },
+        {
+          "item_id": 24315,
+          "count": 150,
+          "name": "Molten Lodestone"
+        },
+        {
+          "item_id": 24502,
+          "count": 250,
+          "name": "Silver Doubloon"
+        }
+      ]
+    },
+    {
+      "id": 19634,
+      "name": "Vial of Liquid Flame",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 12544,
+          "count": 250,
+          "name": "Ghost Pepper"
+        },
+        {
+          "item_id": 19668,
+          "count": 1,
+          "name": "Gift of Baelfire"
+        },
+        {
+          "item_id": 24315,
+          "count": 100,
+          "name": "Molten Lodestone"
+        },
+        {
+          "item_id": 24325,
+          "count": 100,
+          "name": "Destroyer Lodestone"
+        }
+      ]
+    },
+    {
+      "id": 19635,
+      "name": "Gift of Entertainment",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19665,
+          "count": 1,
+          "name": "Gift of the Nobleman"
+        },
+        {
+          "item_id": 19685,
+          "count": 250,
+          "name": "Orichalcum Ingot"
+        },
+        {
+          "item_id": 19746,
+          "count": 250,
+          "name": "Bolt of Gossamer"
+        },
+        {
+          "item_id": 20000,
+          "count": 5,
+          "name": "Box o' Fun"
+        }
+      ]
+    },
+    {
+      "id": 19636,
+      "name": "Gift of Stealth",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 12545,
+          "count": 250,
+          "name": "Orrian Truffle"
+        },
+        {
+          "item_id": 19671,
+          "count": 1,
+          "name": "Gift of Knowledge"
+        },
+        {
+          "item_id": 19685,
+          "count": 250,
+          "name": "Orichalcum Ingot"
+        },
+        {
+          "item_id": 24310,
+          "count": 100,
+          "name": "Onyx Lodestone"
+        }
+      ]
+    },
+    {
+      "id": 19637,
+      "name": "Gift of Weather",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19671,
+          "count": 1,
+          "name": "Gift of Knowledge"
+        },
+        {
+          "item_id": 19685,
+          "count": 250,
+          "name": "Orichalcum Ingot"
+        },
+        {
+          "item_id": 19732,
+          "count": 250,
+          "name": "Hardened Leather Section"
+        },
+        {
+          "item_id": 24305,
+          "count": 100,
+          "name": "Charged Lodestone"
+        }
+      ]
+    },
+    {
+      "id": 19638,
+      "name": "Gift of Color",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19669,
+          "count": 1,
+          "name": "Gift of Zhaitan"
+        },
+        {
+          "item_id": 20323,
+          "count": 100,
+          "name": "Unidentified Dye"
+        },
+        {
+          "item_id": 24277,
+          "count": 250,
+          "name": "Pile of Crystalline Dust"
+        },
+        {
+          "item_id": 24522,
+          "count": 100,
+          "name": "Opal Orb"
+        }
+      ]
+    },
+    {
+      "id": 19639,
+      "name": "Gift of Lightning",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19664,
+          "count": 1,
+          "name": "Gift of Ascalon"
+        },
+        {
+          "item_id": 19685,
+          "count": 250,
+          "name": "Orichalcum Ingot"
+        },
+        {
+          "item_id": 19746,
+          "count": 250,
+          "name": "Bolt of Gossamer"
+        },
+        {
+          "item_id": 24305,
+          "count": 100,
+          "name": "Charged Lodestone"
+        }
+      ]
+    },
+    {
+      "id": 19640,
+      "name": "Wolf Statue",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19685,
+          "count": 250,
+          "name": "Orichalcum Ingot"
+        },
+        {
+          "item_id": 19737,
+          "count": 250,
+          "name": "Cured Hardened Leather Square"
+        },
+        {
+          "item_id": 19667,
+          "count": 1,
+          "name": "Gift of Thorns"
+        },
+        {
+          "item_id": 24357,
+          "count": 250,
+          "name": "Vicious Fang"
+        }
+      ]
+    },
+    {
+      "id": 19641,
+      "name": "Shark Statue",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19669,
+          "count": 1,
+          "name": "Gift of Zhaitan"
+        },
+        {
+          "item_id": 19685,
+          "count": 250,
+          "name": "Orichalcum Ingot"
+        },
+        {
+          "item_id": 24289,
+          "count": 250,
+          "name": "Armored Scale"
+        },
+        {
+          "item_id": 24295,
+          "count": 250,
+          "name": "Vial of Powerful Blood"
+        }
+      ]
+    },
+    {
+      "id": 19642,
+      "name": "Eel Statue",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19666,
+          "count": 1,
+          "name": "Gift of the Forgeman"
+        },
+        {
+          "item_id": 19685,
+          "count": 250,
+          "name": "Orichalcum Ingot"
+        },
+        {
+          "item_id": 19737,
+          "count": 250,
+          "name": "Cured Hardened Leather Square"
+        },
+        {
+          "item_id": 24289,
+          "count": 250,
+          "name": "Armored Scale"
+        }
+      ]
+    },
+    {
+      "id": 19643,
+      "name": "Gift of Water",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19670,
+          "count": 1,
+          "name": "Gift of the Sanctuary"
+        },
+        {
+          "item_id": 19685,
+          "count": 250,
+          "name": "Orichalcum Ingot"
+        },
+        {
+          "item_id": 24315,
+          "count": 100,
+          "name": "Molten Lodestone"
+        },
+        {
+          "item_id": 24320,
+          "count": 100,
+          "name": "Glacial Lodestone"
+        }
+      ]
     },
     {
       "id": 19644,
       "name": "Gift of Kudzu",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/DC0AC5E6785D5EF1FCBEB375B0FFDD08DEDAB562/455825.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19622,
+          "count": 1,
+          "name": "Gift of Wood"
+        },
+        {
+          "item_id": 19627,
+          "count": 1,
+          "name": "Gift of Nature"
+        },
+        {
+          "item_id": 19676,
+          "count": 100,
+          "name": "Icy Runestone"
+        },
+        {
+          "item_id": 24865,
+          "count": 1,
+          "name": "Superior Sigil of Celerity"
+        }
+      ]
     },
     {
       "id": 19645,
       "name": "Gift of Incinerator",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/780F16CEBCEC0BF6D1F672A3F921ADCCB5A323E3/455826.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19621,
+          "count": 1,
+          "name": "Gift of Metal"
+        },
+        {
+          "item_id": 19634,
+          "count": 1,
+          "name": "Vial of Liquid Flame"
+        },
+        {
+          "item_id": 19676,
+          "count": 100,
+          "name": "Icy Runestone"
+        },
+        {
+          "item_id": 24548,
+          "count": 1,
+          "name": "Superior Sigil of Fire"
+        }
+      ]
     },
     {
       "id": 19646,
       "name": "Gift of The Minstrel",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/BF420D11FEDEAF40629A6DB6F60F91A003F1C004/455827.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19623,
+          "count": 1,
+          "name": "Gift of Energy"
+        },
+        {
+          "item_id": 19630,
+          "count": 1,
+          "name": "Gift of Music"
+        },
+        {
+          "item_id": 19676,
+          "count": 100,
+          "name": "Icy Runestone"
+        },
+        {
+          "item_id": 24607,
+          "count": 1,
+          "name": "Superior Sigil of Energy"
+        }
+      ]
     },
     {
       "id": 19647,
       "name": "Gift of Sunrise",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/01D07FABAE26C0E5240892B00DA7AF90AB0EA022/455828.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19621,
+          "count": 1,
+          "name": "Gift of Metal"
+        },
+        {
+          "item_id": 19632,
+          "count": 1,
+          "name": "Gift of Light"
+        },
+        {
+          "item_id": 19676,
+          "count": 100,
+          "name": "Icy Runestone"
+        },
+        {
+          "item_id": 24562,
+          "count": 1,
+          "name": "Superior Sigil of Strength"
+        }
+      ]
     },
     {
       "id": 19648,
       "name": "Gift of Twilight",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/01D07FABAE26C0E5240892B00DA7AF90AB0EA022/455828.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19621,
+          "count": 1,
+          "name": "Gift of Metal"
+        },
+        {
+          "item_id": 19631,
+          "count": 1,
+          "name": "Gift of Darkness"
+        },
+        {
+          "item_id": 19676,
+          "count": 100,
+          "name": "Icy Runestone"
+        },
+        {
+          "item_id": 24570,
+          "count": 1,
+          "name": "Superior Sigil of Blood"
+        }
+      ]
     },
     {
       "id": 19649,
       "name": "Gift of The Juggernaut",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/A19029319070C374A6669539EB5C47E3E4E8AF44/455829.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19621,
+          "count": 1,
+          "name": "Gift of Metal"
+        },
+        {
+          "item_id": 19633,
+          "count": 1,
+          "name": "Vial of Quicksilver"
+        },
+        {
+          "item_id": 19676,
+          "count": 100,
+          "name": "Icy Runestone"
+        },
+        {
+          "item_id": 24584,
+          "count": 1,
+          "name": "Superior Sigil of Benevolence"
+        }
+      ]
     },
     {
       "id": 19650,
       "name": "Gift of The Moot",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/136D219FD6083A78CA06EB1F1D040BE6AC037BE3/455830.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19621,
+          "count": 1,
+          "name": "Gift of Metal"
+        },
+        {
+          "item_id": 19635,
+          "count": 1,
+          "name": "Gift of Entertainment"
+        },
+        {
+          "item_id": 19676,
+          "count": 100,
+          "name": "Icy Runestone"
+        },
+        {
+          "item_id": 24607,
+          "count": 1,
+          "name": "Superior Sigil of Energy"
+        }
+      ]
     },
     {
       "id": 19651,
       "name": "Gift of Quip",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/C4CE12E8D701F767F47113911EA80DBF78485C75/455831.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19622,
+          "count": 1,
+          "name": "Gift of Wood"
+        },
+        {
+          "item_id": 19635,
+          "count": 1,
+          "name": "Gift of Entertainment"
+        },
+        {
+          "item_id": 19676,
+          "count": 100,
+          "name": "Icy Runestone"
+        },
+        {
+          "item_id": 24592,
+          "count": 1,
+          "name": "Superior Sigil of Stamina"
+        }
+      ]
     },
     {
       "id": 19652,
       "name": "Gift of Meteorlogicus",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/969BCDF249650D93DE26E30A0411782861026267/455832.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19623,
+          "count": 1,
+          "name": "Gift of Energy"
+        },
+        {
+          "item_id": 19637,
+          "count": 1,
+          "name": "Gift of Weather"
+        },
+        {
+          "item_id": 19676,
+          "count": 100,
+          "name": "Icy Runestone"
+        },
+        {
+          "item_id": 24554,
+          "count": 1,
+          "name": "Superior Sigil of Air"
+        }
+      ]
     },
     {
       "id": 19653,
       "name": "Gift of The Flameseeker Prophecies",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/2CC3D8EBB4FB1B4BE0BA0AF65C082FC6C6A3DB1C/455833.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19621,
+          "count": 1,
+          "name": "Gift of Metal"
+        },
+        {
+          "item_id": 19629,
+          "count": 1,
+          "name": "Gift of History"
+        },
+        {
+          "item_id": 19676,
+          "count": 100,
+          "name": "Icy Runestone"
+        },
+        {
+          "item_id": 24601,
+          "count": 1,
+          "name": "Superior Sigil of Battle"
+        }
+      ]
     },
     {
       "id": 19654,
       "name": "Gift of The Bifrost",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/38C9C5C8F3725C196149C01FAD009C9707080B92/455834.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19623,
+          "count": 1,
+          "name": "Gift of Energy"
+        },
+        {
+          "item_id": 19638,
+          "count": 1,
+          "name": "Gift of Color"
+        },
+        {
+          "item_id": 19676,
+          "count": 100,
+          "name": "Icy Runestone"
+        },
+        {
+          "item_id": 24572,
+          "count": 1,
+          "name": "Superior Sigil of Nullification"
+        }
+      ]
     },
     {
       "id": 19655,
       "name": "Gift of Bolt",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/F13FE7EA3950E529C163EBE008F379287194B5B6/455835.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19621,
+          "count": 1,
+          "name": "Gift of Metal"
+        },
+        {
+          "item_id": 19639,
+          "count": 1,
+          "name": "Gift of Lightning"
+        },
+        {
+          "item_id": 19676,
+          "count": 100,
+          "name": "Icy Runestone"
+        },
+        {
+          "item_id": 24554,
+          "count": 1,
+          "name": "Superior Sigil of Air"
+        }
+      ]
     },
     {
       "id": 19656,
       "name": "Gift of Rodgort",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/BD08C20160BB5E2D9375A42D56D04D067E6F3515/455836.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19622,
+          "count": 1,
+          "name": "Gift of Wood"
+        },
+        {
+          "item_id": 19634,
+          "count": 1,
+          "name": "Vial of Liquid Flame"
+        },
+        {
+          "item_id": 19676,
+          "count": 100,
+          "name": "Icy Runestone"
+        },
+        {
+          "item_id": 24548,
+          "count": 1,
+          "name": "Superior Sigil of Fire"
+        }
+      ]
     },
     {
       "id": 19657,
       "name": "Gift of Kamohoali'i Kotaki",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/631E98DE7861920225511F250476D5341BD20CEE/455837.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19621,
+          "count": 1,
+          "name": "Gift of Metal"
+        },
+        {
+          "item_id": 19641,
+          "count": 1,
+          "name": "Shark Statue"
+        },
+        {
+          "item_id": 19676,
+          "count": 100,
+          "name": "Icy Runestone"
+        },
+        {
+          "item_id": 24612,
+          "count": 1,
+          "name": "Superior Sigil of Agony"
+        }
+      ]
     },
     {
       "id": 19658,
       "name": "Gift of Kraitkin",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/E27B5358FB714E78445F04AAFC32673578433899/455838.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19623,
+          "count": 1,
+          "name": "Gift of Energy"
+        },
+        {
+          "item_id": 19642,
+          "count": 1,
+          "name": "Eel Statue"
+        },
+        {
+          "item_id": 19676,
+          "count": 100,
+          "name": "Icy Runestone"
+        },
+        {
+          "item_id": 24632,
+          "count": 1,
+          "name": "Superior Sigil of Venom"
+        }
+      ]
     },
     {
       "id": 19659,
       "name": "Gift of Frenzy",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/6AC101F5EA0FD3459E404D2FE0FA0F3B942046DE/455839.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19622,
+          "count": 1,
+          "name": "Gift of Wood"
+        },
+        {
+          "item_id": 19643,
+          "count": 1,
+          "name": "Gift of Water"
+        },
+        {
+          "item_id": 19676,
+          "count": 100,
+          "name": "Icy Runestone"
+        },
+        {
+          "item_id": 24561,
+          "count": 1,
+          "name": "Superior Sigil of Rage"
+        }
+      ]
     },
     {
       "id": 19660,
       "name": "Gift of The Dreamer",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/5190BC2AC64FE8C2FF92C5F9606C3E0302CBB873/455840.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19622,
+          "count": 1,
+          "name": "Gift of Wood"
+        },
+        {
+          "item_id": 19628,
+          "count": 1,
+          "name": "Unicorn Statue"
+        },
+        {
+          "item_id": 19676,
+          "count": 100,
+          "name": "Icy Runestone"
+        },
+        {
+          "item_id": 24571,
+          "count": 1,
+          "name": "Superior Sigil of Purity"
+        }
+      ]
     },
     {
       "id": 19661,
       "name": "Gift of The Predator",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/27949D47E6F534574AAFE2D07BF20303729F94A5/455841.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19622,
+          "count": 1,
+          "name": "Gift of Wood"
+        },
+        {
+          "item_id": 19636,
+          "count": 1,
+          "name": "Gift of Stealth"
+        },
+        {
+          "item_id": 19676,
+          "count": 100,
+          "name": "Icy Runestone"
+        },
+        {
+          "item_id": 24615,
+          "count": 1,
+          "name": "Superior Sigil of Force"
+        }
+      ]
     },
     {
       "id": 19662,
       "name": "Gift of Howler",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/7E450749DC2EA72121C4D5DD4BEDB90AD5CD47B2/455842.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19622,
+          "count": 1,
+          "name": "Gift of Wood"
+        },
+        {
+          "item_id": 19640,
+          "count": 1,
+          "name": "Wolf Statue"
+        },
+        {
+          "item_id": 19676,
+          "count": 100,
+          "name": "Icy Runestone"
+        },
+        {
+          "item_id": 24618,
+          "count": 1,
+          "name": "Superior Sigil of Accuracy"
+        }
+      ]
+    },
+    {
+      "id": 19664,
+      "name": "Gift of Ascalon",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 19665,
+      "name": "Gift of the Nobleman",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 19667,
+      "name": "Gift of Thorns",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 19669,
+      "name": "Gift of Zhaitan",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 19670,
+      "name": "Gift of the Sanctuary",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 19671,
+      "name": "Gift of Knowledge",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 19672,
+      "name": "Gift of Might",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24357,
+          "count": 250,
+          "name": "Vicious Fang"
+        },
+        {
+          "item_id": 24289,
+          "count": 250,
+          "name": "Armored Scale"
+        },
+        {
+          "item_id": 24351,
+          "count": 250,
+          "name": "Vicious Claw"
+        },
+        {
+          "item_id": 24358,
+          "count": 250,
+          "name": "Ancient Bone"
+        }
+      ]
+    },
+    {
+      "id": 19673,
+      "name": "Gift of Magic",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24295,
+          "count": 250,
+          "name": "Vial of Powerful Blood"
+        },
+        {
+          "item_id": 24283,
+          "count": 250,
+          "name": "Powerful Venom Sac"
+        },
+        {
+          "item_id": 24300,
+          "count": 250,
+          "name": "Elaborate Totem"
+        },
+        {
+          "item_id": 24277,
+          "count": 250,
+          "name": "Pile of Crystalline Dust"
+        }
+      ]
     },
     {
       "id": 19674,
       "name": "Gift of Mastery",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/D4E560D3197437F0010DB4B6B2DBEA7D58E9DC27/455854.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 20797,
+          "count": 1,
+          "name": "Bloodstone Shard"
+        },
+        {
+          "item_id": 19925,
+          "count": 250,
+          "name": "Obsidian Shard"
+        },
+        {
+          "item_id": 19677,
+          "count": 1,
+          "name": "Gift of Exploration"
+        },
+        {
+          "item_id": 19678,
+          "count": 1,
+          "name": "Gift of Battle"
+        }
+      ]
     },
     {
-      "id": 20796,
-      "name": "Philosopher's Stone",
-      "rarity": "Basic",
-      "icon": "https://render.guildwars2.com/file/68FF9617BA1BE1AD58E83E4209AEF0FB58950702/434425.png"
+      "id": 19675,
+      "name": "Mystic Clover",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19925,
+          "count": 1,
+          "name": "Obsidian Shard"
+        },
+        {
+          "item_id": 19976,
+          "count": 1,
+          "name": "Mystic Coin"
+        },
+        {
+          "item_id": 19721,
+          "count": 1,
+          "name": "Glob of Ectoplasm"
+        },
+        {
+          "item_id": 20796,
+          "count": 6,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 19676,
+      "name": "Icy Runestone",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 19677,
+      "name": "Gift of Exploration",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 19678,
+      "name": "Gift of Battle",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 19681,
+      "name": "Darksteel Ingot",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19702,
+          "count": 2,
+          "name": "Platinum Ore"
+        },
+        {
+          "item_id": 19924,
+          "count": 1,
+          "name": "Lump of Primordium"
+        }
+      ]
+    },
+    {
+      "id": 19684,
+      "name": "Mithril Ingot",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19700,
+          "count": 2,
+          "name": "Mithril Ore"
+        }
+      ]
+    },
+    {
+      "id": 19685,
+      "name": "Orichalcum Ingot",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19701,
+          "count": 2,
+          "name": "Orichalcum Ore"
+        }
+      ]
+    },
+    {
+      "id": 19686,
+      "name": "Platinum Ingot",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19702,
+          "count": 2,
+          "name": "Platinum Ore"
+        }
+      ]
+    },
+    {
+      "id": 19709,
+      "name": "Elder Wood Plank",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19722,
+          "count": 3,
+          "name": "Elder Wood Log"
+        }
+      ]
+    },
+    {
+      "id": 19711,
+      "name": "Hard Wood Plank",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19724,
+          "count": 3,
+          "name": "Hard Wood Log"
+        }
+      ]
+    },
+    {
+      "id": 19712,
+      "name": "Ancient Wood Plank",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19725,
+          "count": 3,
+          "name": "Ancient Wood Log"
+        }
+      ]
+    },
+    {
+      "id": 19714,
+      "name": "Seasoned Wood Plank",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19727,
+          "count": 3,
+          "name": "Seasoned Wood Log"
+        }
+      ]
+    },
+    {
+      "id": 19721,
+      "name": "Glob of Ectoplasm",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 19732,
+      "name": "Hardened Leather Section",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19729,
+          "count": 250,
+          "name": "Thick Leather Section"
+        },
+        {
+          "item_id": 19732,
+          "count": 1,
+          "name": "Hardened Leather Section"
+        },
+        {
+          "item_id": 24277,
+          "count": 5,
+          "name": "Pile of Crystalline Dust"
+        },
+        {
+          "item_id": 20796,
+          "count": 5,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 19737,
+      "name": "Cured Hardened Leather Square",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19732,
+          "count": 3,
+          "name": "Hardened Leather Section"
+        }
+      ]
+    },
+    {
+      "id": 19746,
+      "name": "Bolt of Gossamer",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19745,
+          "count": 2,
+          "name": "Gossamer Scrap"
+        }
+      ]
+    },
+    {
+      "id": 19925,
+      "name": "Obsidian Shard",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19925,
+          "count": 1,
+          "name": "Obsidian Shard"
+        },
+        {
+          "item_id": 19976,
+          "count": 1,
+          "name": "Mystic Coin"
+        },
+        {
+          "item_id": 24335,
+          "count": 1,
+          "name": "Pile of Putrid Essence"
+        },
+        {
+          "item_id": 39090,
+          "count": 1,
+          "name": "Mini Risen Priest of Balthazar"
+        }
+      ]
+    },
+    {
+      "id": 20000,
+      "name": "Box o' Fun",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 20323,
+      "name": "Unidentified Dye",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 20797,
+      "name": "Bloodstone Shard",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 20852,
+      "name": "Eldritch Scroll",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 24274,
+      "name": "Pile of Radiant Dust",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24273,
+          "count": 250,
+          "name": "Pile of Shimmering Dust"
+        },
+        {
+          "item_id": 24274,
+          "count": 1,
+          "name": "Pile of Radiant Dust"
+        },
+        {
+          "item_id": 20799,
+          "count": 2,
+          "name": "Mystic Crystal"
+        },
+        {
+          "item_id": 20796,
+          "count": 2,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24275,
+      "name": "Pile of Luminous Dust",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24274,
+          "count": 250,
+          "name": "Pile of Radiant Dust"
+        },
+        {
+          "item_id": 24275,
+          "count": 1,
+          "name": "Pile of Luminous Dust"
+        },
+        {
+          "item_id": 20799,
+          "count": 3,
+          "name": "Mystic Crystal"
+        },
+        {
+          "item_id": 20796,
+          "count": 3,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24276,
+      "name": "Pile of Incandescent Dust",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24275,
+          "count": 250,
+          "name": "Pile of Luminous Dust"
+        },
+        {
+          "item_id": 24276,
+          "count": 1,
+          "name": "Pile of Incandescent Dust"
+        },
+        {
+          "item_id": 20799,
+          "count": 4,
+          "name": "Mystic Crystal"
+        },
+        {
+          "item_id": 20796,
+          "count": 4,
+          "name": "Philosopher's Stone"
+        }
+      ]
     },
     {
       "id": 24277,
       "name": "Pile of Crystalline Dust",
-      "rarity": "Rare",
-      "icon": "https://render.guildwars2.com/file/080D00670558CD9E580D5662030394B2206E92A6/434537.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24276,
+          "count": 250,
+          "name": "Pile of Incandescent Dust"
+        },
+        {
+          "item_id": 24277,
+          "count": 1,
+          "name": "Pile of Crystalline Dust"
+        },
+        {
+          "item_id": 20799,
+          "count": 5,
+          "name": "Mystic Crystal"
+        },
+        {
+          "item_id": 20796,
+          "count": 5,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24280,
+      "name": "Venom Sac",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24279,
+          "count": 50,
+          "name": "Small Venom Sac"
+        },
+        {
+          "item_id": 24280,
+          "count": 1,
+          "name": "Venom Sac"
+        },
+        {
+          "item_id": 24274,
+          "count": 5,
+          "name": "Pile of Radiant Dust"
+        },
+        {
+          "item_id": 20796,
+          "count": 2,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24281,
+      "name": "Full Venom Sac",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24280,
+          "count": 50,
+          "name": "Venom Sac"
+        },
+        {
+          "item_id": 24281,
+          "count": 1,
+          "name": "Full Venom Sac"
+        },
+        {
+          "item_id": 24275,
+          "count": 5,
+          "name": "Pile of Luminous Dust"
+        },
+        {
+          "item_id": 20796,
+          "count": 3,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24282,
+      "name": "Potent Venom Sac",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24281,
+          "count": 50,
+          "name": "Full Venom Sac"
+        },
+        {
+          "item_id": 24282,
+          "count": 1,
+          "name": "Potent Venom Sac"
+        },
+        {
+          "item_id": 24276,
+          "count": 5,
+          "name": "Pile of Incandescent Dust"
+        },
+        {
+          "item_id": 20796,
+          "count": 4,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24283,
+      "name": "Powerful Venom Sac",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24282,
+          "count": 50,
+          "name": "Potent Venom Sac"
+        },
+        {
+          "item_id": 24283,
+          "count": 1,
+          "name": "Powerful Venom Sac"
+        },
+        {
+          "item_id": 24277,
+          "count": 5,
+          "name": "Pile of Crystalline Dust"
+        },
+        {
+          "item_id": 20796,
+          "count": 5,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24286,
+      "name": "Scale",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24285,
+          "count": 50,
+          "name": "Small Scale"
+        },
+        {
+          "item_id": 24286,
+          "count": 1,
+          "name": "Scale"
+        },
+        {
+          "item_id": 24274,
+          "count": 5,
+          "name": "Pile of Radiant Dust"
+        },
+        {
+          "item_id": 20796,
+          "count": 2,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24287,
+      "name": "Smooth Scale",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24286,
+          "count": 50,
+          "name": "Scale"
+        },
+        {
+          "item_id": 24287,
+          "count": 1,
+          "name": "Smooth Scale"
+        },
+        {
+          "item_id": 24275,
+          "count": 5,
+          "name": "Pile of Luminous Dust"
+        },
+        {
+          "item_id": 20796,
+          "count": 3,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24288,
+      "name": "Large Scale",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24287,
+          "count": 50,
+          "name": "Smooth Scale"
+        },
+        {
+          "item_id": 24288,
+          "count": 1,
+          "name": "Large Scale"
+        },
+        {
+          "item_id": 24276,
+          "count": 5,
+          "name": "Pile of Incandescent Dust"
+        },
+        {
+          "item_id": 20796,
+          "count": 4,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24289,
+      "name": "Armored Scale",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24288,
+          "count": 50,
+          "name": "Large Scale"
+        },
+        {
+          "item_id": 24289,
+          "count": 1,
+          "name": "Armored Scale"
+        },
+        {
+          "item_id": 24277,
+          "count": 5,
+          "name": "Pile of Crystalline Dust"
+        },
+        {
+          "item_id": 20796,
+          "count": 5,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24292,
+      "name": "Vial of Blood",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24291,
+          "count": 50,
+          "name": "Vial of Thin Blood"
+        },
+        {
+          "item_id": 24292,
+          "count": 1,
+          "name": "Vial of Blood"
+        },
+        {
+          "item_id": 24274,
+          "count": 5,
+          "name": "Pile of Radiant Dust"
+        },
+        {
+          "item_id": 20796,
+          "count": 2,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24293,
+      "name": "Vial of Thick Blood",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24292,
+          "count": 50,
+          "name": "Vial of Blood"
+        },
+        {
+          "item_id": 24293,
+          "count": 1,
+          "name": "Vial of Thick Blood"
+        },
+        {
+          "item_id": 24275,
+          "count": 5,
+          "name": "Pile of Luminous Dust"
+        },
+        {
+          "item_id": 20796,
+          "count": 3,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24294,
+      "name": "Vial of Potent Blood",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24293,
+          "count": 50,
+          "name": "Vial of Thick Blood"
+        },
+        {
+          "item_id": 24294,
+          "count": 1,
+          "name": "Vial of Potent Blood"
+        },
+        {
+          "item_id": 24276,
+          "count": 5,
+          "name": "Pile of Incandescent Dust"
+        },
+        {
+          "item_id": 20796,
+          "count": 4,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24295,
+      "name": "Vial of Powerful Blood",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24294,
+          "count": 50,
+          "name": "Vial of Potent Blood"
+        },
+        {
+          "item_id": 24295,
+          "count": 1,
+          "name": "Vial of Powerful Blood"
+        },
+        {
+          "item_id": 24277,
+          "count": 5,
+          "name": "Pile of Crystalline Dust"
+        },
+        {
+          "item_id": 20796,
+          "count": 5,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24298,
+      "name": "Totem",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24297,
+          "count": 50,
+          "name": "Small Totem"
+        },
+        {
+          "item_id": 24298,
+          "count": 1,
+          "name": "Totem"
+        },
+        {
+          "item_id": 24274,
+          "count": 5,
+          "name": "Pile of Radiant Dust"
+        },
+        {
+          "item_id": 20796,
+          "count": 2,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24299,
+      "name": "Intricate Totem",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24363,
+          "count": 50,
+          "name": "Engraved Totem"
+        },
+        {
+          "item_id": 24299,
+          "count": 1,
+          "name": "Intricate Totem"
+        },
+        {
+          "item_id": 24276,
+          "count": 5,
+          "name": "Pile of Incandescent Dust"
+        },
+        {
+          "item_id": 20796,
+          "count": 4,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24300,
+      "name": "Elaborate Totem",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24299,
+          "count": 50,
+          "name": "Intricate Totem"
+        },
+        {
+          "item_id": 24300,
+          "count": 1,
+          "name": "Elaborate Totem"
+        },
+        {
+          "item_id": 24277,
+          "count": 5,
+          "name": "Pile of Crystalline Dust"
+        },
+        {
+          "item_id": 20796,
+          "count": 5,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24305,
+      "name": "Charged Lodestone",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24304,
+          "count": 2,
+          "name": "Charged Core"
+        },
+        {
+          "item_id": 19663,
+          "count": 1,
+          "name": "Bottle of Elonian Wine"
+        },
+        {
+          "item_id": 24277,
+          "count": 1,
+          "name": "Pile of Crystalline Dust"
+        },
+        {
+          "item_id": 20799,
+          "count": 1,
+          "name": "Mystic Crystal"
+        }
+      ]
+    },
+    {
+      "id": 24310,
+      "name": "Onyx Lodestone",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24309,
+          "count": 2,
+          "name": "Onyx Core"
+        },
+        {
+          "item_id": 19663,
+          "count": 1,
+          "name": "Bottle of Elonian Wine"
+        },
+        {
+          "item_id": 24277,
+          "count": 1,
+          "name": "Pile of Crystalline Dust"
+        },
+        {
+          "item_id": 20799,
+          "count": 1,
+          "name": "Mystic Crystal"
+        }
+      ]
+    },
+    {
+      "id": 24315,
+      "name": "Molten Lodestone",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24314,
+          "count": 2,
+          "name": "Molten Core"
+        },
+        {
+          "item_id": 19663,
+          "count": 1,
+          "name": "Bottle of Elonian Wine"
+        },
+        {
+          "item_id": 24277,
+          "count": 1,
+          "name": "Pile of Crystalline Dust"
+        },
+        {
+          "item_id": 20799,
+          "count": 1,
+          "name": "Mystic Crystal"
+        }
+      ]
+    },
+    {
+      "id": 24320,
+      "name": "Glacial Lodestone",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24319,
+          "count": 2,
+          "name": "Glacial Core"
+        },
+        {
+          "item_id": 19663,
+          "count": 1,
+          "name": "Bottle of Elonian Wine"
+        },
+        {
+          "item_id": 24277,
+          "count": 1,
+          "name": "Pile of Crystalline Dust"
+        },
+        {
+          "item_id": 20799,
+          "count": 1,
+          "name": "Mystic Crystal"
+        }
+      ]
+    },
+    {
+      "id": 24340,
+      "name": "Corrupted Lodestone",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24339,
+          "count": 2,
+          "name": "Corrupted Core"
+        },
+        {
+          "item_id": 19663,
+          "count": 1,
+          "name": "Bottle of Elonian Wine"
+        },
+        {
+          "item_id": 24277,
+          "count": 1,
+          "name": "Pile of Crystalline Dust"
+        },
+        {
+          "item_id": 20799,
+          "count": 1,
+          "name": "Mystic Crystal"
+        }
+      ]
+    },
+    {
+      "id": 24341,
+      "name": "Large Bone",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24345,
+          "count": 50,
+          "name": "Heavy Bone"
+        },
+        {
+          "item_id": 24341,
+          "count": 1,
+          "name": "Large Bone"
+        },
+        {
+          "item_id": 24276,
+          "count": 5,
+          "name": "Pile of Incandescent Dust"
+        },
+        {
+          "item_id": 20796,
+          "count": 4,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24344,
+      "name": "Bone",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24343,
+          "count": 50,
+          "name": "Bone Shard"
+        },
+        {
+          "item_id": 24344,
+          "count": 1,
+          "name": "Bone"
+        },
+        {
+          "item_id": 24274,
+          "count": 5,
+          "name": "Pile of Radiant Dust"
+        },
+        {
+          "item_id": 20796,
+          "count": 2,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24345,
+      "name": "Heavy Bone",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24344,
+          "count": 50,
+          "name": "Bone"
+        },
+        {
+          "item_id": 24345,
+          "count": 1,
+          "name": "Heavy Bone"
+        },
+        {
+          "item_id": 24275,
+          "count": 5,
+          "name": "Pile of Luminous Dust"
+        },
+        {
+          "item_id": 20796,
+          "count": 3,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24348,
+      "name": "Claw",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24347,
+          "count": 50,
+          "name": "Small Claw"
+        },
+        {
+          "item_id": 24348,
+          "count": 1,
+          "name": "Claw"
+        },
+        {
+          "item_id": 24274,
+          "count": 5,
+          "name": "Pile of Radiant Dust"
+        },
+        {
+          "item_id": 20796,
+          "count": 2,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24349,
+      "name": "Sharp Claw",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24348,
+          "count": 50,
+          "name": "Claw"
+        },
+        {
+          "item_id": 24349,
+          "count": 1,
+          "name": "Sharp Claw"
+        },
+        {
+          "item_id": 24275,
+          "count": 5,
+          "name": "Pile of Luminous Dust"
+        },
+        {
+          "item_id": 20796,
+          "count": 3,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24350,
+      "name": "Large Claw",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24349,
+          "count": 50,
+          "name": "Sharp Claw"
+        },
+        {
+          "item_id": 24350,
+          "count": 1,
+          "name": "Large Claw"
+        },
+        {
+          "item_id": 24276,
+          "count": 5,
+          "name": "Pile of Incandescent Dust"
+        },
+        {
+          "item_id": 20796,
+          "count": 4,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24351,
+      "name": "Vicious Claw",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24350,
+          "count": 50,
+          "name": "Large Claw"
+        },
+        {
+          "item_id": 24351,
+          "count": 1,
+          "name": "Vicious Claw"
+        },
+        {
+          "item_id": 24277,
+          "count": 5,
+          "name": "Pile of Crystalline Dust"
+        },
+        {
+          "item_id": 20796,
+          "count": 5,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24354,
+      "name": "Fang",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24353,
+          "count": 50,
+          "name": "Small Fang"
+        },
+        {
+          "item_id": 24354,
+          "count": 1,
+          "name": "Fang"
+        },
+        {
+          "item_id": 24274,
+          "count": 5,
+          "name": "Pile of Radiant Dust"
+        },
+        {
+          "item_id": 20796,
+          "count": 2,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24355,
+      "name": "Sharp Fang",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24354,
+          "count": 50,
+          "name": "Fang"
+        },
+        {
+          "item_id": 24355,
+          "count": 1,
+          "name": "Sharp Fang"
+        },
+        {
+          "item_id": 24275,
+          "count": 5,
+          "name": "Pile of Luminous Dust"
+        },
+        {
+          "item_id": 20796,
+          "count": 3,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24356,
+      "name": "Large Fang",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24355,
+          "count": 50,
+          "name": "Sharp Fang"
+        },
+        {
+          "item_id": 24356,
+          "count": 1,
+          "name": "Large Fang"
+        },
+        {
+          "item_id": 24276,
+          "count": 5,
+          "name": "Pile of Incandescent Dust"
+        },
+        {
+          "item_id": 20796,
+          "count": 4,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24357,
+      "name": "Vicious Fang",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24356,
+          "count": 50,
+          "name": "Large Fang"
+        },
+        {
+          "item_id": 24357,
+          "count": 1,
+          "name": "Vicious Fang"
+        },
+        {
+          "item_id": 24277,
+          "count": 5,
+          "name": "Pile of Crystalline Dust"
+        },
+        {
+          "item_id": 20796,
+          "count": 5,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24358,
+      "name": "Ancient Bone",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24341,
+          "count": 50,
+          "name": "Large Bone"
+        },
+        {
+          "item_id": 24358,
+          "count": 1,
+          "name": "Ancient Bone"
+        },
+        {
+          "item_id": 24277,
+          "count": 5,
+          "name": "Pile of Crystalline Dust"
+        },
+        {
+          "item_id": 20796,
+          "count": 5,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24363,
+      "name": "Engraved Totem",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24298,
+          "count": 50,
+          "name": "Totem"
+        },
+        {
+          "item_id": 24363,
+          "count": 1,
+          "name": "Engraved Totem"
+        },
+        {
+          "item_id": 24275,
+          "count": 5,
+          "name": "Pile of Luminous Dust"
+        },
+        {
+          "item_id": 20796,
+          "count": 3,
+          "name": "Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": 24522,
+      "name": "Opal Orb",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24276,
+          "count": 5,
+          "name": "Pile of Incandescent Dust"
+        },
+        {
+          "item_id": 24521,
+          "count": 2,
+          "name": "Opal Crystal"
+        }
+      ]
+    },
+    {
+      "id": 24548,
+      "name": "Superior Sigil of Fire",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 89271,
+          "count": 10,
+          "name": "Pile of Lucent Crystal"
+        },
+        {
+          "item_id": 24508,
+          "count": 5,
+          "name": "Ruby Orb"
+        },
+        {
+          "item_id": 19721,
+          "count": 10,
+          "name": "Glob of Ectoplasm"
+        },
+        {
+          "item_id": 89182,
+          "count": 2,
+          "name": "Symbol of Pain"
+        }
+      ]
+    },
+    {
+      "id": 24554,
+      "name": "Superior Sigil of Air",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 89271,
+          "count": 15,
+          "name": "Pile of Lucent Crystal"
+        },
+        {
+          "item_id": 24520,
+          "count": 5,
+          "name": "Beryl Orb"
+        },
+        {
+          "item_id": 89182,
+          "count": 1,
+          "name": "Symbol of Pain"
+        },
+        {
+          "item_id": 19721,
+          "count": 10,
+          "name": "Glob of Ectoplasm"
+        }
+      ]
+    },
+    {
+      "id": 24555,
+      "name": "Superior Sigil of Ice",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 89271,
+          "count": 5,
+          "name": "Pile of Lucent Crystal"
+        },
+        {
+          "item_id": 42010,
+          "count": 5,
+          "name": "Azurite Orb"
+        },
+        {
+          "item_id": 89098,
+          "count": 3,
+          "name": "Symbol of Control"
+        },
+        {
+          "item_id": 19721,
+          "count": 10,
+          "name": "Glob of Ectoplasm"
+        }
+      ]
+    },
+    {
+      "id": 24561,
+      "name": "Superior Sigil of Rage",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 89271,
+          "count": 10,
+          "name": "Pile of Lucent Crystal"
+        },
+        {
+          "item_id": 37906,
+          "count": 5,
+          "name": "Exquisite Passion Flower"
+        },
+        {
+          "item_id": 89141,
+          "count": 1,
+          "name": "Symbol of Enhancement"
+        },
+        {
+          "item_id": 19721,
+          "count": 10,
+          "name": "Glob of Ectoplasm"
+        }
+      ]
+    },
+    {
+      "id": 24562,
+      "name": "Superior Sigil of Strength",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 89271,
+          "count": 15,
+          "name": "Pile of Lucent Crystal"
+        },
+        {
+          "item_id": 24310,
+          "count": 2,
+          "name": "Onyx Lodestone"
+        },
+        {
+          "item_id": 19721,
+          "count": 10,
+          "name": "Glob of Ectoplasm"
+        },
+        {
+          "item_id": 89141,
+          "count": 1,
+          "name": "Symbol of Enhancement"
+        }
+      ]
+    },
+    {
+      "id": 24570,
+      "name": "Superior Sigil of Blood",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 89271,
+          "count": 10,
+          "name": "Pile of Lucent Crystal"
+        },
+        {
+          "item_id": 75322,
+          "count": 1,
+          "name": "Charged Thorn"
+        },
+        {
+          "item_id": 89098,
+          "count": 2,
+          "name": "Symbol of Control"
+        },
+        {
+          "item_id": 19721,
+          "count": 10,
+          "name": "Glob of Ectoplasm"
+        }
+      ]
+    },
+    {
+      "id": 24571,
+      "name": "Superior Sigil of Purity",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 89271,
+          "count": 15,
+          "name": "Pile of Lucent Crystal"
+        },
+        {
+          "item_id": 24512,
+          "count": 5,
+          "name": "Chrysocola Orb"
+        },
+        {
+          "item_id": 89098,
+          "count": 1,
+          "name": "Symbol of Control"
+        },
+        {
+          "item_id": 19721,
+          "count": 10,
+          "name": "Glob of Ectoplasm"
+        }
+      ]
+    },
+    {
+      "id": 24572,
+      "name": "Superior Sigil of Nullification",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 89271,
+          "count": 10,
+          "name": "Pile of Lucent Crystal"
+        },
+        {
+          "item_id": 24300,
+          "count": 10,
+          "name": "Elaborate Totem"
+        },
+        {
+          "item_id": 89098,
+          "count": 2,
+          "name": "Symbol of Control"
+        },
+        {
+          "item_id": 19721,
+          "count": 10,
+          "name": "Glob of Ectoplasm"
+        }
+      ]
+    },
+    {
+      "id": 24584,
+      "name": "Superior Sigil of Benevolence",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 89271,
+          "count": 10,
+          "name": "Pile of Lucent Crystal"
+        },
+        {
+          "item_id": 24330,
+          "count": 1,
+          "name": "Crystal Lodestone"
+        },
+        {
+          "item_id": 19721,
+          "count": 10,
+          "name": "Glob of Ectoplasm"
+        },
+        {
+          "item_id": 89141,
+          "count": 2,
+          "name": "Symbol of Enhancement"
+        }
+      ]
+    },
+    {
+      "id": 24592,
+      "name": "Superior Sigil of Stamina",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 89271,
+          "count": 5,
+          "name": "Pile of Lucent Crystal"
+        },
+        {
+          "item_id": 24351,
+          "count": 10,
+          "name": "Vicious Claw"
+        },
+        {
+          "item_id": 89098,
+          "count": 3,
+          "name": "Symbol of Control"
+        },
+        {
+          "item_id": 19721,
+          "count": 10,
+          "name": "Glob of Ectoplasm"
+        }
+      ]
+    },
+    {
+      "id": 24601,
+      "name": "Superior Sigil of Battle",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 89271,
+          "count": 5,
+          "name": "Pile of Lucent Crystal"
+        },
+        {
+          "item_id": 19746,
+          "count": 10,
+          "name": "Bolt of Gossamer"
+        },
+        {
+          "item_id": 89098,
+          "count": 3,
+          "name": "Symbol of Control"
+        },
+        {
+          "item_id": 19721,
+          "count": 10,
+          "name": "Glob of Ectoplasm"
+        }
+      ]
+    },
+    {
+      "id": 24607,
+      "name": "Superior Sigil of Energy",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 89271,
+          "count": 5,
+          "name": "Pile of Lucent Crystal"
+        },
+        {
+          "item_id": 83103,
+          "count": 100,
+          "name": "Eye of Kormir"
+        },
+        {
+          "item_id": 89098,
+          "count": 3,
+          "name": "Symbol of Control"
+        },
+        {
+          "item_id": 19721,
+          "count": 10,
+          "name": "Glob of Ectoplasm"
+        }
+      ]
+    },
+    {
+      "id": 24612,
+      "name": "Superior Sigil of Agony",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 89271,
+          "count": 10,
+          "name": "Pile of Lucent Crystal"
+        },
+        {
+          "item_id": 72436,
+          "count": 5,
+          "name": "Agate Orb"
+        },
+        {
+          "item_id": 89141,
+          "count": 2,
+          "name": "Symbol of Enhancement"
+        },
+        {
+          "item_id": 19721,
+          "count": 10,
+          "name": "Glob of Ectoplasm"
+        }
+      ]
+    },
+    {
+      "id": 24615,
+      "name": "Superior Sigil of Force",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 89271,
+          "count": 5,
+          "name": "Pile of Lucent Crystal"
+        },
+        {
+          "item_id": 24370,
+          "count": 5,
+          "name": "Giant Eye"
+        },
+        {
+          "item_id": 89141,
+          "count": 3,
+          "name": "Symbol of Enhancement"
+        },
+        {
+          "item_id": 19721,
+          "count": 10,
+          "name": "Glob of Ectoplasm"
+        }
+      ]
+    },
+    {
+      "id": 24618,
+      "name": "Superior Sigil of Accuracy",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 89271,
+          "count": 10,
+          "name": "Pile of Lucent Crystal"
+        },
+        {
+          "item_id": 70851,
+          "count": 1,
+          "name": "Charged Fossil"
+        },
+        {
+          "item_id": 89141,
+          "count": 2,
+          "name": "Symbol of Enhancement"
+        },
+        {
+          "item_id": 19721,
+          "count": 10,
+          "name": "Glob of Ectoplasm"
+        }
+      ]
+    },
+    {
+      "id": 24632,
+      "name": "Superior Sigil of Venom",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 89271,
+          "count": 15,
+          "name": "Pile of Lucent Crystal"
+        },
+        {
+          "item_id": 24515,
+          "count": 5,
+          "name": "Emerald Orb"
+        },
+        {
+          "item_id": 89141,
+          "count": 1,
+          "name": "Symbol of Enhancement"
+        },
+        {
+          "item_id": 19721,
+          "count": 10,
+          "name": "Glob of Ectoplasm"
+        }
+      ]
+    },
+    {
+      "id": 24865,
+      "name": "Superior Sigil of Celerity",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 89271,
+          "count": 5,
+          "name": "Pile of Lucent Crystal"
+        },
+        {
+          "item_id": 24335,
+          "count": 1,
+          "name": "Pile of Putrid Essence"
+        },
+        {
+          "item_id": 19721,
+          "count": 10,
+          "name": "Glob of Ectoplasm"
+        },
+        {
+          "item_id": 89098,
+          "count": 3,
+          "name": "Symbol of Control"
+        }
+      ]
     },
     {
       "id": 29166,
       "name": "Tooth of Frostfang",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/3D361A4B187B5747FED095C6D5431EB3E65B01FB/1200349.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 29167,
-      "name": "Spark",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/C90B71ED53030EB7422A9F59F17C492BC9E2DBE7/1202122.png"
+      "name": "Spark (weapon)",
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 29168,
       "name": "The Bard",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/251B42DA1EC4902BB2F50F7B671DEA921DC522A2/1202277.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 29169,
       "name": "Dawn",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/3FFD779A1401D250E6FBAABB1E544DF5FFB3C9DD/1202490.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 29170,
       "name": "The Colossus",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/15ED060C6B47716174FC6FB9A60118B5553EEB90/1202804.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 29171,
       "name": "Carcharias",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/51FF0303B8A85468B60BD2D431550CDE0A59B206/1202902.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 29172,
       "name": "Leaf of Kudzu",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/16E4FC0E74FB0174317E380021570AF92D3F1992/1200915.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 29173,
       "name": "The Energizer",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/4BD07B7E400564DBBF5060611400F2CA1FD874F1/1203189.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 29174,
       "name": "Chaos Gun",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/5B770B9432601D04CFD235E4712B52927EDF734B/1204293.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 29175,
       "name": "The Hunter",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/381F0719363580D4172E2A0BDEA978E1F0059D2A/1205943.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 29176,
       "name": "Storm",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/AF3EB0E29F4B25AC3F5BE2B7BA64ABC1A62EB30E/1206078.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 29177,
       "name": "The Chosen",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/488003DB422EC8A580EA4E16D22DF56B4E90F7CA/1206236.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 29178,
       "name": "The Lover",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/044C67CBFC9F5151BAFDE625349238DCD19FE248/1200924.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 29179,
-      "name": "Rage",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/A077090AC85279D351200F77267E060C326BF75B/1206366.png"
+      "name": "Rage (weapon)",
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 29180,
       "name": "The Legend",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/DA7AF6E3D970799A7847B3F10801FC1C1E98109E/1206503.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 29181,
       "name": "Zap",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/4C4FDD15CE97DFD1F13F0BA9B7740FB110F00675/1206760.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 29182,
       "name": "Rodgort's Flame",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/9640FF61723ECC0367B5CC041AC8C50F05C0EC64/1206986.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 29183,
-      "name": "Venom",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/6D2C107DA4507DE3F247D15B54794BD31C73532A/1207112.png"
+      "name": "Venom (weapon)",
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 29184,
       "name": "Howl",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/FF282CD37AD618457F6878356739587916E5BF17/1207245.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 29185,
       "name": "Dusk",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/6BE1D2BE3BAE4A9B08CF6EB1AFFFA4F20D7F9091/1202492.png"
+      "icon": "",
+      "ingredients": null
     },
     {
-      "id": 30703,
-      "name": "Sunrise",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/EFF16C4F19792627355DC294E6D7093F544921E7/456030.png"
+      "id": 45178,
+      "name": "Exotic Essence of Luck",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 45177,
+          "count": 2,
+          "name": "Rare Essence of Luck"
+        }
+      ]
     },
     {
-      "id": 30704,
-      "name": "Twilight",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/CE3AF0B7B9BB6244726779F5B6A930541BA6C15F/456031.png"
+      "id": 46683,
+      "name": "Crystalline Ingot",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 46682,
+          "count": 1,
+          "name": "Crystalline Ore"
+        },
+        {
+          "item_id": 76933,
+          "count": 1,
+          "name": "Fulgurite"
+        },
+        {
+          "item_id": 19721,
+          "count": 1,
+          "name": "Glob of Ectoplasm"
+        },
+        {
+          "item_id": 68063,
+          "count": 1,
+          "name": "Amalgamated Gemstone"
+        }
+      ]
+    },
+    {
+      "id": 46747,
+      "name": "Thermocatalytic Reagent",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 70528,
+      "name": "Gift of Glory",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 70698,
+      "name": "Gift of the Jungle",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 70797,
+      "name": "Gift of the Fleet",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 70801,
+      "name": "Gift of Claws",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24351,
+          "count": 100,
+          "name": "Vicious Claw"
+        },
+        {
+          "item_id": 24350,
+          "count": 250,
+          "name": "Large Claw"
+        },
+        {
+          "item_id": 24349,
+          "count": 50,
+          "name": "Sharp Claw"
+        },
+        {
+          "item_id": 24348,
+          "count": 50,
+          "name": "Claw"
+        }
+      ]
+    },
+    {
+      "id": 70867,
+      "name": "Gift of Condensed Might",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 70801,
+          "count": 1,
+          "name": "Gift of Claws"
+        },
+        {
+          "item_id": 75299,
+          "count": 1,
+          "name": "Gift of Scales"
+        },
+        {
+          "item_id": 71123,
+          "count": 1,
+          "name": "Gift of Bones"
+        },
+        {
+          "item_id": 75744,
+          "count": 1,
+          "name": "Gift of Fangs"
+        }
+      ]
+    },
+    {
+      "id": 71008,
+      "name": "Gift of War",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 71123,
+      "name": "Gift of Bones",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24358,
+          "count": 100,
+          "name": "Ancient Bone"
+        },
+        {
+          "item_id": 24341,
+          "count": 250,
+          "name": "Large Bone"
+        },
+        {
+          "item_id": 24345,
+          "count": 50,
+          "name": "Heavy Bone"
+        },
+        {
+          "item_id": 24344,
+          "count": 50,
+          "name": "Bone"
+        }
+      ]
+    },
+    {
+      "id": 71173,
+      "name": "Gift of the Raven Spirit",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 71311,
+      "name": "Gift of Gliding",
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 71426,
       "name": "The Mechanism",
-      "rarity": "Ascended",
-      "icon": "https://render.guildwars2.com/file/C6C697BAF9D1092F5626CE39016DB0CCA19169C2/1200331.png"
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 71655,
+      "name": "Gift of Blood",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24295,
+          "count": 100,
+          "name": "Vial of Powerful Blood"
+        },
+        {
+          "item_id": 24294,
+          "count": 250,
+          "name": "Vial of Potent Blood"
+        },
+        {
+          "item_id": 24293,
+          "count": 50,
+          "name": "Vial of Thick Blood"
+        },
+        {
+          "item_id": 24292,
+          "count": 50,
+          "name": "Vial of Blood"
+        }
+      ]
+    },
+    {
+      "id": 71787,
+      "name": "Gift of Venom",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24283,
+          "count": 100,
+          "name": "Powerful Venom Sac"
+        },
+        {
+          "item_id": 24282,
+          "count": 250,
+          "name": "Potent Venom Sac"
+        },
+        {
+          "item_id": 24281,
+          "count": 50,
+          "name": "Full Venom Sac"
+        },
+        {
+          "item_id": 24280,
+          "count": 50,
+          "name": "Venom Sac"
+        }
+      ]
     },
     {
       "id": 71820,
       "name": "Mystic Tribute",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 76530,
+          "count": 2,
+          "name": "Gift of Condensed Magic"
+        },
+        {
+          "item_id": 70867,
+          "count": 2,
+          "name": "Gift of Condensed Might"
+        },
+        {
+          "item_id": 19675,
+          "count": 77,
+          "name": "Mystic Clover"
+        },
+        {
+          "item_id": 19976,
+          "count": 250,
+          "name": "Mystic Coin"
+        }
+      ]
+    },
+    {
+      "id": 71943,
+      "name": "Gift of Tarir",
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 71972,
       "name": "Gift of Astralaria",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/044F250F27EF97CFC2BD4AC4E61E650EEA3E0E05/455806.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        },
+        {
+          "item_id": 19676,
+          "count": 100,
+          "name": "Icy Runestone"
+        },
+        {
+          "item_id": 72083,
+          "count": 1,
+          "name": "Gift of the Cosmos"
+        },
+        {
+          "item_id": 19621,
+          "count": 1,
+          "name": "Gift of Metal"
+        }
+      ]
+    },
+    {
+      "id": 72083,
+      "name": "Gift of the Cosmos",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 72964,
+      "name": "Gift of Insights",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 73469,
+          "count": 1,
+          "name": "Gift of the Itzel"
+        },
+        {
+          "item_id": 76767,
+          "count": 1,
+          "name": "Gift of the Nuhoch"
+        },
+        {
+          "item_id": 76636,
+          "count": 1,
+          "name": "Gift of the Exalted"
+        },
+        {
+          "item_id": 71311,
+          "count": 1,
+          "name": "Gift of Gliding"
+        }
+      ]
+    },
+    {
+      "id": 73137,
+      "name": "Cube of Stabilized Dark Energy",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 71994,
+          "count": 1,
+          "name": "Ball of Dark Energy"
+        },
+        {
+          "item_id": 73248,
+          "count": 75,
+          "name": "Stabilizing Matrix"
+        }
+      ]
+    },
+    {
+      "id": 73196,
+      "name": "Gift of Dust",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24277,
+          "count": 100,
+          "name": "Pile of Crystalline Dust"
+        },
+        {
+          "item_id": 24276,
+          "count": 250,
+          "name": "Pile of Incandescent Dust"
+        },
+        {
+          "item_id": 24275,
+          "count": 50,
+          "name": "Pile of Luminous Dust"
+        },
+        {
+          "item_id": 24274,
+          "count": 50,
+          "name": "Pile of Radiant Dust"
+        }
+      ]
+    },
+    {
+      "id": 73236,
+      "name": "Gift of Totems",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24300,
+          "count": 100,
+          "name": "Elaborate Totem"
+        },
+        {
+          "item_id": 24299,
+          "count": 250,
+          "name": "Intricate Totem"
+        },
+        {
+          "item_id": 24363,
+          "count": 50,
+          "name": "Engraved Totem"
+        },
+        {
+          "item_id": 24298,
+          "count": 50,
+          "name": "Totem"
+        }
+      ]
     },
     {
       "id": 73239,
       "name": "Gift of Maguuma Mastery",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/B0051EB5FF730C9EF7C2A3781D3F9B732D4D1A55/455857.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 74927,
+          "count": 1,
+          "name": "Gift of Maguuma"
+        },
+        {
+          "item_id": 72964,
+          "count": 1,
+          "name": "Gift of Insights"
+        },
+        {
+          "item_id": 20797,
+          "count": 1,
+          "name": "Bloodstone Shard"
+        },
+        {
+          "item_id": 46683,
+          "count": 250,
+          "name": "Crystalline Ingot"
+        }
+      ]
+    },
+    {
+      "id": 73469,
+      "name": "Gift of the Itzel",
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 74068,
       "name": "The Raven Staff",
-      "rarity": "Ascended",
-      "icon": "https://render.guildwars2.com/file/ABBCE10A62C94F9DA832377DE7D063615E44176C/1206519.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 74300,
       "name": "Gift of Nevermore",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/38C9C5C8F3725C196149C01FAD009C9707080B92/455834.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        },
+        {
+          "item_id": 19676,
+          "count": 100,
+          "name": "Icy Runestone"
+        },
+        {
+          "item_id": 71173,
+          "count": 1,
+          "name": "Gift of the Raven Spirit"
+        },
+        {
+          "item_id": 19623,
+          "count": 1,
+          "name": "Gift of Energy"
+        }
+      ]
+    },
+    {
+      "id": 74528,
+      "name": "Gift of the Chak",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 74927,
+      "name": "Gift of Maguuma",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 70797,
+          "count": 1,
+          "name": "Gift of the Fleet"
+        },
+        {
+          "item_id": 71943,
+          "count": 1,
+          "name": "Gift of Tarir"
+        },
+        {
+          "item_id": 74528,
+          "count": 1,
+          "name": "Gift of the Chak"
+        },
+        {
+          "item_id": 70698,
+          "count": 1,
+          "name": "Gift of the Jungle"
+        }
+      ]
+    },
+    {
+      "id": 75299,
+      "name": "Gift of Scales",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24289,
+          "count": 100,
+          "name": "Armored Scale"
+        },
+        {
+          "item_id": 24288,
+          "count": 250,
+          "name": "Large Scale"
+        },
+        {
+          "item_id": 24287,
+          "count": 50,
+          "name": "Smooth Scale"
+        },
+        {
+          "item_id": 24286,
+          "count": 50,
+          "name": "Scale"
+        }
+      ]
+    },
+    {
+      "id": 75744,
+      "name": "Gift of Fangs",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 24357,
+          "count": 100,
+          "name": "Vicious Fang"
+        },
+        {
+          "item_id": 24356,
+          "count": 250,
+          "name": "Large Fang"
+        },
+        {
+          "item_id": 24355,
+          "count": 50,
+          "name": "Sharp Fang"
+        },
+        {
+          "item_id": 24354,
+          "count": 50,
+          "name": "Fang"
+        }
+      ]
     },
     {
       "id": 76399,
       "name": "Prototype",
-      "rarity": "Ascended",
-      "icon": "https://render.guildwars2.com/file/A1F4414914050FFF403603AF9CC1131E5DF4600E/1204305.png"
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 76427,
+      "name": "Gift of the Mists",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19678,
+          "count": 1,
+          "name": "Gift of Battle"
+        },
+        {
+          "item_id": 70528,
+          "count": 1,
+          "name": "Gift of Glory"
+        },
+        {
+          "item_id": 71008,
+          "count": 1,
+          "name": "Gift of War"
+        },
+        {
+          "item_id": 73137,
+          "count": 1,
+          "name": "Cube of Stabilized Dark Energy"
+        }
+      ]
+    },
+    {
+      "id": 76442,
+      "name": "Gift of the Catalyst",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 76530,
+      "name": "Gift of Condensed Magic",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 71655,
+          "count": 1,
+          "name": "Gift of Blood"
+        },
+        {
+          "item_id": 71787,
+          "count": 1,
+          "name": "Gift of Venom"
+        },
+        {
+          "item_id": 73236,
+          "count": 1,
+          "name": "Gift of Totems"
+        },
+        {
+          "item_id": 73196,
+          "count": 1,
+          "name": "Gift of Dust"
+        }
+      ]
+    },
+    {
+      "id": 76636,
+      "name": "Gift of the Exalted",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 76767,
+      "name": "Gift of the Nuhoch",
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 77086,
       "name": "Gift of HOPE",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/C4CE12E8D701F767F47113911EA80DBF78485C75/455831.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        },
+        {
+          "item_id": 19676,
+          "count": 100,
+          "name": "Icy Runestone"
+        },
+        {
+          "item_id": 76442,
+          "count": 1,
+          "name": "Gift of the Catalyst"
+        },
+        {
+          "item_id": 19622,
+          "count": 1,
+          "name": "Gift of Wood"
+        }
+      ]
+    },
+    {
+      "id": 78344,
+      "name": "Gift of Family",
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 78425,
       "name": "Tigris",
-      "rarity": "Ascended",
-      "icon": "https://render.guildwars2.com/file/F516F0D265E291979E61DEC7C2E4433EB0580DF4/1423763.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 78627,
       "name": "Gift of Chuka and Champawat",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/D43A06A81206563FFB225B070507EDC50EDE1FC6/1423952.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        },
+        {
+          "item_id": 19676,
+          "count": 100,
+          "name": "Icy Runestone"
+        },
+        {
+          "item_id": 78344,
+          "count": 1,
+          "name": "Gift of Family"
+        },
+        {
+          "item_id": 19622,
+          "count": 1,
+          "name": "Gift of Wood"
+        }
+      ]
+    },
+    {
+      "id": 79418,
+      "name": "Mystic Runestone",
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 79419,
       "name": "Gift of Eureka",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/251BB8EBB564FE90FA68B1C4461011989CFF0AF1/1493242.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19621,
+          "count": 1,
+          "name": "Gift of Metal"
+        },
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        },
+        {
+          "item_id": 79445,
+          "count": 100,
+          "name": "Shard of Endeavor"
+        },
+        {
+          "item_id": 79418,
+          "count": 100,
+          "name": "Mystic Runestone"
+        }
+      ]
+    },
+    {
+      "id": 79445,
+      "name": "Shard of Endeavor",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 79453,
+          "count": 1,
+          "name": "Tribute to Endeavor"
+        },
+        {
+          "item_id": 79410,
+          "count": 1,
+          "name": "Mystic Curio"
+        },
+        {
+          "item_id": 19684,
+          "count": 30,
+          "name": "Mithril Ingot"
+        },
+        {
+          "item_id": 19709,
+          "count": 20,
+          "name": "Elder Wood Plank"
+        }
+      ]
     },
     {
       "id": 79570,
       "name": "Endeavor",
-      "rarity": "Ascended",
-      "icon": "https://render.guildwars2.com/file/9A23DDEBA7B773C7B5C755537E7541E6C674615E/1493254.png"
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 79784,
+      "name": "Shard of Friendship",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 79845,
+          "count": 1,
+          "name": "Tribute to Friendship"
+        },
+        {
+          "item_id": 79410,
+          "count": 1,
+          "name": "Mystic Curio"
+        },
+        {
+          "item_id": 19684,
+          "count": 20,
+          "name": "Mithril Ingot"
+        },
+        {
+          "item_id": 19709,
+          "count": 10,
+          "name": "Elder Wood Plank"
+        }
+      ]
     },
     {
       "id": 79836,
       "name": "Friendship",
-      "rarity": "Ascended",
-      "icon": "https://render.guildwars2.com/file/A90B05EE0B1D025EE2C241E8452278FC347C655B/1601583.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 79839,
       "name": "Gift of Shooshadoo",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/A4442AF1DC9739710A7D6FE43102D805A1D9F1CA/1601468.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19621,
+          "count": 1,
+          "name": "Gift of Metal"
+        },
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        },
+        {
+          "item_id": 79784,
+          "count": 100,
+          "name": "Shard of Friendship"
+        },
+        {
+          "item_id": 79418,
+          "count": 100,
+          "name": "Mystic Runestone"
+        }
+      ]
     },
     {
       "id": 80135,
       "name": "Man o' War",
-      "rarity": "Ascended",
-      "icon": "https://render.guildwars2.com/file/9ACA4C3802AE48C7509ED5076BAC259A0C9F0623/1634161.png"
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 80380,
+      "name": "Shard o' War",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 80201,
+          "count": 1,
+          "name": "Tribute to the Man o' War"
+        },
+        {
+          "item_id": 79410,
+          "count": 1,
+          "name": "Mystic Curio"
+        },
+        {
+          "item_id": 19684,
+          "count": 40,
+          "name": "Mithril Ingot"
+        },
+        {
+          "item_id": 19709,
+          "count": 30,
+          "name": "Elder Wood Plank"
+        }
+      ]
     },
     {
       "id": 80650,
       "name": "Gift of Divinity",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/A927497D0A7AA3A643C8BABD4820D50D370C135A/1633956.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19622,
+          "count": 1,
+          "name": "Gift of Wood"
+        },
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        },
+        {
+          "item_id": 80380,
+          "count": 100,
+          "name": "Shard o' War"
+        },
+        {
+          "item_id": 79418,
+          "count": 100,
+          "name": "Mystic Runestone"
+        }
+      ]
     },
     {
       "id": 81022,
       "name": "Liturgy",
-      "rarity": "Ascended",
-      "icon": "https://render.guildwars2.com/file/9D765005D5A0DDECEEE1AB4113019303A14DA3A0/1676636.png"
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 81051,
+      "name": "Shard of Liturgy",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 81163,
+          "count": 1,
+          "name": "Tribute to Liturgy"
+        },
+        {
+          "item_id": 79410,
+          "count": 1,
+          "name": "Mystic Curio"
+        },
+        {
+          "item_id": 19684,
+          "count": 20,
+          "name": "Mithril Ingot"
+        },
+        {
+          "item_id": 19709,
+          "count": 10,
+          "name": "Elder Wood Plank"
+        }
+      ]
     },
     {
       "id": 81144,
       "name": "Gift of Balthazar",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/1CED630F1B15B32FCA06FF00FE32382BB85C4F0F/1676633.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19622,
+          "count": 1,
+          "name": "Gift of Wood"
+        },
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        },
+        {
+          "item_id": 81051,
+          "count": 100,
+          "name": "Shard of Liturgy"
+        },
+        {
+          "item_id": 79418,
+          "count": 100,
+          "name": "Mystic Runestone"
+        }
+      ]
     },
     {
       "id": 81634,
       "name": "Might of Arah",
-      "rarity": "Ascended",
-      "icon": "https://render.guildwars2.com/file/189678065094CA134D4D6A4B319AF7F9A8095D62/1729257.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 81684,
       "name": "Gift of Arah",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/274CDF6894AF4549DD40434CEA0B6FB15759E0FF/1729254.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        },
+        {
+          "item_id": 79418,
+          "count": 100,
+          "name": "Mystic Runestone"
+        },
+        {
+          "item_id": 82069,
+          "count": 100,
+          "name": "Shard of Arah"
+        },
+        {
+          "item_id": 19621,
+          "count": 1,
+          "name": "Gift of Metal"
+        }
+      ]
     },
     {
       "id": 81812,
       "name": "Save the Queen",
-      "rarity": "Ascended",
-      "icon": "https://render.guildwars2.com/file/42A7AE057C1356A235703AB567C1F0FF54F8A2A1/1729773.png"
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 81961,
+      "name": "Shard of the Crown",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 81974,
+          "count": 1,
+          "name": "Tribute to the Queen"
+        },
+        {
+          "item_id": 79410,
+          "count": 1,
+          "name": "Mystic Curio"
+        },
+        {
+          "item_id": 19684,
+          "count": 30,
+          "name": "Mithril Ingot"
+        },
+        {
+          "item_id": 19709,
+          "count": 20,
+          "name": "Elder Wood Plank"
+        }
+      ]
     },
     {
       "id": 82003,
       "name": "Gift of the Blade",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/AECB050C0C4978616EC8D51248B64700132B9A38/1729770.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19621,
+          "count": 1,
+          "name": "Gift of Metal"
+        },
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        },
+        {
+          "item_id": 81961,
+          "count": 100,
+          "name": "Shard of the Crown"
+        },
+        {
+          "item_id": 79418,
+          "count": 100,
+          "name": "Mystic Runestone"
+        }
+      ]
+    },
+    {
+      "id": 82069,
+      "name": "Shard of Arah",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 81871,
+          "count": 1,
+          "name": "Tribute to Arah"
+        },
+        {
+          "item_id": 79410,
+          "count": 1,
+          "name": "Mystic Curio"
+        },
+        {
+          "item_id": 19684,
+          "count": 40,
+          "name": "Mithril Ingot"
+        },
+        {
+          "item_id": 19709,
+          "count": 30,
+          "name": "Elder Wood Plank"
+        }
+      ]
     },
     {
       "id": 85744,
       "name": "Gift of Ipos",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/0FB6ADF503D70A2F7D144E18D2AF4597F7F5C145/1894812.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        },
+        {
+          "item_id": 79418,
+          "count": 100,
+          "name": "Mystic Runestone"
+        },
+        {
+          "item_id": 86120,
+          "count": 100,
+          "name": "Shard of the Dark Arts"
+        },
+        {
+          "item_id": 19623,
+          "count": 1,
+          "name": "Gift of Energy"
+        }
+      ]
     },
     {
       "id": 86097,
       "name": "Ars Goetia",
-      "rarity": "Ascended",
-      "icon": "https://render.guildwars2.com/file/A2950D42096E04C5AF010B6C0A7B0F50563FC5C3/1894815.png"
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 86120,
+      "name": "Shard of the Dark Arts",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 86266,
+          "count": 1,
+          "name": "Tribute to the Dark Arts"
+        },
+        {
+          "item_id": 79410,
+          "count": 1,
+          "name": "Mystic Curio"
+        },
+        {
+          "item_id": 19684,
+          "count": 20,
+          "name": "Mithril Ingot"
+        },
+        {
+          "item_id": 19709,
+          "count": 10,
+          "name": "Elder Wood Plank"
+        }
+      ]
+    },
+    {
+      "id": 87031,
+      "name": "Shard of Resolution",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 87165,
+          "count": 1,
+          "name": "Tribute to Resolution"
+        },
+        {
+          "item_id": 79410,
+          "count": 1,
+          "name": "Mystic Curio"
+        },
+        {
+          "item_id": 19684,
+          "count": 30,
+          "name": "Mithril Ingot"
+        },
+        {
+          "item_id": 19709,
+          "count": 20,
+          "name": "Elder Wood Plank"
+        }
+      ]
     },
     {
       "id": 87037,
       "name": "Claw of Resolution",
-      "rarity": "Ascended",
-      "icon": "https://render.guildwars2.com/file/C82F9903EEC310BA73E5563FA4CD93015FE0DBE4/1947151.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 87115,
       "name": "Gift of the Four Legions",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/14510203049C75A43102BE777AF8E62B452D4FDE/1947148.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19621,
+          "count": 1,
+          "name": "Gift of Metal"
+        },
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        },
+        {
+          "item_id": 87031,
+          "count": 100,
+          "name": "Shard of Resolution"
+        },
+        {
+          "item_id": 79418,
+          "count": 100,
+          "name": "Mystic Runestone"
+        }
+      ]
+    },
+    {
+      "id": 87711,
+      "name": "Shard of Call of the Void",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 87627,
+          "count": 1,
+          "name": "Tribute to the Call of the Void"
+        },
+        {
+          "item_id": 79410,
+          "count": 1,
+          "name": "Mystic Curio"
+        },
+        {
+          "item_id": 19684,
+          "count": 20,
+          "name": "Mithril Ingot"
+        },
+        {
+          "item_id": 19709,
+          "count": 10,
+          "name": "Elder Wood Plank"
+        }
+      ]
     },
     {
       "id": 87764,
       "name": "Call of the Void",
-      "rarity": "Ascended",
-      "icon": "https://render.guildwars2.com/file/F45DECF538174C6F582F0E5BCF484749A7B00EB0/1999149.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 88060,
       "name": "Gift of Verdarach",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/1E4C0192BEFB10380C91675D65DB07AAD5A192D3/1999145.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 19622,
+          "count": 1,
+          "name": "Gift of Wood"
+        },
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        },
+        {
+          "item_id": 87711,
+          "count": 100,
+          "name": "Shard of Call of the Void"
+        },
+        {
+          "item_id": 79418,
+          "count": 100,
+          "name": "Mystic Runestone"
+        }
+      ]
     },
     {
       "id": 88500,
       "name": "Gift of Xiuquatl",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/05622A45BE62CB2A410F061D9D4D287F99FDFF00/2038675.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        },
+        {
+          "item_id": 79418,
+          "count": 100,
+          "name": "Mystic Runestone"
+        },
+        {
+          "item_id": 88738,
+          "count": 100,
+          "name": "Shard of Tlehco"
+        },
+        {
+          "item_id": 19623,
+          "count": 1,
+          "name": "Gift of Energy"
+        }
+      ]
+    },
+    {
+      "id": 88738,
+      "name": "Shard of Tlehco",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 88756,
+          "count": 1,
+          "name": "Tribute to Tlehco"
+        },
+        {
+          "item_id": 79410,
+          "count": 1,
+          "name": "Mystic Curio"
+        },
+        {
+          "item_id": 19684,
+          "count": 30,
+          "name": "Mithril Ingot"
+        },
+        {
+          "item_id": 19709,
+          "count": 20,
+          "name": "Elder Wood Plank"
+        }
+      ]
     },
     {
       "id": 88851,
       "name": "Tlehco",
-      "rarity": "Ascended",
-      "icon": "https://render.guildwars2.com/file/942B656D53FCB415C42B659002A673AD0572B2C4/2038679.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 89445,
       "name": "Gift of Pharus",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/4C54E70C4B19CF4F10587E4840152E0F052155D9/2083164.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        },
+        {
+          "item_id": 79418,
+          "count": 100,
+          "name": "Mystic Runestone"
+        },
+        {
+          "item_id": 89947,
+          "count": 100,
+          "name": "Shard of Spero"
+        },
+        {
+          "item_id": 19622,
+          "count": 1,
+          "name": "Gift of Wood"
+        }
+      ]
     },
     {
       "id": 89886,
       "name": "Spero",
-      "rarity": "Ascended",
-      "icon": "https://render.guildwars2.com/file/604FF1B55057909660B316047EBBD9C074C002AC/2083167.png"
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 89947,
+      "name": "Shard of Spero",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 89478,
+          "count": 1,
+          "name": "Tribute to Spero"
+        },
+        {
+          "item_id": 79410,
+          "count": 1,
+          "name": "Mystic Curio"
+        },
+        {
+          "item_id": 19684,
+          "count": 40,
+          "name": "Mithril Ingot"
+        },
+        {
+          "item_id": 19709,
+          "count": 30,
+          "name": "Elder Wood Plank"
+        }
+      ]
+    },
+    {
+      "id": 90390,
+      "name": "Shard of Exitare",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 90776,
+          "count": 1,
+          "name": "Tribute to the Exitare"
+        },
+        {
+          "item_id": 79410,
+          "count": 1,
+          "name": "Mystic Curio"
+        },
+        {
+          "item_id": 19684,
+          "count": 40,
+          "name": "Mithril Ingot"
+        },
+        {
+          "item_id": 19709,
+          "count": 30,
+          "name": "Elder Wood Plank"
+        }
+      ]
     },
     {
       "id": 90883,
       "name": "Exitare",
-      "rarity": "Ascended",
-      "icon": "https://render.guildwars2.com/file/9C4A2134321B7AA3A8EE95E72A55E99DE6017268/2140502.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 90893,
       "name": "Gift of Exordium",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/F9EBDC70DE7B1AFB0E03F10B3BB20063E693FC6E/2140498.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        },
+        {
+          "item_id": 79418,
+          "count": 100,
+          "name": "Mystic Runestone"
+        },
+        {
+          "item_id": 90390,
+          "count": 100,
+          "name": "Shard of Exitare"
+        },
+        {
+          "item_id": 19621,
+          "count": 1,
+          "name": "Gift of Metal"
+        }
+      ]
+    },
+    {
+      "id": 95621,
+      "name": "Gift of New Kaineng City",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 95740,
+      "name": "Poem on Shields",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 96151,
+          "count": 10,
+          "name": "Tale of Adventure"
+        },
+        {
+          "item_id": 97790,
+          "count": 10,
+          "name": "Lamplighter's Badge"
+        },
+        {
+          "item_id": 45858,
+          "count": 1,
+          "name": "Deldrimor Steel Shield Boss"
+        },
+        {
+          "item_id": 71148,
+          "count": 1,
+          "name": "Sheet of Premium Paper"
+        }
+      ]
     },
     {
       "id": 95777,
       "name": "Gift of Aurene's Flight",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/1F07382861A2C3073A01FCC74B3A422151C7E2BB/2595121.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 97800,
+          "count": 1,
+          "name": "Poem on Longbows"
+        },
+        {
+          "item_id": 79418,
+          "count": 100,
+          "name": "Mystic Runestone"
+        },
+        {
+          "item_id": 97655,
+          "count": 1,
+          "name": "Gift of Research"
+        },
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        }
+      ]
+    },
+    {
+      "id": 95809,
+      "name": "Poem on Pistols",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 96151,
+          "count": 10,
+          "name": "Tale of Adventure"
+        },
+        {
+          "item_id": 97790,
+          "count": 10,
+          "name": "Lamplighter's Badge"
+        },
+        {
+          "item_id": 45833,
+          "count": 1,
+          "name": "Deldrimor Steel Pistol Barrel"
+        },
+        {
+          "item_id": 71148,
+          "count": 1,
+          "name": "Sheet of Premium Paper"
+        }
+      ]
+    },
+    {
+      "id": 95813,
+      "name": "Hydrocatalytic Reagent",
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 95814,
       "name": "Dragon's Insight",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/72BC443D4FBE512332255B56214ED6DBD83A3804/2596890.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 95834,
       "name": "Dragon's Flight",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/265301FE5D6AAA0CEE7DC29C351B7A6C91F2E5DD/2593874.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 95846,
       "name": "Gift of Aurene's Tail",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/E8EDB03701FB9A25B5C0C836F39B077DFCE6B7A2/2595122.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 96035,
+          "count": 1,
+          "name": "Poem on Maces"
+        },
+        {
+          "item_id": 79418,
+          "count": 100,
+          "name": "Mystic Runestone"
+        },
+        {
+          "item_id": 97655,
+          "count": 1,
+          "name": "Gift of Research"
+        },
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        }
+      ]
     },
     {
       "id": 95920,
       "name": "Dragon's Weight",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/7A9D0C591BD81B32B1605146AF0D28C2E14B5FE3/2595013.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 95922,
       "name": "Gift of Aurene's Breath",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/9ED7459C0F6FBF3665C551DDE111C9ACF5673B5B/2595130.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 97257,
+          "count": 1,
+          "name": "Poem on Torches"
+        },
+        {
+          "item_id": 79418,
+          "count": 100,
+          "name": "Mystic Runestone"
+        },
+        {
+          "item_id": 97655,
+          "count": 1,
+          "name": "Gift of Research"
+        },
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        }
+      ]
+    },
+    {
+      "id": 95962,
+      "name": "Poem on Staves",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 96151,
+          "count": 10,
+          "name": "Tale of Adventure"
+        },
+        {
+          "item_id": 97790,
+          "count": 10,
+          "name": "Lamplighter's Badge"
+        },
+        {
+          "item_id": 45887,
+          "count": 1,
+          "name": "Spiritwood Staff Head"
+        },
+        {
+          "item_id": 71148,
+          "count": 1,
+          "name": "Sheet of Premium Paper"
+        }
+      ]
     },
     {
       "id": 95967,
-      "name": "Dragon's Claw",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/4B139E1101030276540A21FEBBC30AE3B9BD80B8/2594360.png"
+      "name": "Dragon's Claw (weapon)",
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 95994,
       "name": "Dragon's Fang",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/24F07065A51E4BE8F00F9573FF76B221BAAAA6D8/2596936.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 96015,
       "name": "Gift of Aurene's Wing",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/4D3EF168D8A04052A519DA5AA3B909B501097633/2595127.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 96849,
+          "count": 1,
+          "name": "Poem on Short Bows"
+        },
+        {
+          "item_id": 79418,
+          "count": 100,
+          "name": "Mystic Runestone"
+        },
+        {
+          "item_id": 97655,
+          "count": 1,
+          "name": "Gift of Research"
+        },
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        }
+      ]
     },
     {
       "id": 96033,
       "name": "Gift of Jade Mastery",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/506777A2D87CD5D641E3F32FBD5495C80811197D/2595108.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 97433,
+          "count": 1,
+          "name": "Gift of the Dragon Empire"
+        },
+        {
+          "item_id": 20797,
+          "count": 1,
+          "name": "Bloodstone Shard"
+        },
+        {
+          "item_id": 97096,
+          "count": 1,
+          "name": "Gift of Cantha"
+        },
+        {
+          "item_id": 96978,
+          "count": 100,
+          "name": "Antique Summoning Stone"
+        }
+      ]
+    },
+    {
+      "id": 96035,
+      "name": "Poem on Maces",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 96151,
+          "count": 10,
+          "name": "Tale of Adventure"
+        },
+        {
+          "item_id": 97790,
+          "count": 10,
+          "name": "Lamplighter's Badge"
+        },
+        {
+          "item_id": 45852,
+          "count": 1,
+          "name": "Deldrimor Steel Mace Head"
+        },
+        {
+          "item_id": 71148,
+          "count": 1,
+          "name": "Sheet of Premium Paper"
+        }
+      ]
+    },
+    {
+      "id": 96036,
+      "name": "Poem on Greatswords",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 96151,
+          "count": 10,
+          "name": "Tale of Adventure"
+        },
+        {
+          "item_id": 97790,
+          "count": 10,
+          "name": "Lamplighter's Badge"
+        },
+        {
+          "item_id": 45847,
+          "count": 1,
+          "name": "Deldrimor Steel Greatsword Blade"
+        },
+        {
+          "item_id": 71148,
+          "count": 1,
+          "name": "Sheet of Premium Paper"
+        }
+      ]
     },
     {
       "id": 96073,
       "name": "Gift of Aurene's Scale",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/93C21D2E6EA0E6D5D6F9E7CF04793C07C00E1395/2595126.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 95740,
+          "count": 1,
+          "name": "Poem on Shields"
+        },
+        {
+          "item_id": 79418,
+          "count": 100,
+          "name": "Mystic Runestone"
+        },
+        {
+          "item_id": 97655,
+          "count": 1,
+          "name": "Gift of Research"
+        },
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        }
+      ]
+    },
+    {
+      "id": 96083,
+      "name": "Gift of Dragon's End",
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 96137,
       "name": "Draconic Tribute",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/9AC3F5DBA9B52A0D0A7BCD4DAE03D5F073040D43/2594263.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 70867,
+          "count": 1,
+          "name": "Gift of Condensed Might"
+        },
+        {
+          "item_id": 76530,
+          "count": 1,
+          "name": "Gift of Condensed Magic"
+        },
+        {
+          "item_id": 19675,
+          "count": 38,
+          "name": "Mystic Clover"
+        },
+        {
+          "item_id": 92687,
+          "count": 5,
+          "name": "Amalgamated Draconic Lodestone"
+        }
+      ]
+    },
+    {
+      "id": 96151,
+      "name": "Tale of Adventure",
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 96161,
       "name": "Gift of Aurene's Weight",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/D40E40AE21F2D53907D13E3B27DEE7BFE5F094DF/2595120.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 97082,
+          "count": 1,
+          "name": "Poem on Hammers"
+        },
+        {
+          "item_id": 79418,
+          "count": 100,
+          "name": "Mystic Runestone"
+        },
+        {
+          "item_id": 97655,
+          "count": 1,
+          "name": "Gift of Research"
+        },
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        }
+      ]
+    },
+    {
+      "id": 96173,
+      "name": "Poem on Scepters",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 96151,
+          "count": 10,
+          "name": "Tale of Adventure"
+        },
+        {
+          "item_id": 97790,
+          "count": 10,
+          "name": "Lamplighter's Badge"
+        },
+        {
+          "item_id": 45885,
+          "count": 1,
+          "name": "Spiritwood Scepter Core"
+        },
+        {
+          "item_id": 71148,
+          "count": 1,
+          "name": "Sheet of Premium Paper"
+        }
+      ]
+    },
+    {
+      "id": 96187,
+      "name": "Poem on Daggers",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 96151,
+          "count": 10,
+          "name": "Tale of Adventure"
+        },
+        {
+          "item_id": 97790,
+          "count": 10,
+          "name": "Lamplighter's Badge"
+        },
+        {
+          "item_id": 45846,
+          "count": 1,
+          "name": "Deldrimor Steel Dagger Blade"
+        },
+        {
+          "item_id": 71148,
+          "count": 1,
+          "name": "Sheet of Premium Paper"
+        }
+      ]
     },
     {
       "id": 96193,
       "name": "Dragon's Wisdom",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/B29531A293E87F083F09E21EDBC0C4F0032DF051/2596778.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 96303,
       "name": "Dragon's Gaze",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/245520013BBB719B030FDF55D767CEE366779FBD/2594786.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 96330,
       "name": "Dragon's Wing",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/105CCB0A37522041CB3FCDC6F53EDF1F0C0A1254/2593875.png"
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 96341,
+      "name": "Poem on Warhorns",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 96151,
+          "count": 10,
+          "name": "Tale of Adventure"
+        },
+        {
+          "item_id": 97790,
+          "count": 10,
+          "name": "Lamplighter's Badge"
+        },
+        {
+          "item_id": 45839,
+          "count": 1,
+          "name": "Deldrimor Steel Horn"
+        },
+        {
+          "item_id": 71148,
+          "count": 1,
+          "name": "Sheet of Premium Paper"
+        }
+      ]
+    },
+    {
+      "id": 96347,
+      "name": "Chunk of Ancient Ambergris",
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 96354,
       "name": "Gift of Aurene's Horn",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/9C41060C000EF3C5B174FFBF945342C47DED654D/2595131.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 96341,
+          "count": 1,
+          "name": "Poem on Warhorns"
+        },
+        {
+          "item_id": 79418,
+          "count": 100,
+          "name": "Mystic Runestone"
+        },
+        {
+          "item_id": 97655,
+          "count": 1,
+          "name": "Gift of Research"
+        },
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        }
+      ]
     },
     {
       "id": 96357,
       "name": "Dragon's Bite",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/5DAE684E989D9446E304ABF4C06593499BBD37AE/2594852.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 96493,
       "name": "Gift of Aurene's Argument",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/EA01D13A78A39A7B6BF308AF6324C6D212020CB2/2595123.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 95809,
+          "count": 1,
+          "name": "Poem on Pistols"
+        },
+        {
+          "item_id": 79418,
+          "count": 100,
+          "name": "Mystic Runestone"
+        },
+        {
+          "item_id": 97655,
+          "count": 1,
+          "name": "Gift of Research"
+        },
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        }
+      ]
+    },
+    {
+      "id": 96722,
+      "name": "Jade Runestone",
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 96790,
       "name": "Gift of Aurene's Fang",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/FEFCA0572B0F37415F0CDA450403280D54F557D9/2595129.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 97335,
+          "count": 1,
+          "name": "Poem on Swords"
+        },
+        {
+          "item_id": 79418,
+          "count": 100,
+          "name": "Mystic Runestone"
+        },
+        {
+          "item_id": 97655,
+          "count": 1,
+          "name": "Gift of Research"
+        },
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        }
+      ]
     },
     {
       "id": 96827,
       "name": "Dragon's Tail",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/CA6137E93A06312D0FF51B1EAA9820DECAD93F69/2595161.png"
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 96849,
+      "name": "Poem on Short Bows",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 96151,
+          "count": 10,
+          "name": "Tale of Adventure"
+        },
+        {
+          "item_id": 97790,
+          "count": 10,
+          "name": "Lamplighter's Badge"
+        },
+        {
+          "item_id": 45842,
+          "count": 1,
+          "name": "Spiritwood Short-Bow Stave"
+        },
+        {
+          "item_id": 71148,
+          "count": 1,
+          "name": "Sheet of Premium Paper"
+        }
+      ]
     },
     {
       "id": 96915,
       "name": "Dragon's Argument",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/29C00175D8E708FB01131369E6C1BCEEBDB653B0/2595775.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 96925,
       "name": "Dragon's Breath",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/9608AAE2E960DB319B7E3260AF2CE89F94273146/2596994.png"
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 96951,
+      "name": "Poem on Foci",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 96151,
+          "count": 10,
+          "name": "Tale of Adventure"
+        },
+        {
+          "item_id": 97790,
+          "count": 10,
+          "name": "Lamplighter's Badge"
+        },
+        {
+          "item_id": 45884,
+          "count": 1,
+          "name": "Spiritwood Focus Core"
+        },
+        {
+          "item_id": 71148,
+          "count": 1,
+          "name": "Sheet of Premium Paper"
+        }
+      ]
+    },
+    {
+      "id": 96978,
+      "name": "Antique Summoning Stone",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 96993,
+      "name": "Gift of Seitung Province",
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 97027,
       "name": "Gift of Aurene's Bite",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/41C22C327B08C00979F4E37C91D81F704822CD91/2595119.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 96036,
+          "count": 1,
+          "name": "Poem on Greatswords"
+        },
+        {
+          "item_id": 79418,
+          "count": 100,
+          "name": "Mystic Runestone"
+        },
+        {
+          "item_id": 97655,
+          "count": 1,
+          "name": "Gift of Research"
+        },
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        }
+      ]
     },
     {
       "id": 97066,
       "name": "Gift of Aurene's Claw",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/7BF8FFE4251DDD4FA73D63F331C9CC6231E6136F/2595117.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 96187,
+          "count": 1,
+          "name": "Poem on Daggers"
+        },
+        {
+          "item_id": 79418,
+          "count": 100,
+          "name": "Mystic Runestone"
+        },
+        {
+          "item_id": 97655,
+          "count": 1,
+          "name": "Gift of Research"
+        },
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        }
+      ]
+    },
+    {
+      "id": 97082,
+      "name": "Poem on Hammers",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 96151,
+          "count": 10,
+          "name": "Tale of Adventure"
+        },
+        {
+          "item_id": 97790,
+          "count": 10,
+          "name": "Lamplighter's Badge"
+        },
+        {
+          "item_id": 45851,
+          "count": 1,
+          "name": "Deldrimor Steel Hammer Head"
+        },
+        {
+          "item_id": 71148,
+          "count": 1,
+          "name": "Sheet of Premium Paper"
+        }
+      ]
     },
     {
       "id": 97088,
       "name": "Gift of Aurene's Gaze",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/434EAD98FBF81C9108ADE8E5020F79B79308B9DB/2595118.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 96951,
+          "count": 1,
+          "name": "Poem on Foci"
+        },
+        {
+          "item_id": 79418,
+          "count": 100,
+          "name": "Mystic Runestone"
+        },
+        {
+          "item_id": 97655,
+          "count": 1,
+          "name": "Gift of Research"
+        },
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        }
+      ]
+    },
+    {
+      "id": 97096,
+      "name": "Gift of Cantha",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 96993,
+          "count": 1,
+          "name": "Gift of Seitung Province"
+        },
+        {
+          "item_id": 95621,
+          "count": 1,
+          "name": "Gift of New Kaineng City"
+        },
+        {
+          "item_id": 97232,
+          "count": 1,
+          "name": "Gift of the Echovald Forest"
+        },
+        {
+          "item_id": 96083,
+          "count": 1,
+          "name": "Gift of Dragon's End"
+        }
+      ]
+    },
+    {
+      "id": 97102,
+      "name": "Chunk of Pure Jade",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 97160,
+      "name": "Poem on Axes",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 96151,
+          "count": 10,
+          "name": "Tale of Adventure"
+        },
+        {
+          "item_id": 97790,
+          "count": 10,
+          "name": "Lamplighter's Badge"
+        },
+        {
+          "item_id": 45845,
+          "count": 1,
+          "name": "Deldrimor Steel Axe Blade"
+        },
+        {
+          "item_id": 71148,
+          "count": 1,
+          "name": "Sheet of Premium Paper"
+        }
+      ]
+    },
+    {
+      "id": 97201,
+      "name": "Poem on Rifles",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 96151,
+          "count": 10,
+          "name": "Tale of Adventure"
+        },
+        {
+          "item_id": 97790,
+          "count": 10,
+          "name": "Lamplighter's Badge"
+        },
+        {
+          "item_id": 45834,
+          "count": 1,
+          "name": "Deldrimor Steel Rifle Barrel"
+        },
+        {
+          "item_id": 71148,
+          "count": 1,
+          "name": "Sheet of Premium Paper"
+        }
+      ]
+    },
+    {
+      "id": 97232,
+      "name": "Gift of the Echovald Forest",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 97257,
+      "name": "Poem on Torches",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 96151,
+          "count": 10,
+          "name": "Tale of Adventure"
+        },
+        {
+          "item_id": 97790,
+          "count": 10,
+          "name": "Lamplighter's Badge"
+        },
+        {
+          "item_id": 45838,
+          "count": 1,
+          "name": "Deldrimor Steel Torch Head"
+        },
+        {
+          "item_id": 71148,
+          "count": 1,
+          "name": "Sheet of Premium Paper"
+        }
+      ]
     },
     {
       "id": 97267,
       "name": "Dragon's Persuasion",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/0B5ABB1D2804AE984D78BDA3F20401AEA718F3F9/2596716.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 97281,
       "name": "Gift of Aurene's Insight",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/30AA91B31A1E4777D612E720EF7D075B4EC30F59/2595128.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 95962,
+          "count": 1,
+          "name": "Poem on Staves"
+        },
+        {
+          "item_id": 79418,
+          "count": 100,
+          "name": "Mystic Runestone"
+        },
+        {
+          "item_id": 97655,
+          "count": 1,
+          "name": "Gift of Research"
+        },
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        }
+      ]
+    },
+    {
+      "id": 97335,
+      "name": "Poem on Swords",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 96151,
+          "count": 10,
+          "name": "Tale of Adventure"
+        },
+        {
+          "item_id": 97790,
+          "count": 10,
+          "name": "Lamplighter's Badge"
+        },
+        {
+          "item_id": 45848,
+          "count": 1,
+          "name": "Deldrimor Steel Sword Blade"
+        },
+        {
+          "item_id": 71148,
+          "count": 1,
+          "name": "Sheet of Premium Paper"
+        }
+      ]
     },
     {
       "id": 97412,
       "name": "Gift of Aurene's Persuasion",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/BACF719EBC4C314B4DAB141B17C552175F080409/2595124.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 97201,
+          "count": 1,
+          "name": "Poem on Rifles"
+        },
+        {
+          "item_id": 79418,
+          "count": 100,
+          "name": "Mystic Runestone"
+        },
+        {
+          "item_id": 97655,
+          "count": 1,
+          "name": "Gift of Research"
+        },
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        }
+      ]
+    },
+    {
+      "id": 97433,
+      "name": "Gift of the Dragon Empire",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 96722,
+          "count": 100,
+          "name": "Jade Runestone"
+        },
+        {
+          "item_id": 97102,
+          "count": 200,
+          "name": "Chunk of Pure Jade"
+        },
+        {
+          "item_id": 96347,
+          "count": 100,
+          "name": "Chunk of Ancient Ambergris"
+        },
+        {
+          "item_id": 97829,
+          "count": 5,
+          "name": "Blessing of the Jade Empress"
+        }
+      ]
     },
     {
       "id": 97449,
       "name": "Dragon's Rending",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/ADD63A12DB491D2A1B3BA33C5305B2D99462260D/2593579.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 97513,
       "name": "Dragon's Voice",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/9F0054DBA9283BAA41AA48A808AB0405D6CBD852/2597056.png"
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 97552,
       "name": "Gift of Aurene's Wisdom",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/D60C0E0D3FE89791F91172C8C90C0F97E1BD380E/2595125.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 96173,
+          "count": 1,
+          "name": "Poem on Scepters"
+        },
+        {
+          "item_id": 79418,
+          "count": 100,
+          "name": "Mystic Runestone"
+        },
+        {
+          "item_id": 97655,
+          "count": 1,
+          "name": "Gift of Research"
+        },
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        }
+      ]
+    },
+    {
+      "id": 97655,
+      "name": "Gift of Research",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 46747,
+          "count": 250,
+          "name": "Thermocatalytic Reagent"
+        },
+        {
+          "item_id": 95813,
+          "count": 250,
+          "name": "Hydrocatalytic Reagent"
+        },
+        {
+          "item_id": 95813,
+          "count": 250,
+          "name": "Hydrocatalytic Reagent"
+        },
+        {
+          "item_id": 45178,
+          "count": 250,
+          "name": "Exotic Essence of Luck"
+        }
+      ]
     },
     {
       "id": 97691,
       "name": "Dragon's Scale",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/E206FB121E7351AE15E69DC961CAE5DF4C56A6C1/2596830.png"
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 97800,
+      "name": "Poem on Longbows",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 96151,
+          "count": 10,
+          "name": "Tale of Adventure"
+        },
+        {
+          "item_id": 97790,
+          "count": 10,
+          "name": "Lamplighter's Badge"
+        },
+        {
+          "item_id": 45841,
+          "count": 1,
+          "name": "Spiritwood Longbow Stave"
+        },
+        {
+          "item_id": 71148,
+          "count": 1,
+          "name": "Sheet of Premium Paper"
+        }
+      ]
     },
     {
       "id": 97804,
       "name": "Gift of Aurene's Rending",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/BCFB39EB6CF39621EF197D7F1863C7402BE3DB2A/2595116.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 97160,
+          "count": 1,
+          "name": "Poem on Axes"
+        },
+        {
+          "item_id": 79418,
+          "count": 100,
+          "name": "Mystic Runestone"
+        },
+        {
+          "item_id": 97655,
+          "count": 1,
+          "name": "Gift of Research"
+        },
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        }
+      ]
+    },
+    {
+      "id": 97829,
+      "name": "Blessing of the Jade Empress",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 100852,
+      "name": "Gift of Expertise",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 100930,
+          "count": 12,
+          "name": "Amalgamated Rift Essence"
+        },
+        {
+          "item_id": 20852,
+          "count": 1,
+          "name": "Eldritch Scroll"
+        },
+        {
+          "item_id": 0,
+          "count": 50,
+          "name": "Obsidian Shards"
+        },
+        {
+          "item_id": 73137,
+          "count": 1,
+          "name": "Cube of Stabilized Dark Energy"
+        }
+      ]
+    },
+    {
+      "id": 100930,
+      "name": "Amalgamated Rift Essence",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 104747,
+          "count": 250,
+          "name": "Fine Rift Essence"
+        },
+        {
+          "item_id": 104773,
+          "count": 100,
+          "name": "Masterwork Rift Essence"
+        },
+        {
+          "item_id": 105009,
+          "count": 50,
+          "name": "Rare Rift Essence"
+        },
+        {
+          "item_id": 19721,
+          "count": 50,
+          "name": "Glob of Ectoplasm"
+        }
+      ]
+    },
+    {
+      "id": 102205,
+      "name": "Refined Homestead Metal",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 102306,
+      "name": "Refined Homestead Fiber",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 102342,
+      "name": "Gift of Recollector of Memories",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 96151,
+          "count": 25,
+          "name": "Tale of Adventure"
+        },
+        {
+          "item_id": 71123,
+          "count": 1,
+          "name": "Gift of Bones"
+        },
+        {
+          "item_id": 103766,
+          "count": 1,
+          "name": "Memory of the Bearkin's Hunts"
+        },
+        {
+          "item_id": 103833,
+          "count": 1,
+          "name": "Memory of the Bearkin's Victories"
+        }
+      ]
     },
     {
       "id": 102376,
       "name": "Gift of the Homesteader",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/EE04654F7A386077996A56F6533904A9FA5CC159/3441838.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 103242,
+          "count": 1,
+          "name": "Gift of Embracing Refuge"
+        },
+        {
+          "item_id": 70867,
+          "count": 1,
+          "name": "Gift of Condensed Might"
+        },
+        {
+          "item_id": 76530,
+          "count": 1,
+          "name": "Gift of Condensed Magic"
+        },
+        {
+          "item_id": 0,
+          "count": 38,
+          "name": "Mystic Clovers"
+        }
+      ]
+    },
+    {
+      "id": 102411,
+      "name": "Gift of Uncovered Grounds",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 103351,
+          "count": 100,
+          "name": "Mursaat Runestone"
+        },
+        {
+          "item_id": 102929,
+          "count": 1,
+          "name": "Gift of Lowland Shore"
+        },
+        {
+          "item_id": 102958,
+          "count": 1,
+          "name": "Gift of Janthir Syntri"
+        },
+        {
+          "item_id": 103236,
+          "count": 1,
+          "name": "Gift of the Ursus"
+        }
+      ]
+    },
+    {
+      "id": 102467,
+      "name": "Neutralized Titan Alloy",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 102255,
+          "count": 5,
+          "name": "Rotted Titan Amber"
+        },
+        {
+          "item_id": 103279,
+          "count": 5,
+          "name": "Charged Titan Ore"
+        },
+        {
+          "item_id": 19721,
+          "count": 3,
+          "name": "Glob of Ectoplasm"
+        },
+        {
+          "item_id": 19685,
+          "count": 5,
+          "name": "Orichalcum Ingot"
+        }
+      ]
     },
     {
       "id": 102514,
       "name": "Gift of Janthir Wilds",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/53EDF5B49C0A9E7CEB0BFCC10E960A3977D86B09/3441840.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 102515,
+          "count": 1,
+          "name": "Gift of Gatherer of the Hunt"
+        },
+        {
+          "item_id": 102411,
+          "count": 1,
+          "name": "Gift of Uncovered Grounds"
+        },
+        {
+          "item_id": 100852,
+          "count": 1,
+          "name": "Gift of Expertise"
+        },
+        {
+          "item_id": 20797,
+          "count": 1,
+          "name": "Bloodstone Shard"
+        }
+      ]
+    },
+    {
+      "id": 102515,
+      "name": "Gift of Gatherer of the Hunt",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 103103,
+          "count": 100,
+          "name": "Sweet-Treated Pine Plank"
+        },
+        {
+          "item_id": 102467,
+          "count": 100,
+          "name": "Neutralized Titan Alloy"
+        },
+        {
+          "item_id": 102569,
+          "count": 100,
+          "name": "Shard of Lowland Shore"
+        },
+        {
+          "item_id": 103316,
+          "count": 100,
+          "name": "Shard of Janthir Syntri"
+        }
+      ]
+    },
+    {
+      "id": 102569,
+      "name": "Shard of Lowland Shore",
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 102901,
       "name": "Gift of Klobjarne Geirr",
-      "rarity": "Legendary",
-      "icon": "https://render.guildwars2.com/file/BE3DC753590D3B6797D6D61B0B5CD859043CF0F5/3441839.png"
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 102342,
+          "count": 1,
+          "name": "Gift of Recollector of Memories"
+        },
+        {
+          "item_id": 79418,
+          "count": 100,
+          "name": "Mystic Runestone"
+        },
+        {
+          "item_id": 76427,
+          "count": 1,
+          "name": "Gift of the Mists"
+        },
+        {
+          "item_id": 97655,
+          "count": 1,
+          "name": "Gift of Research"
+        }
+      ]
+    },
+    {
+      "id": 102929,
+      "name": "Gift of Lowland Shore",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 102958,
+      "name": "Gift of Janthir Syntri",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 103049,
+      "name": "Refined Homestead Wood",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 103103,
+      "name": "Sweet-Treated Pine Plank",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 102558,
+          "count": 5,
+          "name": "Honey Flower"
+        },
+        {
+          "item_id": 102503,
+          "count": 5,
+          "name": "Lowland Pine Log"
+        },
+        {
+          "item_id": 19721,
+          "count": 3,
+          "name": "Glob of Ectoplasm"
+        },
+        {
+          "item_id": 19685,
+          "count": 5,
+          "name": "Orichalcum Ingot"
+        }
+      ]
+    },
+    {
+      "id": 103236,
+      "name": "Gift of the Ursus",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 103242,
+      "name": "Gift of Embracing Refuge",
+      "icon": "",
+      "ingredients": [
+        {
+          "item_id": 102205,
+          "count": 250,
+          "name": "Refined Homestead Metal"
+        },
+        {
+          "item_id": 102306,
+          "count": 250,
+          "name": "Refined Homestead Fiber"
+        },
+        {
+          "item_id": 103049,
+          "count": 250,
+          "name": "Refined Homestead Wood"
+        },
+        {
+          "item_id": 103587,
+          "count": 250,
+          "name": "Shard of the Homestead"
+        }
+      ]
+    },
+    {
+      "id": 103316,
+      "name": "Shard of Janthir Syntri",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 103351,
+      "name": "Mursaat Runestone",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 103587,
+      "name": "Shard of the Homestead",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 103766,
+      "name": "Memory of the Bearkin's Hunts",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 103833,
+      "name": "Memory of the Bearkin's Victories",
+      "icon": "",
+      "ingredients": null
     },
     {
       "id": 103973,
       "name": "Nyr Hrammr",
-      "rarity": "Exotic",
-      "icon": "https://render.guildwars2.com/file/C56FF6EE2461FAC025D4C993AAF9BC35230FD0DD/3442765.png"
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 105804,
+      "name": "Gift of the People",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 105875,
+      "name": "Gift of Insight",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 106632,
+      "name": "Gift of the Elders",
+      "icon": "",
+      "ingredients": null
+    },
+    {
+      "id": 106712,
+      "name": "Gift of the Survivors",
+      "icon": "",
+      "ingredients": null
     }
   ]
 }

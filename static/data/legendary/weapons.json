@@ -3,2377 +3,1459 @@
     {
       "id": 30684,
       "name": "Frostfang",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "axe",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
+      "icon": "https://render.guildwars2.com/file/0F9C08DE12ADD1082A103DC6EF7401281B23985E/456009.png",
       "ingredients": [
         {
           "item_id": 29166,
           "count": 1,
-          "name": "Tooth of Frostfang",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/3D361A4B187B5747FED095C6D5431EB3E65B01FB/1200349.png"
+          "name": "Tooth of Frostfang"
         },
         {
           "item_id": 19625,
           "count": 1,
-          "name": "Gift of Frostfang",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/044F250F27EF97CFC2BD4AC4E61E650EEA3E0E05/455806.png"
+          "name": "Gift of Frostfang"
         },
         {
           "item_id": 19626,
           "count": 1,
-          "name": "Gift of Fortune",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
+          "name": "Gift of Fortune"
         },
         {
           "item_id": 19674,
           "count": 1,
-          "name": "Gift of Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/D4E560D3197437F0010DB4B6B2DBEA7D58E9DC27/455854.png"
+          "name": "Gift of Mastery"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
-      ]
-    },
-    {
-      "id": 30685,
-      "name": "Kudzu",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Longbow",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
-      "ingredients": [
-        {
-          "item_id": 29172,
-          "count": 1,
-          "name": "Leaf of Kudzu",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/16E4FC0E74FB0174317E380021570AF92D3F1992/1200915.png"
-        },
-        {
-          "item_id": 19644,
-          "count": 1,
-          "name": "Gift of Kudzu",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/DC0AC5E6785D5EF1FCBEB375B0FFDD08DEDAB562/455825.png"
-        },
-        {
-          "item_id": 19626,
-          "count": 1,
-          "name": "Gift of Fortune",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
-        },
-        {
-          "item_id": 19674,
-          "count": 1,
-          "name": "Gift of Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/D4E560D3197437F0010DB4B6B2DBEA7D58E9DC27/455854.png"
-        }
-      ],
-      "disciplines": [
-        "Mystic Forge"
-      ]
-    },
-    {
-      "id": 30686,
-      "name": "The Dreamer",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "short bow",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
-      "ingredients": [
-        {
-          "item_id": 29178,
-          "count": 1,
-          "name": "The Lover",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/044C67CBFC9F5151BAFDE625349238DCD19FE248/1200924.png"
-        },
-        {
-          "item_id": 19660,
-          "count": 1,
-          "name": "Gift of The Dreamer",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/5190BC2AC64FE8C2FF92C5F9606C3E0302CBB873/455840.png"
-        },
-        {
-          "item_id": 19626,
-          "count": 1,
-          "name": "Gift of Fortune",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
-        },
-        {
-          "item_id": 19674,
-          "count": 1,
-          "name": "Gift of Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/D4E560D3197437F0010DB4B6B2DBEA7D58E9DC27/455854.png"
-        }
-      ],
-      "disciplines": [
-        "Mystic Forge"
       ]
     },
     {
       "id": 30687,
       "name": "Incinerator",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Dagger",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
+      "icon": "https://render.guildwars2.com/file/D9B12A1EBEDC04047295CF0A66E43E650297D429/456012.png",
       "ingredients": [
         {
           "item_id": 29167,
           "count": 1,
-          "name": "Spark",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/C90B71ED53030EB7422A9F59F17C492BC9E2DBE7/1202122.png"
+          "name": "Spark (weapon)"
         },
         {
           "item_id": 19645,
           "count": 1,
-          "name": "Gift of Incinerator",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/780F16CEBCEC0BF6D1F672A3F921ADCCB5A323E3/455826.png"
+          "name": "Gift of Incinerator"
         },
         {
           "item_id": 19626,
           "count": 1,
-          "name": "Gift of Fortune",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
+          "name": "Gift of Fortune"
         },
         {
           "item_id": 19674,
           "count": 1,
-          "name": "Gift of Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/D4E560D3197437F0010DB4B6B2DBEA7D58E9DC27/455854.png"
+          "name": "Gift of Mastery"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
-      ]
-    },
-    {
-      "id": 30688,
-      "name": "The Minstrel",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Focus",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
-      "ingredients": [
-        {
-          "item_id": 29168,
-          "count": 1,
-          "name": "The Bard",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/251B42DA1EC4902BB2F50F7B671DEA921DC522A2/1202277.png"
-        },
-        {
-          "item_id": 19646,
-          "count": 1,
-          "name": "Gift of The Minstrel",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/BF420D11FEDEAF40629A6DB6F60F91A003F1C004/455827.png"
-        },
-        {
-          "item_id": 19626,
-          "count": 1,
-          "name": "Gift of Fortune",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
-        },
-        {
-          "item_id": 19674,
-          "count": 1,
-          "name": "Gift of Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/D4E560D3197437F0010DB4B6B2DBEA7D58E9DC27/455854.png"
-        }
-      ],
-      "disciplines": [
-        "Mystic Forge"
-      ]
-    },
-    {
-      "id": 30689,
-      "name": "Eternity",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Greatsword",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
-      "ingredients": [
-        {
-          "item_id": 30703,
-          "count": 1,
-          "name": "Sunrise",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/EFF16C4F19792627355DC294E6D7093F544921E7/456030.png"
-        },
-        {
-          "item_id": 30704,
-          "count": 1,
-          "name": "Twilight",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/CE3AF0B7B9BB6244726779F5B6A930541BA6C15F/456031.png"
-        },
-        {
-          "item_id": 24277,
-          "count": 5,
-          "name": "Pile of Crystalline Dust",
-          "rarity": "Rare",
-          "icon": "https://render.guildwars2.com/file/080D00670558CD9E580D5662030394B2206E92A6/434537.png"
-        },
-        {
-          "item_id": 20796,
-          "count": 10,
-          "name": "Philosopher's Stone",
-          "rarity": "Basic",
-          "icon": "https://render.guildwars2.com/file/68FF9617BA1BE1AD58E83E4209AEF0FB58950702/434425.png"
-        }
-      ],
-      "disciplines": [
-        "Mystic Forge"
-      ]
-    },
-    {
-      "id": 30690,
-      "name": "The Juggernaut",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Hammer",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
-      "ingredients": [
-        {
-          "item_id": 29170,
-          "count": 1,
-          "name": "The Colossus",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/15ED060C6B47716174FC6FB9A60118B5553EEB90/1202804.png"
-        },
-        {
-          "item_id": 19649,
-          "count": 1,
-          "name": "Gift of The Juggernaut",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/A19029319070C374A6669539EB5C47E3E4E8AF44/455829.png"
-        },
-        {
-          "item_id": 19626,
-          "count": 1,
-          "name": "Gift of Fortune",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
-        },
-        {
-          "item_id": 19674,
-          "count": 1,
-          "name": "Gift of Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/D4E560D3197437F0010DB4B6B2DBEA7D58E9DC27/455854.png"
-        }
-      ],
-      "disciplines": [
-        "Mystic Forge"
-      ]
-    },
-    {
-      "id": 30691,
-      "name": "Kamohoali'i Kotaki",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Spear",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
-      "ingredients": [
-        {
-          "item_id": 29171,
-          "count": 1,
-          "name": "Carcharias",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/51FF0303B8A85468B60BD2D431550CDE0A59B206/1202902.png"
-        },
-        {
-          "item_id": 19657,
-          "count": 1,
-          "name": "Gift of Kamohoali'i Kotaki",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/631E98DE7861920225511F250476D5341BD20CEE/455837.png"
-        },
-        {
-          "item_id": 19626,
-          "count": 1,
-          "name": "Gift of Fortune",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
-        },
-        {
-          "item_id": 19674,
-          "count": 1,
-          "name": "Gift of Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/D4E560D3197437F0010DB4B6B2DBEA7D58E9DC27/455854.png"
-        }
-      ],
-      "disciplines": [
-        "Mystic Forge"
       ]
     },
     {
       "id": 30692,
       "name": "The Moot",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Mace",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
+      "icon": "https://render.guildwars2.com/file/C0302BC8DDD84D20F0B73C1D702438F5534F3308/456017.png",
       "ingredients": [
         {
           "item_id": 29173,
           "count": 1,
-          "name": "The Energizer",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/4BD07B7E400564DBBF5060611400F2CA1FD874F1/1203189.png"
+          "name": "The Energizer"
         },
         {
           "item_id": 19650,
           "count": 1,
-          "name": "Gift of The Moot",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/136D219FD6083A78CA06EB1F1D040BE6AC037BE3/455830.png"
+          "name": "Gift of The Moot"
         },
         {
           "item_id": 19626,
           "count": 1,
-          "name": "Gift of Fortune",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
+          "name": "Gift of Fortune"
         },
         {
           "item_id": 19674,
           "count": 1,
-          "name": "Gift of Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/D4E560D3197437F0010DB4B6B2DBEA7D58E9DC27/455854.png"
+          "name": "Gift of Mastery"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
       ]
     },
     {
       "id": 30693,
       "name": "Quip",
-      "icon": null,
-      "rarity": "legendary",
-      "type": "pistol",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
+      "icon": "https://render.guildwars2.com/file/03342FFE0E35B35D5207B65ECB0C1D06442377AB/456018.png",
       "ingredients": [
         {
           "item_id": 29174,
           "count": 1,
-          "name": "Chaos Gun",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/5B770B9432601D04CFD235E4712B52927EDF734B/1204293.png"
+          "name": "Chaos Gun"
         },
         {
           "item_id": 19651,
           "count": 1,
-          "name": "Gift of Quip",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/C4CE12E8D701F767F47113911EA80DBF78485C75/455831.png"
+          "name": "Gift of Quip"
         },
         {
           "item_id": 19626,
           "count": 1,
-          "name": "Gift of Fortune",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
+          "name": "Gift of Fortune"
         },
         {
           "item_id": 19674,
           "count": 1,
-          "name": "Gift of Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/D4E560D3197437F0010DB4B6B2DBEA7D58E9DC27/455854.png"
+          "name": "Gift of Mastery"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
-      ]
-    },
-    {
-      "id": 30694,
-      "name": "The Predator",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Rifle",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
-      "ingredients": [
-        {
-          "item_id": 29175,
-          "count": 1,
-          "name": "The Hunter",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/381F0719363580D4172E2A0BDEA978E1F0059D2A/1205943.png"
-        },
-        {
-          "item_id": 19661,
-          "count": 1,
-          "name": "Gift of The Predator",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/27949D47E6F534574AAFE2D07BF20303729F94A5/455841.png"
-        },
-        {
-          "item_id": 19626,
-          "count": 1,
-          "name": "Gift of Fortune",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
-        },
-        {
-          "item_id": 19674,
-          "count": 1,
-          "name": "Gift of Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/D4E560D3197437F0010DB4B6B2DBEA7D58E9DC27/455854.png"
-        }
-      ],
-      "disciplines": [
-        "Mystic Forge"
       ]
     },
     {
       "id": 30695,
       "name": "Meteorlogicus",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Scepter",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
+      "icon": "https://render.guildwars2.com/file/AC940BF377C5D3EF13B2060D53EF19F1BC34BE48/456020.png",
       "ingredients": [
         {
           "item_id": 29176,
           "count": 1,
-          "name": "Storm",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/AF3EB0E29F4B25AC3F5BE2B7BA64ABC1A62EB30E/1206078.png"
+          "name": "Storm"
         },
         {
           "item_id": 19652,
           "count": 1,
-          "name": "Gift of Meteorlogicus",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/969BCDF249650D93DE26E30A0411782861026267/455832.png"
+          "name": "Gift of Meteorlogicus"
         },
         {
           "item_id": 19626,
           "count": 1,
-          "name": "Gift of Fortune",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
+          "name": "Gift of Fortune"
         },
         {
           "item_id": 19674,
           "count": 1,
-          "name": "Gift of Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/D4E560D3197437F0010DB4B6B2DBEA7D58E9DC27/455854.png"
+          "name": "Gift of Mastery"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
-      ]
-    },
-    {
-      "id": 30696,
-      "name": "The Flameseeker Prophecies",
-      "icon": null,
-      "rarity": "legendary",
-      "type": "shield",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
-      "ingredients": [
-        {
-          "item_id": 29177,
-          "count": 1,
-          "name": "The Chosen",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/488003DB422EC8A580EA4E16D22DF56B4E90F7CA/1206236.png"
-        },
-        {
-          "item_id": 19653,
-          "count": 1,
-          "name": "Gift of The Flameseeker Prophecies",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/2CC3D8EBB4FB1B4BE0BA0AF65C082FC6C6A3DB1C/455833.png"
-        },
-        {
-          "item_id": 19626,
-          "count": 1,
-          "name": "Gift of Fortune",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
-        },
-        {
-          "item_id": 19674,
-          "count": 1,
-          "name": "Gift of Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/D4E560D3197437F0010DB4B6B2DBEA7D58E9DC27/455854.png"
-        }
-      ],
-      "disciplines": [
-        "Mystic Forge"
-      ]
-    },
-    {
-      "id": 30697,
-      "name": "Frenzy",
-      "icon": null,
-      "rarity": "legendary",
-      "type": "Harpoon gun",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
-      "ingredients": [
-        {
-          "item_id": 29179,
-          "count": 1,
-          "name": "Rage",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/A077090AC85279D351200F77267E060C326BF75B/1206366.png"
-        },
-        {
-          "item_id": 19659,
-          "count": 1,
-          "name": "Gift of Frenzy",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/6AC101F5EA0FD3459E404D2FE0FA0F3B942046DE/455839.png"
-        },
-        {
-          "item_id": 19626,
-          "count": 1,
-          "name": "Gift of Fortune",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
-        },
-        {
-          "item_id": 19674,
-          "count": 1,
-          "name": "Gift of Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/D4E560D3197437F0010DB4B6B2DBEA7D58E9DC27/455854.png"
-        }
-      ],
-      "disciplines": [
-        "Mystic Forge"
-      ]
-    },
-    {
-      "id": 30698,
-      "name": "The Bifrost",
-      "icon": null,
-      "rarity": "legendary",
-      "type": "Staff",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
-      "ingredients": [
-        {
-          "item_id": 29180,
-          "count": 1,
-          "name": "The Legend",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/DA7AF6E3D970799A7847B3F10801FC1C1E98109E/1206503.png"
-        },
-        {
-          "item_id": 19654,
-          "count": 1,
-          "name": "Gift of The Bifrost",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/38C9C5C8F3725C196149C01FAD009C9707080B92/455834.png"
-        },
-        {
-          "item_id": 19626,
-          "count": 1,
-          "name": "Gift of Fortune",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
-        },
-        {
-          "item_id": 19674,
-          "count": 1,
-          "name": "Gift of Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/D4E560D3197437F0010DB4B6B2DBEA7D58E9DC27/455854.png"
-        }
-      ],
-      "disciplines": [
-        "Mystic Forge"
       ]
     },
     {
       "id": 30699,
       "name": "Bolt",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Sword",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
+      "icon": "https://render.guildwars2.com/file/FE47E046D10DF27508910869B5EB040F6BBBE793/456026.png",
       "ingredients": [
         {
           "item_id": 29181,
           "count": 1,
-          "name": "Zap",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/4C4FDD15CE97DFD1F13F0BA9B7740FB110F00675/1206760.png"
+          "name": "Zap"
         },
         {
           "item_id": 19655,
           "count": 1,
-          "name": "Gift of Bolt",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/F13FE7EA3950E529C163EBE008F379287194B5B6/455835.png"
+          "name": "Gift of Bolt"
         },
         {
           "item_id": 19626,
           "count": 1,
-          "name": "Gift of Fortune",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
+          "name": "Gift of Fortune"
         },
         {
           "item_id": 19674,
           "count": 1,
-          "name": "Gift of Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/D4E560D3197437F0010DB4B6B2DBEA7D58E9DC27/455854.png"
+          "name": "Gift of Mastery"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
+      ]
+    },
+    {
+      "id": 30688,
+      "name": "The Minstrel",
+      "icon": "https://render.guildwars2.com/file/D3DBEB4FE4C81401AF6EA905FE16E4F3050F540B/456013.png",
+      "ingredients": [
+        {
+          "item_id": 29168,
+          "count": 1,
+          "name": "The Bard"
+        },
+        {
+          "item_id": 19646,
+          "count": 1,
+          "name": "Gift of The Minstrel"
+        },
+        {
+          "item_id": 19626,
+          "count": 1,
+          "name": "Gift of Fortune"
+        },
+        {
+          "item_id": 19674,
+          "count": 1,
+          "name": "Gift of Mastery"
+        }
+      ]
+    },
+    {
+      "id": 30696,
+      "name": "The Flameseeker Prophecies",
+      "icon": "https://render.guildwars2.com/file/BE58181BEA0559E60873ED940D0408D0596B4464/456021.png",
+      "ingredients": [
+        {
+          "item_id": 29177,
+          "count": 1,
+          "name": "The Chosen"
+        },
+        {
+          "item_id": 19653,
+          "count": 1,
+          "name": "Gift of The Flameseeker Prophecies"
+        },
+        {
+          "item_id": 19626,
+          "count": 1,
+          "name": "Gift of Fortune"
+        },
+        {
+          "item_id": 19674,
+          "count": 1,
+          "name": "Gift of Mastery"
+        }
       ]
     },
     {
       "id": 30700,
       "name": "Rodgort",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Torch",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
+      "icon": "https://render.guildwars2.com/file/B1D6CB3AB4017633280ACDB36470F46829FDDD13/456027.png",
       "ingredients": [
         {
           "item_id": 29182,
           "count": 1,
-          "name": "Rodgort's Flame",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/9640FF61723ECC0367B5CC041AC8C50F05C0EC64/1206986.png"
+          "name": "Rodgort's Flame"
         },
         {
           "item_id": 19656,
           "count": 1,
-          "name": "Gift of Rodgort",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/BD08C20160BB5E2D9375A42D56D04D067E6F3515/455836.png"
+          "name": "Gift of Rodgort"
         },
         {
           "item_id": 19626,
           "count": 1,
-          "name": "Gift of Fortune",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
+          "name": "Gift of Fortune"
         },
         {
           "item_id": 19674,
           "count": 1,
-          "name": "Gift of Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/D4E560D3197437F0010DB4B6B2DBEA7D58E9DC27/455854.png"
+          "name": "Gift of Mastery"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
-      ]
-    },
-    {
-      "id": 30701,
-      "name": "Kraitkin",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Trident",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
-      "ingredients": [
-        {
-          "item_id": 29183,
-          "count": 1,
-          "name": "Venom",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/6D2C107DA4507DE3F247D15B54794BD31C73532A/1207112.png"
-        },
-        {
-          "item_id": 19658,
-          "count": 1,
-          "name": "Gift of Kraitkin",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/E27B5358FB714E78445F04AAFC32673578433899/455838.png"
-        },
-        {
-          "item_id": 19626,
-          "count": 1,
-          "name": "Gift of Fortune",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
-        },
-        {
-          "item_id": 19674,
-          "count": 1,
-          "name": "Gift of Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/D4E560D3197437F0010DB4B6B2DBEA7D58E9DC27/455854.png"
-        }
-      ],
-      "disciplines": [
-        "Mystic Forge"
       ]
     },
     {
       "id": 30702,
       "name": "Howler",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Warhorn",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
+      "icon": "https://render.guildwars2.com/file/19E01CC637F4F370B43E132ACEBFD7C6E1570DE7/456029.png",
       "ingredients": [
         {
           "item_id": 29184,
           "count": 1,
-          "name": "Howl",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/FF282CD37AD618457F6878356739587916E5BF17/1207245.png"
+          "name": "Howl"
         },
         {
           "item_id": 19662,
           "count": 1,
-          "name": "Gift of Howler",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/7E450749DC2EA72121C4D5DD4BEDB90AD5CD47B2/455842.png"
+          "name": "Gift of Howler"
         },
         {
           "item_id": 19626,
           "count": 1,
-          "name": "Gift of Fortune",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
+          "name": "Gift of Fortune"
         },
         {
           "item_id": 19674,
           "count": 1,
-          "name": "Gift of Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/D4E560D3197437F0010DB4B6B2DBEA7D58E9DC27/455854.png"
+          "name": "Gift of Mastery"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
       ]
     },
     {
       "id": 30703,
       "name": "Sunrise",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Greatsword",
-      "flags": [],
-      "description": "{{Flavor|This weapon is used to craft the legendary greatsword Eternity by combining it in the Mystic Forge with:<br>• Twilight<br>• 5 Piles of Crystalline Dust<br>• 10 Philosopher's Stones}}",
-      "recipeId": null,
-      "output_count": 1,
+      "icon": "https://render.guildwars2.com/file/EFF16C4F19792627355DC294E6D7093F544921E7/456030.png",
       "ingredients": [
         {
           "item_id": 29169,
           "count": 1,
-          "name": "Dawn",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/3FFD779A1401D250E6FBAABB1E544DF5FFB3C9DD/1202490.png"
+          "name": "Dawn"
         },
         {
           "item_id": 19647,
           "count": 1,
-          "name": "Gift of Sunrise",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/01D07FABAE26C0E5240892B00DA7AF90AB0EA022/455828.png"
+          "name": "Gift of Sunrise"
         },
         {
           "item_id": 19626,
           "count": 1,
-          "name": "Gift of Fortune",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
+          "name": "Gift of Fortune"
         },
         {
           "item_id": 19674,
           "count": 1,
-          "name": "Gift of Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/D4E560D3197437F0010DB4B6B2DBEA7D58E9DC27/455854.png"
+          "name": "Gift of Mastery"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
       ]
     },
     {
       "id": 30704,
       "name": "Twilight",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Greatsword",
-      "flags": [],
-      "description": "{{Flavor|This weapon is used to craft the legendary greatsword Eternity by combining it in the Mystic Forge with:<br>• Sunrise<br>• 5 Piles of Crystalline Dust<br>• 10 Philosopher's Stones}}",
-      "recipeId": null,
-      "output_count": 1,
+      "icon": "https://render.guildwars2.com/file/CE3AF0B7B9BB6244726779F5B6A930541BA6C15F/456031.png",
       "ingredients": [
         {
           "item_id": 29185,
           "count": 1,
-          "name": "Dusk",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/6BE1D2BE3BAE4A9B08CF6EB1AFFFA4F20D7F9091/1202492.png"
+          "name": "Dusk"
         },
         {
           "item_id": 19648,
           "count": 1,
-          "name": "Gift of Twilight",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/01D07FABAE26C0E5240892B00DA7AF90AB0EA022/455828.png"
-        },
-        {
-          "item_id": 19674,
-          "count": 1,
-          "name": "Gift of Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/D4E560D3197437F0010DB4B6B2DBEA7D58E9DC27/455854.png"
+          "name": "Gift of Twilight"
         },
         {
           "item_id": 19626,
           "count": 1,
-          "name": "Gift of Fortune",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
+          "name": "Gift of Fortune"
+        },
+        {
+          "item_id": 19674,
+          "count": 1,
+          "name": "Gift of Mastery"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
       ]
     },
     {
-      "id": 71383,
-      "name": "Nevermore",
-      "icon": null,
-      "rarity": "legendary",
-      "type": "staff",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
+      "id": 30690,
+      "name": "The Juggernaut",
+      "icon": "https://render.guildwars2.com/file/F9FAEDF77052A514E876145908B3B3346314A13E/456015.png",
       "ingredients": [
         {
-          "item_id": 74068,
+          "item_id": 29170,
           "count": 1,
-          "name": "The Raven Staff",
-          "rarity": "Ascended",
-          "icon": "https://render.guildwars2.com/file/ABBCE10A62C94F9DA832377DE7D063615E44176C/1206519.png"
+          "name": "The Colossus"
         },
         {
-          "item_id": 71820,
+          "item_id": 19649,
           "count": 1,
-          "name": "Mystic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
+          "name": "Gift of The Juggernaut"
         },
         {
-          "item_id": 74300,
+          "item_id": 19626,
           "count": 1,
-          "name": "Gift of Nevermore",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/38C9C5C8F3725C196149C01FAD009C9707080B92/455834.png"
+          "name": "Gift of Fortune"
         },
         {
-          "item_id": 73239,
+          "item_id": 19674,
           "count": 1,
-          "name": "Gift of Maguuma Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/B0051EB5FF730C9EF7C2A3781D3F9B732D4D1A55/455857.png"
+          "name": "Gift of Mastery"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
       ]
     },
     {
-      "id": 72713,
-      "name": "HOPE",
-      "icon": null,
-      "rarity": "legendary",
-      "type": "pistol",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
+      "id": 30685,
+      "name": "Kudzu",
+      "icon": "https://render.guildwars2.com/file/B604C764D3E19E391F5E24CCFBC414500606BD29/456010.png",
       "ingredients": [
         {
-          "item_id": 76399,
+          "item_id": 29172,
           "count": 1,
-          "name": "Prototype",
-          "rarity": "Ascended",
-          "icon": "https://render.guildwars2.com/file/A1F4414914050FFF403603AF9CC1131E5DF4600E/1204305.png"
+          "name": "Leaf of Kudzu"
         },
         {
-          "item_id": 71820,
+          "item_id": 19644,
           "count": 1,
-          "name": "Mystic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
+          "name": "Gift of Kudzu"
         },
         {
-          "item_id": 77086,
+          "item_id": 19626,
           "count": 1,
-          "name": "Gift of HOPE",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/C4CE12E8D701F767F47113911EA80DBF78485C75/455831.png"
+          "name": "Gift of Fortune"
         },
         {
-          "item_id": 73239,
+          "item_id": 19674,
           "count": 1,
-          "name": "Gift of Maguuma Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/B0051EB5FF730C9EF7C2A3781D3F9B732D4D1A55/455857.png"
+          "name": "Gift of Mastery"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
+      ]
+    },
+    {
+      "id": 30694,
+      "name": "The Predator",
+      "icon": "https://render.guildwars2.com/file/3ECD99482DD865AA7D42B2EF6AFEFA705294555C/456019.png",
+      "ingredients": [
+        {
+          "item_id": 29175,
+          "count": 1,
+          "name": "The Hunter"
+        },
+        {
+          "item_id": 19661,
+          "count": 1,
+          "name": "Gift of The Predator"
+        },
+        {
+          "item_id": 19626,
+          "count": 1,
+          "name": "Gift of Fortune"
+        },
+        {
+          "item_id": 19674,
+          "count": 1,
+          "name": "Gift of Mastery"
+        }
+      ]
+    },
+    {
+      "id": 30686,
+      "name": "The Dreamer",
+      "icon": "https://render.guildwars2.com/file/98F0ED6A7F7A310FCE6D161C0B36B0071E4D1917/456011.png",
+      "ingredients": [
+        {
+          "item_id": 29178,
+          "count": 1,
+          "name": "The Lover"
+        },
+        {
+          "item_id": 19660,
+          "count": 1,
+          "name": "Gift of The Dreamer"
+        },
+        {
+          "item_id": 19626,
+          "count": 1,
+          "name": "Gift of Fortune"
+        },
+        {
+          "item_id": 19674,
+          "count": 1,
+          "name": "Gift of Mastery"
+        }
+      ]
+    },
+    {
+      "id": 30698,
+      "name": "The Bifrost",
+      "icon": "https://render.guildwars2.com/file/FD221A90427ADBD29B7E2DF8BDAF98BB16391162/456025.png",
+      "ingredients": [
+        {
+          "item_id": 29180,
+          "count": 1,
+          "name": "The Legend"
+        },
+        {
+          "item_id": 19654,
+          "count": 1,
+          "name": "Gift of The Bifrost"
+        },
+        {
+          "item_id": 19626,
+          "count": 1,
+          "name": "Gift of Fortune"
+        },
+        {
+          "item_id": 19674,
+          "count": 1,
+          "name": "Gift of Mastery"
+        }
+      ]
+    },
+    {
+      "id": 30697,
+      "name": "Frenzy",
+      "icon": "https://render.guildwars2.com/file/67EB25E29BA73D96B34523C02B256516DD60DA06/456024.png",
+      "ingredients": [
+        {
+          "item_id": 29179,
+          "count": 1,
+          "name": "Rage (weapon)"
+        },
+        {
+          "item_id": 19659,
+          "count": 1,
+          "name": "Gift of Frenzy"
+        },
+        {
+          "item_id": 19626,
+          "count": 1,
+          "name": "Gift of Fortune"
+        },
+        {
+          "item_id": 19674,
+          "count": 1,
+          "name": "Gift of Mastery"
+        }
+      ]
+    },
+    {
+      "id": 30691,
+      "name": "Kamohoali'i Kotaki",
+      "icon": "https://render.guildwars2.com/file/4705EC549A3296F493312C4018754816175E5D28/456016.png",
+      "ingredients": [
+        {
+          "item_id": 29171,
+          "count": 1,
+          "name": "Carcharias"
+        },
+        {
+          "item_id": 19657,
+          "count": 1,
+          "name": "Gift of Kamohoali'i Kotaki"
+        },
+        {
+          "item_id": 19626,
+          "count": 1,
+          "name": "Gift of Fortune"
+        },
+        {
+          "item_id": 19674,
+          "count": 1,
+          "name": "Gift of Mastery"
+        }
+      ]
+    },
+    {
+      "id": 30701,
+      "name": "Kraitkin",
+      "icon": "https://render.guildwars2.com/file/1FAD3D4BE1FA503C49FCF532582867FB060664E4/456028.png",
+      "ingredients": [
+        {
+          "item_id": 29183,
+          "count": 1,
+          "name": "Venom (weapon)"
+        },
+        {
+          "item_id": 19658,
+          "count": 1,
+          "name": "Gift of Kraitkin"
+        },
+        {
+          "item_id": 19626,
+          "count": 1,
+          "name": "Gift of Fortune"
+        },
+        {
+          "item_id": 19674,
+          "count": 1,
+          "name": "Gift of Mastery"
+        }
       ]
     },
     {
       "id": 76158,
       "name": "Astralaria",
-      "icon": null,
-      "rarity": "legendary",
-      "type": "axe",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
+      "icon": "https://render.guildwars2.com/file/13B9B1A4A85E775E267D33B6B7FA2D436DEA0BA1/1200325.png",
       "ingredients": [
         {
           "item_id": 71426,
           "count": 1,
-          "name": "The Mechanism",
-          "rarity": "Ascended",
-          "icon": "https://render.guildwars2.com/file/C6C697BAF9D1092F5626CE39016DB0CCA19169C2/1200331.png"
-        },
-        {
-          "item_id": 71820,
-          "count": 1,
-          "name": "Mystic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
+          "name": "The Mechanism"
         },
         {
           "item_id": 71972,
           "count": 1,
-          "name": "Gift of Astralaria",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/044F250F27EF97CFC2BD4AC4E61E650EEA3E0E05/455806.png"
-        },
-        {
-          "item_id": 73239,
-          "count": 1,
-          "name": "Gift of Maguuma Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/B0051EB5FF730C9EF7C2A3781D3F9B732D4D1A55/455857.png"
-        }
-      ],
-      "disciplines": [
-        "Mystic Forge"
-      ]
-    },
-    {
-      "id": 78556,
-      "name": "Chuka and Champawat",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "short bow",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
-      "ingredients": [
-        {
-          "item_id": 78425,
-          "count": 1,
-          "name": "Tigris",
-          "rarity": "Ascended",
-          "icon": "https://render.guildwars2.com/file/F516F0D265E291979E61DEC7C2E4433EB0580DF4/1423763.png"
+          "name": "Gift of Astralaria"
         },
         {
           "item_id": 71820,
           "count": 1,
-          "name": "Mystic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
-        },
-        {
-          "item_id": 78627,
-          "count": 1,
-          "name": "Gift of Chuka and Champawat",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/D43A06A81206563FFB225B070507EDC50EDE1FC6/1423952.png"
+          "name": "Mystic Tribute"
         },
         {
           "item_id": 73239,
           "count": 1,
-          "name": "Gift of Maguuma Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/B0051EB5FF730C9EF7C2A3781D3F9B732D4D1A55/455857.png"
+          "name": "Gift of Maguuma Mastery"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
-      ]
-    },
-    {
-      "id": 79562,
-      "name": "Eureka",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "mace",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
-      "ingredients": [
-        {
-          "item_id": 79570,
-          "count": 1,
-          "name": "Endeavor",
-          "rarity": "Ascended",
-          "icon": "https://render.guildwars2.com/file/9A23DDEBA7B773C7B5C755537E7541E6C674615E/1493254.png"
-        },
-        {
-          "item_id": 71820,
-          "count": 1,
-          "name": "Mystic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
-        },
-        {
-          "item_id": 79419,
-          "count": 1,
-          "name": "Gift of Eureka",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/251BB8EBB564FE90FA68B1C4461011989CFF0AF1/1493242.png"
-        },
-        {
-          "item_id": 73239,
-          "count": 1,
-          "name": "Gift of Maguuma Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/B0051EB5FF730C9EF7C2A3781D3F9B732D4D1A55/455857.png"
-        }
-      ],
-      "disciplines": [
-        "Mystic Forge"
-      ]
-    },
-    {
-      "id": 79802,
-      "name": "Shooshadoo",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "shield",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
-      "ingredients": [
-        {
-          "item_id": 79836,
-          "count": 1,
-          "name": "Friendship",
-          "rarity": "Ascended",
-          "icon": "https://render.guildwars2.com/file/A90B05EE0B1D025EE2C241E8452278FC347C655B/1601583.png"
-        },
-        {
-          "item_id": 71820,
-          "count": 1,
-          "name": "Mystic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
-        },
-        {
-          "item_id": 79839,
-          "count": 1,
-          "name": "Gift of Shooshadoo",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/A4442AF1DC9739710A7D6FE43102D805A1D9F1CA/1601468.png"
-        },
-        {
-          "item_id": 73239,
-          "count": 1,
-          "name": "Gift of Maguuma Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/B0051EB5FF730C9EF7C2A3781D3F9B732D4D1A55/455857.png"
-        }
-      ],
-      "disciplines": [
-        "Mystic Forge"
-      ]
-    },
-    {
-      "id": 80488,
-      "name": "The HMS Divinity",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Rifle",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
-      "ingredients": [
-        {
-          "item_id": 80135,
-          "count": 1,
-          "name": "Man o' War",
-          "rarity": "Ascended",
-          "icon": "https://render.guildwars2.com/file/9ACA4C3802AE48C7509ED5076BAC259A0C9F0623/1634161.png"
-        },
-        {
-          "item_id": 80650,
-          "count": 1,
-          "name": "Gift of Divinity",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/A927497D0A7AA3A643C8BABD4820D50D370C135A/1633956.png"
-        },
-        {
-          "item_id": 71820,
-          "count": 1,
-          "name": "Mystic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
-        },
-        {
-          "item_id": 73239,
-          "count": 1,
-          "name": "Gift of Maguuma Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/B0051EB5FF730C9EF7C2A3781D3F9B732D4D1A55/455857.png"
-        }
-      ],
-      "disciplines": [
-        "Mystic Forge"
-      ]
-    },
-    {
-      "id": 81206,
-      "name": "Flames of War",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Torch",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
-      "ingredients": [
-        {
-          "item_id": 81022,
-          "count": 1,
-          "name": "Liturgy",
-          "rarity": "Ascended",
-          "icon": "https://render.guildwars2.com/file/9D765005D5A0DDECEEE1AB4113019303A14DA3A0/1676636.png"
-        },
-        {
-          "item_id": 81144,
-          "count": 1,
-          "name": "Gift of Balthazar",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/1CED630F1B15B32FCA06FF00FE32382BB85C4F0F/1676633.png"
-        },
-        {
-          "item_id": 71820,
-          "count": 1,
-          "name": "Mystic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
-        },
-        {
-          "item_id": 73239,
-          "count": 1,
-          "name": "Gift of Maguuma Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/B0051EB5FF730C9EF7C2A3781D3F9B732D4D1A55/455857.png"
-        }
-      ],
-      "disciplines": [
-        "Mystic Forge"
-      ]
-    },
-    {
-      "id": 81839,
-      "name": "Sharur",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Hammer",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
-      "ingredients": [
-        {
-          "item_id": 81634,
-          "count": 1,
-          "name": "Might of Arah",
-          "rarity": "Ascended",
-          "icon": "https://render.guildwars2.com/file/189678065094CA134D4D6A4B319AF7F9A8095D62/1729257.png"
-        },
-        {
-          "item_id": 81684,
-          "count": 1,
-          "name": "Gift of Arah",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/274CDF6894AF4549DD40434CEA0B6FB15759E0FF/1729254.png"
-        },
-        {
-          "item_id": 71820,
-          "count": 1,
-          "name": "Mystic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
-        },
-        {
-          "item_id": 73239,
-          "count": 1,
-          "name": "Gift of Maguuma Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/B0051EB5FF730C9EF7C2A3781D3F9B732D4D1A55/455857.png"
-        }
-      ],
-      "disciplines": [
-        "Mystic Forge"
-      ]
-    },
-    {
-      "id": 81957,
-      "name": "The Shining Blade",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Sword",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
-      "ingredients": [
-        {
-          "item_id": 81812,
-          "count": 1,
-          "name": "Save the Queen",
-          "rarity": "Ascended",
-          "icon": "https://render.guildwars2.com/file/42A7AE057C1356A235703AB567C1F0FF54F8A2A1/1729773.png"
-        },
-        {
-          "item_id": 82003,
-          "count": 1,
-          "name": "Gift of the Blade",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/AECB050C0C4978616EC8D51248B64700132B9A38/1729770.png"
-        },
-        {
-          "item_id": 71820,
-          "count": 1,
-          "name": "Mystic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
-        },
-        {
-          "item_id": 73239,
-          "count": 1,
-          "name": "Gift of Maguuma Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/B0051EB5FF730C9EF7C2A3781D3F9B732D4D1A55/455857.png"
-        }
-      ],
-      "disciplines": [
-        "Mystic Forge"
-      ]
-    },
-    {
-      "id": 86098,
-      "name": "The Binding of Ipos",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "focus",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
-      "ingredients": [
-        {
-          "item_id": 86097,
-          "count": 1,
-          "name": "Ars Goetia",
-          "rarity": "Ascended",
-          "icon": "https://render.guildwars2.com/file/A2950D42096E04C5AF010B6C0A7B0F50563FC5C3/1894815.png"
-        },
-        {
-          "item_id": 71820,
-          "count": 1,
-          "name": "Mystic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
-        },
-        {
-          "item_id": 85744,
-          "count": 1,
-          "name": "Gift of Ipos",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/0FB6ADF503D70A2F7D144E18D2AF4597F7F5C145/1894812.png"
-        },
-        {
-          "item_id": 73239,
-          "count": 1,
-          "name": "Gift of Maguuma Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/B0051EB5FF730C9EF7C2A3781D3F9B732D4D1A55/455857.png"
-        }
-      ],
-      "disciplines": [
-        "Mystic Forge"
       ]
     },
     {
       "id": 87109,
       "name": "Claw of the Khan-Ur",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Dagger",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
+      "icon": "https://render.guildwars2.com/file/0F210EEC4136273F5224D21C28F50B48B4AA5756/1947147.png",
       "ingredients": [
         {
           "item_id": 87037,
           "count": 1,
-          "name": "Claw of Resolution",
-          "rarity": "Ascended",
-          "icon": "https://render.guildwars2.com/file/C82F9903EEC310BA73E5563FA4CD93015FE0DBE4/1947151.png"
+          "name": "Claw of Resolution"
         },
         {
           "item_id": 87115,
           "count": 1,
-          "name": "Gift of the Four Legions",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/14510203049C75A43102BE777AF8E62B452D4FDE/1947148.png"
+          "name": "Gift of the Four Legions"
         },
         {
           "item_id": 71820,
           "count": 1,
-          "name": "Mystic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
+          "name": "Mystic Tribute"
         },
         {
           "item_id": 73239,
           "count": 1,
-          "name": "Gift of Maguuma Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/B0051EB5FF730C9EF7C2A3781D3F9B732D4D1A55/455857.png"
+          "name": "Gift of Maguuma Mastery"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
       ]
     },
     {
-      "id": 87687,
-      "name": "Verdarach",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Warhorn",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
+      "id": 79562,
+      "name": "Eureka",
+      "icon": "https://render.guildwars2.com/file/D24F4476F94842E4A8B1F9650DA92A72B590DC02/1493252.png",
       "ingredients": [
         {
-          "item_id": 87764,
+          "item_id": 79570,
           "count": 1,
-          "name": "Call of the Void",
-          "rarity": "Ascended",
-          "icon": "https://render.guildwars2.com/file/F45DECF538174C6F582F0E5BCF484749A7B00EB0/1999149.png"
+          "name": "Endeavor"
         },
         {
-          "item_id": 88060,
+          "item_id": 79419,
           "count": 1,
-          "name": "Gift of Verdarach",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/1E4C0192BEFB10380C91675D65DB07AAD5A192D3/1999145.png"
+          "name": "Gift of Eureka"
         },
         {
           "item_id": 71820,
           "count": 1,
-          "name": "Mystic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
+          "name": "Mystic Tribute"
         },
         {
           "item_id": 73239,
           "count": 1,
-          "name": "Gift of Maguuma Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/B0051EB5FF730C9EF7C2A3781D3F9B732D4D1A55/455857.png"
+          "name": "Gift of Maguuma Mastery"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
+      ]
+    },
+    {
+      "id": 72713,
+      "name": "HOPE",
+      "icon": "https://render.guildwars2.com/file/08DBF1507C304507F618C0C4217E96074E1DD4EB/1204299.png",
+      "ingredients": [
+        {
+          "item_id": 76399,
+          "count": 1,
+          "name": "Prototype"
+        },
+        {
+          "item_id": 77086,
+          "count": 1,
+          "name": "Gift of HOPE"
+        },
+        {
+          "item_id": 71820,
+          "count": 1,
+          "name": "Mystic Tribute"
+        },
+        {
+          "item_id": 73239,
+          "count": 1,
+          "name": "Gift of Maguuma Mastery"
+        }
       ]
     },
     {
       "id": 88576,
       "name": "Xiuquatl",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Scepter",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
+      "icon": "https://render.guildwars2.com/file/B51C094561D8D8DD30B8006E3DB84C149B3F1D90/2038676.png",
       "ingredients": [
         {
           "item_id": 88851,
           "count": 1,
-          "name": "Tlehco",
-          "rarity": "Ascended",
-          "icon": "https://render.guildwars2.com/file/942B656D53FCB415C42B659002A673AD0572B2C4/2038679.png"
+          "name": "Tlehco"
         },
         {
           "item_id": 88500,
           "count": 1,
-          "name": "Gift of Xiuquatl",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/05622A45BE62CB2A410F061D9D4D287F99FDFF00/2038675.png"
+          "name": "Gift of Xiuquatl"
         },
         {
           "item_id": 71820,
           "count": 1,
-          "name": "Mystic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
+          "name": "Mystic Tribute"
         },
         {
           "item_id": 73239,
           "count": 1,
-          "name": "Gift of Maguuma Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/B0051EB5FF730C9EF7C2A3781D3F9B732D4D1A55/455857.png"
+          "name": "Gift of Maguuma Mastery"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
       ]
     },
     {
-      "id": 89854,
-      "name": "Pharus",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Longbow",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
+      "id": 81957,
+      "name": "The Shining Blade",
+      "icon": "https://render.guildwars2.com/file/DB4197185C097D04569265051654AA121F459A1D/1729769.png",
       "ingredients": [
         {
-          "item_id": 89886,
+          "item_id": 81812,
           "count": 1,
-          "name": "Spero",
-          "rarity": "Ascended",
-          "icon": "https://render.guildwars2.com/file/604FF1B55057909660B316047EBBD9C074C002AC/2083167.png"
+          "name": "Save the Queen"
         },
         {
-          "item_id": 89445,
+          "item_id": 82003,
           "count": 1,
-          "name": "Gift of Pharus",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/4C54E70C4B19CF4F10587E4840152E0F052155D9/2083164.png"
+          "name": "Gift of the Blade"
         },
         {
           "item_id": 71820,
           "count": 1,
-          "name": "Mystic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
+          "name": "Mystic Tribute"
         },
         {
           "item_id": 73239,
           "count": 1,
-          "name": "Gift of Maguuma Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/B0051EB5FF730C9EF7C2A3781D3F9B732D4D1A55/455857.png"
+          "name": "Gift of Maguuma Mastery"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
+      ]
+    },
+    {
+      "id": 86098,
+      "name": "The Binding of Ipos",
+      "icon": "https://render.guildwars2.com/file/2C2D04DA23E54103AD4C082033090D78A91BA0EE/1894811.png",
+      "ingredients": [
+        {
+          "item_id": 86097,
+          "count": 1,
+          "name": "Ars Goetia"
+        },
+        {
+          "item_id": 85744,
+          "count": 1,
+          "name": "Gift of Ipos"
+        },
+        {
+          "item_id": 71820,
+          "count": 1,
+          "name": "Mystic Tribute"
+        },
+        {
+          "item_id": 73239,
+          "count": 1,
+          "name": "Gift of Maguuma Mastery"
+        }
+      ]
+    },
+    {
+      "id": 79802,
+      "name": "Shooshadoo",
+      "icon": "https://render.guildwars2.com/file/7EE6042646197A0B6A0EF21E419645ED175564F5/1601552.png",
+      "ingredients": [
+        {
+          "item_id": 79836,
+          "count": 1,
+          "name": "Friendship"
+        },
+        {
+          "item_id": 79839,
+          "count": 1,
+          "name": "Gift of Shooshadoo"
+        },
+        {
+          "item_id": 71820,
+          "count": 1,
+          "name": "Mystic Tribute"
+        },
+        {
+          "item_id": 73239,
+          "count": 1,
+          "name": "Gift of Maguuma Mastery"
+        }
+      ]
+    },
+    {
+      "id": 81206,
+      "name": "Flames of War",
+      "icon": "https://render.guildwars2.com/file/0D4399FD6BC23DEF9DB32CBC49029C93682FFBC9/1676632.png",
+      "ingredients": [
+        {
+          "item_id": 81022,
+          "count": 1,
+          "name": "Liturgy"
+        },
+        {
+          "item_id": 81144,
+          "count": 1,
+          "name": "Gift of Balthazar"
+        },
+        {
+          "item_id": 71820,
+          "count": 1,
+          "name": "Mystic Tribute"
+        },
+        {
+          "item_id": 73239,
+          "count": 1,
+          "name": "Gift of Maguuma Mastery"
+        }
+      ]
+    },
+    {
+      "id": 87687,
+      "name": "Verdarach",
+      "icon": "https://render.guildwars2.com/file/C791E818A1AC06DB5A61E239C1DB6CDF4F7D69E6/1999146.png",
+      "ingredients": [
+        {
+          "item_id": 87764,
+          "count": 1,
+          "name": "Call of the Void"
+        },
+        {
+          "item_id": 88060,
+          "count": 1,
+          "name": "Gift of Verdarach"
+        },
+        {
+          "item_id": 71820,
+          "count": 1,
+          "name": "Mystic Tribute"
+        },
+        {
+          "item_id": 73239,
+          "count": 1,
+          "name": "Gift of Maguuma Mastery"
+        }
       ]
     },
     {
       "id": 90551,
       "name": "Exordium",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Greatsword",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
+      "icon": "https://render.guildwars2.com/file/DCFDE7D52BBB71A34C06987C1798D5FDDC74B94A/2140499.png",
       "ingredients": [
         {
           "item_id": 90883,
           "count": 1,
-          "name": "Exitare",
-          "rarity": "Ascended",
-          "icon": "https://render.guildwars2.com/file/9C4A2134321B7AA3A8EE95E72A55E99DE6017268/2140502.png"
-        },
-        {
-          "item_id": 71820,
-          "count": 1,
-          "name": "Mystic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/62A0F109C444E275E966B9A903D63FFE99540BAD/455807.png"
+          "name": "Exitare"
         },
         {
           "item_id": 90893,
           "count": 1,
-          "name": "Gift of Exordium",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/F9EBDC70DE7B1AFB0E03F10B3BB20063E693FC6E/2140498.png"
+          "name": "Gift of Exordium"
+        },
+        {
+          "item_id": 71820,
+          "count": 1,
+          "name": "Mystic Tribute"
         },
         {
           "item_id": 73239,
           "count": 1,
-          "name": "Gift of Maguuma Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/B0051EB5FF730C9EF7C2A3781D3F9B732D4D1A55/455857.png"
+          "name": "Gift of Maguuma Mastery"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
       ]
     },
     {
-      "id": 95612,
-      "name": "Aurene's Tail",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Mace",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
+      "id": 81839,
+      "name": "Sharur",
+      "icon": "https://render.guildwars2.com/file/BD331EF87CDCD678D22D4DF9B509E22C4606AAB6/1729253.png",
       "ingredients": [
         {
-          "item_id": 95846,
+          "item_id": 81634,
           "count": 1,
-          "name": "Gift of Aurene's Tail",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/E8EDB03701FB9A25B5C0C836F39B077DFCE6B7A2/2595122.png"
+          "name": "Might of Arah"
         },
         {
-          "item_id": 96827,
+          "item_id": 81684,
           "count": 1,
-          "name": "Dragon's Tail",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/CA6137E93A06312D0FF51B1EAA9820DECAD93F69/2595161.png"
+          "name": "Gift of Arah"
         },
         {
-          "item_id": 96033,
+          "item_id": 71820,
           "count": 1,
-          "name": "Gift of Jade Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/506777A2D87CD5D641E3F32FBD5495C80811197D/2595108.png"
+          "name": "Mystic Tribute"
         },
         {
-          "item_id": 96137,
+          "item_id": 73239,
           "count": 1,
-          "name": "Draconic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/9AC3F5DBA9B52A0D0A7BCD4DAE03D5F073040D43/2594263.png"
+          "name": "Gift of Maguuma Mastery"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
       ]
     },
     {
-      "id": 95675,
-      "name": "Aurene's Fang",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Sword",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
+      "id": 89854,
+      "name": "Pharus",
+      "icon": "https://render.guildwars2.com/file/D2C5CF133804E1062B08370044E774F854F107F5/2083170.png",
       "ingredients": [
         {
-          "item_id": 96790,
+          "item_id": 89886,
           "count": 1,
-          "name": "Gift of Aurene's Fang",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/FEFCA0572B0F37415F0CDA450403280D54F557D9/2595129.png"
+          "name": "Spero"
         },
         {
-          "item_id": 95994,
+          "item_id": 89445,
           "count": 1,
-          "name": "Dragon's Fang",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/24F07065A51E4BE8F00F9573FF76B221BAAAA6D8/2596936.png"
+          "name": "Gift of Pharus"
         },
         {
-          "item_id": 96033,
+          "item_id": 71820,
           "count": 1,
-          "name": "Gift of Jade Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/506777A2D87CD5D641E3F32FBD5495C80811197D/2595108.png"
+          "name": "Mystic Tribute"
         },
         {
-          "item_id": 96137,
+          "item_id": 73239,
           "count": 1,
-          "name": "Draconic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/9AC3F5DBA9B52A0D0A7BCD4DAE03D5F073040D43/2594263.png"
+          "name": "Gift of Maguuma Mastery"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
       ]
     },
     {
-      "id": 95684,
-      "name": "Aurene's Weight",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Hammer",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
+      "id": 80488,
+      "name": "The HMS Divinity",
+      "icon": "https://render.guildwars2.com/file/0E9706D871154B6D43B62CC2969C2108905B9A12/1634157.png",
       "ingredients": [
         {
-          "item_id": 96161,
+          "item_id": 80135,
           "count": 1,
-          "name": "Gift of Aurene's Weight",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/D40E40AE21F2D53907D13E3B27DEE7BFE5F094DF/2595120.png"
+          "name": "Man o' War"
         },
         {
-          "item_id": 95920,
+          "item_id": 80650,
           "count": 1,
-          "name": "Dragon's Weight",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/7A9D0C591BD81B32B1605146AF0D28C2E14B5FE3/2595013.png"
+          "name": "Gift of Divinity"
         },
         {
-          "item_id": 96033,
+          "item_id": 71820,
           "count": 1,
-          "name": "Gift of Jade Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/506777A2D87CD5D641E3F32FBD5495C80811197D/2595108.png"
+          "name": "Mystic Tribute"
         },
         {
-          "item_id": 96137,
+          "item_id": 73239,
           "count": 1,
-          "name": "Draconic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/9AC3F5DBA9B52A0D0A7BCD4DAE03D5F073040D43/2594263.png"
+          "name": "Gift of Maguuma Mastery"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
       ]
     },
     {
-      "id": 95808,
-      "name": "Aurene's Argument",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Pistol",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
+      "id": 78556,
+      "name": "Chuka and Champawat",
+      "icon": "https://render.guildwars2.com/file/6AA4DCD7BFD228EF1658DE017FF114700260D316/1423757.png",
       "ingredients": [
         {
-          "item_id": 96493,
+          "item_id": 78425,
           "count": 1,
-          "name": "Gift of Aurene's Argument",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/EA01D13A78A39A7B6BF308AF6324C6D212020CB2/2595123.png"
+          "name": "Tigris"
         },
         {
-          "item_id": 96915,
+          "item_id": 78627,
           "count": 1,
-          "name": "Dragon's Argument",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/29C00175D8E708FB01131369E6C1BCEEBDB653B0/2595775.png"
+          "name": "Gift of Chuka and Champawat"
         },
         {
-          "item_id": 96033,
+          "item_id": 71820,
           "count": 1,
-          "name": "Gift of Jade Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/506777A2D87CD5D641E3F32FBD5495C80811197D/2595108.png"
+          "name": "Mystic Tribute"
         },
         {
-          "item_id": 96137,
+          "item_id": 73239,
           "count": 1,
-          "name": "Draconic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/9AC3F5DBA9B52A0D0A7BCD4DAE03D5F073040D43/2594263.png"
+          "name": "Gift of Maguuma Mastery"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
       ]
     },
     {
-      "id": 96028,
-      "name": "Aurene's Scale",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Shield",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
+      "id": 71383,
+      "name": "Nevermore",
+      "icon": "https://render.guildwars2.com/file/5346383A9218504978A57642D9F664DB6EE9984D/1206505.png",
       "ingredients": [
         {
-          "item_id": 96073,
+          "item_id": 74068,
           "count": 1,
-          "name": "Gift of Aurene's Scale",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/93C21D2E6EA0E6D5D6F9E7CF04793C07C00E1395/2595126.png"
+          "name": "The Raven Staff"
         },
         {
-          "item_id": 97691,
+          "item_id": 74300,
           "count": 1,
-          "name": "Dragon's Scale",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/E206FB121E7351AE15E69DC961CAE5DF4C56A6C1/2596830.png"
+          "name": "Gift of Nevermore"
         },
         {
-          "item_id": 96033,
+          "item_id": 71820,
           "count": 1,
-          "name": "Gift of Jade Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/506777A2D87CD5D641E3F32FBD5495C80811197D/2595108.png"
+          "name": "Mystic Tribute"
         },
         {
-          "item_id": 96137,
+          "item_id": 73239,
           "count": 1,
-          "name": "Draconic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/9AC3F5DBA9B52A0D0A7BCD4DAE03D5F073040D43/2594263.png"
+          "name": "Gift of Maguuma Mastery"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
-      ]
-    },
-    {
-      "id": 96203,
-      "name": "Aurene's Claw",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Dagger",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
-      "ingredients": [
-        {
-          "item_id": 97066,
-          "count": 1,
-          "name": "Gift of Aurene's Claw",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/7BF8FFE4251DDD4FA73D63F331C9CC6231E6136F/2595117.png"
-        },
-        {
-          "item_id": 95967,
-          "count": 1,
-          "name": "Dragon's Claw",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/4B139E1101030276540A21FEBBC30AE3B9BD80B8/2594360.png"
-        },
-        {
-          "item_id": 96033,
-          "count": 1,
-          "name": "Gift of Jade Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/506777A2D87CD5D641E3F32FBD5495C80811197D/2595108.png"
-        },
-        {
-          "item_id": 96137,
-          "count": 1,
-          "name": "Draconic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/9AC3F5DBA9B52A0D0A7BCD4DAE03D5F073040D43/2594263.png"
-        }
-      ],
-      "disciplines": [
-        "Mystic Forge"
-      ]
-    },
-    {
-      "id": 96221,
-      "name": "Aurene's Wisdom",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Scepter",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
-      "ingredients": [
-        {
-          "item_id": 97552,
-          "count": 1,
-          "name": "Gift of Aurene's Wisdom",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/D60C0E0D3FE89791F91172C8C90C0F97E1BD380E/2595125.png"
-        },
-        {
-          "item_id": 96193,
-          "count": 1,
-          "name": "Dragon's Wisdom",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/B29531A293E87F083F09E21EDBC0C4F0032DF051/2596778.png"
-        },
-        {
-          "item_id": 96033,
-          "count": 1,
-          "name": "Gift of Jade Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/506777A2D87CD5D641E3F32FBD5495C80811197D/2595108.png"
-        },
-        {
-          "item_id": 96137,
-          "count": 1,
-          "name": "Draconic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/9AC3F5DBA9B52A0D0A7BCD4DAE03D5F073040D43/2594263.png"
-        }
-      ],
-      "disciplines": [
-        "Mystic Forge"
-      ]
-    },
-    {
-      "id": 96356,
-      "name": "Aurene's Bite",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Greatsword",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
-      "ingredients": [
-        {
-          "item_id": 97027,
-          "count": 1,
-          "name": "Gift of Aurene's Bite",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/41C22C327B08C00979F4E37C91D81F704822CD91/2595119.png"
-        },
-        {
-          "item_id": 96357,
-          "count": 1,
-          "name": "Dragon's Bite",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/5DAE684E989D9446E304ABF4C06593499BBD37AE/2594852.png"
-        },
-        {
-          "item_id": 96033,
-          "count": 1,
-          "name": "Gift of Jade Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/506777A2D87CD5D641E3F32FBD5495C80811197D/2595108.png"
-        },
-        {
-          "item_id": 96137,
-          "count": 1,
-          "name": "Draconic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/9AC3F5DBA9B52A0D0A7BCD4DAE03D5F073040D43/2594263.png"
-        }
-      ],
-      "disciplines": [
-        "Mystic Forge"
-      ]
-    },
-    {
-      "id": 96652,
-      "name": "Aurene's Insight",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Staff",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
-      "ingredients": [
-        {
-          "item_id": 97281,
-          "count": 1,
-          "name": "Gift of Aurene's Insight",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/30AA91B31A1E4777D612E720EF7D075B4EC30F59/2595128.png"
-        },
-        {
-          "item_id": 95814,
-          "count": 1,
-          "name": "Dragon's Insight",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/72BC443D4FBE512332255B56214ED6DBD83A3804/2596890.png"
-        },
-        {
-          "item_id": 96033,
-          "count": 1,
-          "name": "Gift of Jade Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/506777A2D87CD5D641E3F32FBD5495C80811197D/2595108.png"
-        },
-        {
-          "item_id": 96137,
-          "count": 1,
-          "name": "Draconic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/9AC3F5DBA9B52A0D0A7BCD4DAE03D5F073040D43/2594263.png"
-        }
-      ],
-      "disciplines": [
-        "Mystic Forge"
       ]
     },
     {
       "id": 96937,
       "name": "Aurene's Rending",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Axe",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
+      "icon": "https://render.guildwars2.com/file/7AE67A529B6960E955B8BCDE02343C704D01B7F8/2593577.png",
       "ingredients": [
-        {
-          "item_id": 97804,
-          "count": 1,
-          "name": "Gift of Aurene's Rending",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/BCFB39EB6CF39621EF197D7F1863C7402BE3DB2A/2595116.png"
-        },
         {
           "item_id": 97449,
           "count": 1,
-          "name": "Dragon's Rending",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/ADD63A12DB491D2A1B3BA33C5305B2D99462260D/2593579.png"
+          "name": "Dragon's Rending"
         },
         {
-          "item_id": 96033,
+          "item_id": 97804,
           "count": 1,
-          "name": "Gift of Jade Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/506777A2D87CD5D641E3F32FBD5495C80811197D/2595108.png"
+          "name": "Gift of Aurene's Rending"
         },
         {
           "item_id": 96137,
           "count": 1,
-          "name": "Draconic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/9AC3F5DBA9B52A0D0A7BCD4DAE03D5F073040D43/2594263.png"
+          "name": "Draconic Tribute"
+        },
+        {
+          "item_id": 96033,
+          "count": 1,
+          "name": "Gift of Jade Mastery"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
       ]
     },
     {
-      "id": 97077,
-      "name": "Aurene's Wing",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Short bow",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
+      "id": 96203,
+      "name": "Aurene's Claw",
+      "icon": "https://render.guildwars2.com/file/08769D9DC9EC1A9D94EC19A802DA2106CB0CF741/2594358.png",
       "ingredients": [
         {
-          "item_id": 96015,
+          "item_id": 95967,
           "count": 1,
-          "name": "Gift of Aurene's Wing",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/4D3EF168D8A04052A519DA5AA3B909B501097633/2595127.png"
+          "name": "Dragon's Claw (weapon)"
         },
         {
-          "item_id": 96330,
+          "item_id": 97066,
           "count": 1,
-          "name": "Dragon's Wing",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/105CCB0A37522041CB3FCDC6F53EDF1F0C0A1254/2593875.png"
-        },
-        {
-          "item_id": 96033,
-          "count": 1,
-          "name": "Gift of Jade Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/506777A2D87CD5D641E3F32FBD5495C80811197D/2595108.png"
+          "name": "Gift of Aurene's Claw"
         },
         {
           "item_id": 96137,
           "count": 1,
-          "name": "Draconic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/9AC3F5DBA9B52A0D0A7BCD4DAE03D5F073040D43/2594263.png"
+          "name": "Draconic Tribute"
+        },
+        {
+          "item_id": 96033,
+          "count": 1,
+          "name": "Gift of Jade Mastery"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
       ]
     },
     {
-      "id": 97099,
-      "name": "Aurene's Breath",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Torch",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
+      "id": 95612,
+      "name": "Aurene's Tail",
+      "icon": "https://render.guildwars2.com/file/A56EAC4E2EFA53EDC7ECFA7B9131AB32262269FD/2595159.png",
       "ingredients": [
         {
-          "item_id": 95922,
+          "item_id": 96827,
           "count": 1,
-          "name": "Gift of Aurene's Breath",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/9ED7459C0F6FBF3665C551DDE111C9ACF5673B5B/2595130.png"
+          "name": "Dragon's Tail"
         },
         {
-          "item_id": 96925,
+          "item_id": 95846,
           "count": 1,
-          "name": "Dragon's Breath",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/9608AAE2E960DB319B7E3260AF2CE89F94273146/2596994.png"
-        },
-        {
-          "item_id": 96033,
-          "count": 1,
-          "name": "Gift of Jade Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/506777A2D87CD5D641E3F32FBD5495C80811197D/2595108.png"
+          "name": "Gift of Aurene's Tail"
         },
         {
           "item_id": 96137,
           "count": 1,
-          "name": "Draconic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/9AC3F5DBA9B52A0D0A7BCD4DAE03D5F073040D43/2594263.png"
+          "name": "Draconic Tribute"
+        },
+        {
+          "item_id": 96033,
+          "count": 1,
+          "name": "Gift of Jade Mastery"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
+      ]
+    },
+    {
+      "id": 95808,
+      "name": "Aurene's Argument",
+      "icon": "https://render.guildwars2.com/file/42B56CCE6997200828B06B7652F5DEAC0507A95E/2595779.png",
+      "ingredients": [
+        {
+          "item_id": 96915,
+          "count": 1,
+          "name": "Dragon's Argument"
+        },
+        {
+          "item_id": 96493,
+          "count": 1,
+          "name": "Gift of Aurene's Argument"
+        },
+        {
+          "item_id": 96137,
+          "count": 1,
+          "name": "Draconic Tribute"
+        },
+        {
+          "item_id": 96033,
+          "count": 1,
+          "name": "Gift of Jade Mastery"
+        }
+      ]
+    },
+    {
+      "id": 96221,
+      "name": "Aurene's Wisdom",
+      "icon": "https://render.guildwars2.com/file/46C3662430F1CEA74CCB062FD248FC260D129B43/2596776.png",
+      "ingredients": [
+        {
+          "item_id": 96193,
+          "count": 1,
+          "name": "Dragon's Wisdom"
+        },
+        {
+          "item_id": 97552,
+          "count": 1,
+          "name": "Gift of Aurene's Wisdom"
+        },
+        {
+          "item_id": 96137,
+          "count": 1,
+          "name": "Draconic Tribute"
+        },
+        {
+          "item_id": 96033,
+          "count": 1,
+          "name": "Gift of Jade Mastery"
+        }
+      ]
+    },
+    {
+      "id": 95675,
+      "name": "Aurene's Fang",
+      "icon": "https://render.guildwars2.com/file/CD7F0C7B39AE4529781EE126D7F4B8FDE220FAD3/2596930.png",
+      "ingredients": [
+        {
+          "item_id": 95994,
+          "count": 1,
+          "name": "Dragon's Fang"
+        },
+        {
+          "item_id": 96790,
+          "count": 1,
+          "name": "Gift of Aurene's Fang"
+        },
+        {
+          "item_id": 96137,
+          "count": 1,
+          "name": "Draconic Tribute"
+        },
+        {
+          "item_id": 96033,
+          "count": 1,
+          "name": "Gift of Jade Mastery"
+        }
       ]
     },
     {
       "id": 97165,
       "name": "Aurene's Gaze",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Focus",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
+      "icon": "https://render.guildwars2.com/file/3FFD5043BAB5710341A166C900BED8D47409600F/2594769.png",
       "ingredients": [
-        {
-          "item_id": 97088,
-          "count": 1,
-          "name": "Gift of Aurene's Gaze",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/434EAD98FBF81C9108ADE8E5020F79B79308B9DB/2595118.png"
-        },
         {
           "item_id": 96303,
           "count": 1,
-          "name": "Dragon's Gaze",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/245520013BBB719B030FDF55D767CEE366779FBD/2594786.png"
+          "name": "Dragon's Gaze"
         },
         {
-          "item_id": 96033,
+          "item_id": 97088,
           "count": 1,
-          "name": "Gift of Jade Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/506777A2D87CD5D641E3F32FBD5495C80811197D/2595108.png"
+          "name": "Gift of Aurene's Gaze"
         },
         {
           "item_id": 96137,
           "count": 1,
-          "name": "Draconic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/9AC3F5DBA9B52A0D0A7BCD4DAE03D5F073040D43/2594263.png"
+          "name": "Draconic Tribute"
+        },
+        {
+          "item_id": 96033,
+          "count": 1,
+          "name": "Gift of Jade Mastery"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
       ]
     },
     {
-      "id": 97377,
-      "name": "Aurene's Persuasion",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Rifle",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
+      "id": 96028,
+      "name": "Aurene's Scale",
+      "icon": "https://render.guildwars2.com/file/4F29EC22EA359F2EAA01E2924F9CF0733F3CA2A9/2596828.png",
       "ingredients": [
         {
-          "item_id": 97412,
+          "item_id": 97691,
           "count": 1,
-          "name": "Gift of Aurene's Persuasion",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/BACF719EBC4C314B4DAB141B17C552175F080409/2595124.png"
+          "name": "Dragon's Scale"
         },
         {
-          "item_id": 97267,
+          "item_id": 96073,
           "count": 1,
-          "name": "Dragon's Persuasion",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/0B5ABB1D2804AE984D78BDA3F20401AEA718F3F9/2596716.png"
-        },
-        {
-          "item_id": 96033,
-          "count": 1,
-          "name": "Gift of Jade Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/506777A2D87CD5D641E3F32FBD5495C80811197D/2595108.png"
+          "name": "Gift of Aurene's Scale"
         },
         {
           "item_id": 96137,
           "count": 1,
-          "name": "Draconic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/9AC3F5DBA9B52A0D0A7BCD4DAE03D5F073040D43/2594263.png"
+          "name": "Draconic Tribute"
+        },
+        {
+          "item_id": 96033,
+          "count": 1,
+          "name": "Gift of Jade Mastery"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
       ]
     },
     {
-      "id": 97590,
-      "name": "Aurene's Flight",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Longbow",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
+      "id": 97099,
+      "name": "Aurene's Breath",
+      "icon": "https://render.guildwars2.com/file/C3B21B45AA1A47A1470FAFFC1BFD9E426FC29D5C/2596992.png",
       "ingredients": [
         {
-          "item_id": 95777,
+          "item_id": 96925,
           "count": 1,
-          "name": "Gift of Aurene's Flight",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/1F07382861A2C3073A01FCC74B3A422151C7E2BB/2595121.png"
+          "name": "Dragon's Breath"
         },
         {
-          "item_id": 95834,
+          "item_id": 95922,
           "count": 1,
-          "name": "Dragon's Flight",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/265301FE5D6AAA0CEE7DC29C351B7A6C91F2E5DD/2593874.png"
-        },
-        {
-          "item_id": 96033,
-          "count": 1,
-          "name": "Gift of Jade Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/506777A2D87CD5D641E3F32FBD5495C80811197D/2595108.png"
+          "name": "Gift of Aurene's Breath"
         },
         {
           "item_id": 96137,
           "count": 1,
-          "name": "Draconic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/9AC3F5DBA9B52A0D0A7BCD4DAE03D5F073040D43/2594263.png"
+          "name": "Draconic Tribute"
+        },
+        {
+          "item_id": 96033,
+          "count": 1,
+          "name": "Gift of Jade Mastery"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
       ]
     },
     {
       "id": 97783,
       "name": "Aurene's Voice",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Warhorn",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
+      "icon": "https://render.guildwars2.com/file/480D1EBF4A468059631D11C100406AE1C617C3D4/2597054.png",
       "ingredients": [
-        {
-          "item_id": 96354,
-          "count": 1,
-          "name": "Gift of Aurene's Horn",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/9C41060C000EF3C5B174FFBF945342C47DED654D/2595131.png"
-        },
         {
           "item_id": 97513,
           "count": 1,
-          "name": "Dragon's Voice",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/9F0054DBA9283BAA41AA48A808AB0405D6CBD852/2597056.png"
+          "name": "Dragon's Voice"
         },
         {
-          "item_id": 96033,
+          "item_id": 96354,
           "count": 1,
-          "name": "Gift of Jade Mastery",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/506777A2D87CD5D641E3F32FBD5495C80811197D/2595108.png"
+          "name": "Gift of Aurene's Horn"
         },
         {
           "item_id": 96137,
           "count": 1,
-          "name": "Draconic Tribute",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/9AC3F5DBA9B52A0D0A7BCD4DAE03D5F073040D43/2594263.png"
+          "name": "Draconic Tribute"
+        },
+        {
+          "item_id": 96033,
+          "count": 1,
+          "name": "Gift of Jade Mastery"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
+      ]
+    },
+    {
+      "id": 96356,
+      "name": "Aurene's Bite",
+      "icon": "https://render.guildwars2.com/file/94D19303448005274F24F433016D2CE1AC54057E/2594851.png",
+      "ingredients": [
+        {
+          "item_id": 96357,
+          "count": 1,
+          "name": "Dragon's Bite"
+        },
+        {
+          "item_id": 97027,
+          "count": 1,
+          "name": "Gift of Aurene's Bite"
+        },
+        {
+          "item_id": 96137,
+          "count": 1,
+          "name": "Draconic Tribute"
+        },
+        {
+          "item_id": 96033,
+          "count": 1,
+          "name": "Gift of Jade Mastery"
+        }
+      ]
+    },
+    {
+      "id": 95684,
+      "name": "Aurene's Weight",
+      "icon": "https://render.guildwars2.com/file/C1B30BCF7A11E56066A46004262D01F67094B834/2595011.png",
+      "ingredients": [
+        {
+          "item_id": 95920,
+          "count": 1,
+          "name": "Dragon's Weight"
+        },
+        {
+          "item_id": 96161,
+          "count": 1,
+          "name": "Gift of Aurene's Weight"
+        },
+        {
+          "item_id": 96137,
+          "count": 1,
+          "name": "Draconic Tribute"
+        },
+        {
+          "item_id": 96033,
+          "count": 1,
+          "name": "Gift of Jade Mastery"
+        }
+      ]
+    },
+    {
+      "id": 97590,
+      "name": "Aurene's Flight",
+      "icon": "https://render.guildwars2.com/file/F36B984CF57CF901A00526BAC1FA56979904C929/2593844.png",
+      "ingredients": [
+        {
+          "item_id": 95834,
+          "count": 1,
+          "name": "Dragon's Flight"
+        },
+        {
+          "item_id": 95777,
+          "count": 1,
+          "name": "Gift of Aurene's Flight"
+        },
+        {
+          "item_id": 96137,
+          "count": 1,
+          "name": "Draconic Tribute"
+        },
+        {
+          "item_id": 96033,
+          "count": 1,
+          "name": "Gift of Jade Mastery"
+        }
+      ]
+    },
+    {
+      "id": 97377,
+      "name": "Aurene's Persuasion",
+      "icon": "https://render.guildwars2.com/file/7309BE5518786B002106F59110E7F9CDFE541969/2596715.png",
+      "ingredients": [
+        {
+          "item_id": 97267,
+          "count": 1,
+          "name": "Dragon's Persuasion"
+        },
+        {
+          "item_id": 97412,
+          "count": 1,
+          "name": "Gift of Aurene's Persuasion"
+        },
+        {
+          "item_id": 96137,
+          "count": 1,
+          "name": "Draconic Tribute"
+        },
+        {
+          "item_id": 96033,
+          "count": 1,
+          "name": "Gift of Jade Mastery"
+        }
+      ]
+    },
+    {
+      "id": 97077,
+      "name": "Aurene's Wing",
+      "icon": "https://render.guildwars2.com/file/15B9AECD7B05250D4D90721CE67ACBE0E8E3DEA1/2593873.png",
+      "ingredients": [
+        {
+          "item_id": 96330,
+          "count": 1,
+          "name": "Dragon's Wing"
+        },
+        {
+          "item_id": 96015,
+          "count": 1,
+          "name": "Gift of Aurene's Wing"
+        },
+        {
+          "item_id": 96137,
+          "count": 1,
+          "name": "Draconic Tribute"
+        },
+        {
+          "item_id": 96033,
+          "count": 1,
+          "name": "Gift of Jade Mastery"
+        }
+      ]
+    },
+    {
+      "id": 96652,
+      "name": "Aurene's Insight",
+      "icon": "https://render.guildwars2.com/file/3B74D76E0400CC03E17097CE5E0BEFC0325EAD21/2596889.png",
+      "ingredients": [
+        {
+          "item_id": 95814,
+          "count": 1,
+          "name": "Dragon's Insight"
+        },
+        {
+          "item_id": 97281,
+          "count": 1,
+          "name": "Gift of Aurene's Insight"
+        },
+        {
+          "item_id": 96137,
+          "count": 1,
+          "name": "Draconic Tribute"
+        },
+        {
+          "item_id": 96033,
+          "count": 1,
+          "name": "Gift of Jade Mastery"
+        }
       ]
     },
     {
       "id": 103815,
       "name": "Klobjarne Geirr",
-      "icon": null,
-      "rarity": "Legendary",
-      "type": "Spear",
-      "flags": [],
-      "description": null,
-      "recipeId": null,
-      "output_count": 1,
+      "icon": "https://render.guildwars2.com/file/BC680270399F49A15415E402623AD4E5A09A6411/3442617.png",
       "ingredients": [
         {
-          "item_id": 102514,
+          "item_id": 103973,
           "count": 1,
-          "name": "Gift of Janthir Wilds",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/53EDF5B49C0A9E7CEB0BFCC10E960A3977D86B09/3441840.png"
-        },
-        {
-          "item_id": 102376,
-          "count": 1,
-          "name": "Gift of the Homesteader",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/EE04654F7A386077996A56F6533904A9FA5CC159/3441838.png"
+          "name": "Nyr Hrammr"
         },
         {
           "item_id": 102901,
           "count": 1,
-          "name": "Gift of Klobjarne Geirr",
-          "rarity": "Legendary",
-          "icon": "https://render.guildwars2.com/file/BE3DC753590D3B6797D6D61B0B5CD859043CF0F5/3441839.png"
+          "name": "Gift of Klobjarne Geirr"
         },
         {
-          "item_id": 103973,
+          "item_id": 102376,
           "count": 1,
-          "name": "Nyr Hrammr",
-          "rarity": "Exotic",
-          "icon": "https://render.guildwars2.com/file/C56FF6EE2461FAC025D4C993AAF9BC35230FD0DD/3442765.png"
+          "name": "Gift of the Homesteader"
+        },
+        {
+          "item_id": 102514,
+          "count": 1,
+          "name": "Gift of Janthir Wilds"
         }
-      ],
-      "disciplines": [
-        "Mystic Forge"
+      ]
+    },
+    {
+      "id": 106273,
+      "name": "Ancora Bellum",
+      "icon": "https://render.guildwars2.com/file/31290C7C3C6799515EC55B143EFE292ED00B5663/3710037.png",
+      "ingredients": [
+        {
+          "item_id": 106712,
+          "count": 1,
+          "name": "Gift of the Survivors"
+        },
+        {
+          "item_id": 105804,
+          "count": 1,
+          "name": "Gift of the People"
+        },
+        {
+          "item_id": 105875,
+          "count": 1,
+          "name": "Gift of Insight"
+        },
+        {
+          "item_id": 106632,
+          "count": 1,
+          "name": "Gift of the Elders"
+        }
       ]
     }
   ]
