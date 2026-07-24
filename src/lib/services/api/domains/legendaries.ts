@@ -38,7 +38,109 @@ export function buildLegendariesData(data: LegendaryEntry[]): LegendariesData {
     return { armor, trinkets, back, upgrades, weapons };
 }
 
-// ─── Wiki-based data loader ───────────────────────────────────────
+// ─── Wiki-based armor data loader ───────────────────────────────────
+
+export interface WikiArmorPiece {
+    id: number;
+    name: string;
+    icon?: string | null;
+    ingredients: Array<{
+        item_id: number;
+        count: number;
+        name: string;
+    }>;
+}
+
+/**
+ * Map an armor piece name to a standard slot (Helm, Shoulders, Coat, Gloves, Leggings, Boots).
+ */
+function getArmorSlot(name: string): string | null {
+    const n = name.toLowerCase();
+    // Helm
+    if (/cowl|helmet|mask|cap|plate helm|crown|masque|faceguard|warhelm|helm\b/i.test(n)) return 'Helm';
+    // Shoulders
+    if (/mantle|pauldrons?|epaulets?|shoulderpads?|shoulderguards?/i.test(n)) return 'Shoulders';
+    // Coat
+    if (/jerkin|breastplate|raiment|vestments?|brigandine/i.test(n)) return 'Coat';
+    // Gloves
+    if (/gauntlets?|gloves?|armguards?|wristplates?|vambraces?/i.test(n)) return 'Gloves';
+    // Leggings
+    if (/leggings?|greaves?|legplates?|legguards?|pants?|tassets?/i.test(n)) return 'Leggings';
+    // Boots
+    if (/boots?|shinplates?|wargreaves?|footgear?|shoes?/i.test(n)) return 'Boots';
+    return null;
+}
+
+/**
+ * Determine weight class from armor piece name context.
+ * Uses known patterns for each set.
+ */
+function getWeightClass(name: string): 'Light' | 'Medium' | 'Heavy' | null {
+    const n = name.toLowerCase();
+
+    // Light weight indicators
+    if (/(mask|epaulets?|shoulderpads?|raiment|vestments?|gloves|armguards|wristplates|pants|shoes|footgear|masque|crown|shoulderguards|legguards)/i.test(n)) return 'Light';
+    // Heavy weight indicators
+    if (/(helmet|pauldrons?|breastplate|greaves|legplates|wargreaves|warhelm|shinplates|plate helm)/i.test(n)) return 'Heavy';
+    // Medium weight indicators
+    if (/(cowl|jerkin|mantle|gauntlets|leggings|boots|brigandine|cap|faceguard)/i.test(n)) return 'Medium';
+    // Eikasia and Selachimorpha have explicit weight in name
+    if (n.includes('(light)')) return 'Light';
+    if (n.includes('(medium)')) return 'Medium';
+    if (n.includes('(heavy)')) return 'Heavy';
+
+    return null;
+}
+
+export async function loadLegendaryArmorFromWiki(): Promise<{
+    armor: LegendariesData['armor'];
+}> {
+    try {
+        // Try static data first (for production)
+        let response = await fetch(asset('/data/legendary/armor.json'));
+        if (!response.ok) {
+            throw new Error(`Failed to load armor data: ${response.status}`);
+        }
+
+        const data = await response.json() as { armor: WikiArmorPiece[] };
+
+        // Group by weight class and slot
+        const result: LegendariesData['armor'] = {
+            Light: { Helm: [], Shoulders: [], Coat: [], Gloves: [], Leggings: [], Boots: [], HelmAquatic: [] },
+            Medium: { Helm: [], Shoulders: [], Coat: [], Gloves: [], Leggings: [], Boots: [], HelmAquatic: [] },
+            Heavy: { Helm: [], Shoulders: [], Coat: [], Gloves: [], Leggings: [], Boots: [], HelmAquatic: [] },
+        };
+
+        for (const piece of data.armor) {
+            const slot = getArmorSlot(piece.name);
+            const weightClass = getWeightClass(piece.name);
+
+            if (!slot || !weightClass || slot === 'HelmAquatic') continue;
+
+            const entry: LegendaryItemSummary = {
+                id: piece.id,
+                name: piece.name,
+                icon: piece.icon || '',
+                max_count: 1,
+                count: 0, // Not owned (no API token)
+                rarity: 'Legendary',
+            };
+
+            (result[weightClass][slot as keyof typeof result.Light] as LegendaryItemSummary[]).push(entry);
+        }
+
+        return { armor: result };
+    } catch (error) {
+        console.error('Failed to load legendary armor from wiki:', error);
+        return {
+            armor: {
+                Light: { Helm: [], Shoulders: [], Coat: [], Gloves: [], Leggings: [], Boots: [], HelmAquatic: [] },
+                Medium: { Helm: [], Shoulders: [], Coat: [], Gloves: [], Leggings: [], Boots: [], HelmAquatic: [] },
+                Heavy: { Helm: [], Shoulders: [], Coat: [], Gloves: [], Leggings: [], Boots: [], HelmAquatic: [] },
+            },
+        };
+    }
+}
 
 export interface WikiWeapon {
     id: number;

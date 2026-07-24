@@ -130,6 +130,46 @@ async function loadLegendaryRecipePack(
 		}
 	}
 
+	// Load from armor.json (legendary armor pieces)
+	const armorRes = await fetchFn(asset('/data/legendary/armor.json')).catch(() => null);
+	if (armorRes?.ok) {
+		const raw: unknown = await armorRes.json().catch(() => null);
+		if (raw && typeof raw === 'object') {
+			const data = raw as { armor?: Array<{ id: number; ingredients?: unknown[] }> };
+			if (data.armor && Array.isArray(data.armor)) {
+				for (const armorPiece of data.armor) {
+					const itemId = Number(armorPiece.id);
+					if (!Number.isInteger(itemId) || itemId <= 0) continue;
+					if (map.has(itemId)) continue;
+
+					if (Array.isArray(armorPiece.ingredients)) {
+						const ingredients: Array<{ item_id: number | null; count: number; name: string | null }> = [];
+						for (const ing of armorPiece.ingredients) {
+							if (!ing || typeof ing !== 'object') continue;
+							const i = ing as Record<string, unknown>;
+							const ingId = Number(i.item_id) || null;
+							ingredients.push({
+								item_id: Number.isInteger(ingId ?? 0) ? (ingId as number) : null,
+								count: Number(i.count) || 1,
+								name: typeof i.name === 'string' ? i.name : null
+							});
+						}
+
+						if (ingredients.length > 0) {
+							map.set(itemId, {
+								source: 'wiki',
+								output_item_id: itemId,
+								recipe_id: null,
+								output_item_count: 1,
+								ingredients
+							});
+						}
+					}
+				}
+			}
+		}
+	}
+
 	return map;
 }
 

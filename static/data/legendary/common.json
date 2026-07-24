@@ -6080,6 +6080,249 @@
       "name": "Gift of the Survivors",
       "icon": "",
       "ingredients": null
+    },
+    {
+      "id": 78866,
+      "name": "Gift of Prosperity",
+      "icon": "https://render.guildwars2.com/file/E8AEB623E27334EC2701BA68AC1BEBB6127797E2/1451300.png",
+      "ingredients": [
+        {
+          "item_id": 77451,
+          "count": 1,
+          "name": "Gift of Craftsmanship"
+        },
+        {
+          "item_id": 19675,
+          "count": 15,
+          "name": "Mystic Clover"
+        },
+        {
+          "item_id": 76530,
+          "count": 1,
+          "name": "Gift of Condensed Magic"
+        },
+        {
+          "item_id": 70867,
+          "count": 1,
+          "name": "Gift of Condensed Might"
+        }
+      ]
+    },
+    {
+      "id": 78989,
+      "name": "Gift of Prowess",
+      "icon": "https://render.guildwars2.com/file/67DADE6693F805B033B43C74D9AFE5553AC6B158/1451301.png",
+      "ingredients": [
+        {
+          "item_id": 77302,
+          "count": 25,
+          "name": "Legendary Insight (consumable)"
+        },
+        {
+          "item_id": 20852,
+          "count": 1,
+          "name": "Eldritch Scroll"
+        },
+        {
+          "item_id": 19925,
+          "count": 50,
+          "name": "Obsidian Shard"
+        },
+        {
+          "item_id": 73137,
+          "count": 1,
+          "name": "Cube of Stabilized Dark Energy"
+        }
+      ]
+    },
+    {
+      "id": 78936,
+      "name": "Gift of Dedication",
+      "icon": "https://render.guildwars2.com/file/3C6E3495CE20F21B5474B204BAE9B4F46620807D/1451302.png",
+      "ingredients": [
+        {
+          "item_id": 72205,
+          "count": 5,
+          "name": "Chak Egg"
+        },
+        {
+          "item_id": 73537,
+          "count": 5,
+          "name": "Auric Ingot"
+        },
+        {
+          "item_id": 74356,
+          "count": 5,
+          "name": "Reclaimed Metal Plate"
+        },
+        {
+          "item_id": 78793,
+          "count": 1,
+          "name": "Gift of the Pact"
+        }
+      ]
+    },
+    {
+      "id": 84174,
+      "name": "Gift of Competitive Prosperity",
+      "icon": "https://render.guildwars2.com/file/431022DBDD2A2AAF4B03B7093DF6496ACC082DB4/1767204.png",
+      "ingredients": [
+        {
+          "item_id": 77531,
+          "count": 1,
+          "name": "Mist Core Fragment"
+        },
+        {
+          "item_id": 19675,
+          "count": 15,
+          "name": "Mystic Clover"
+        },
+        {
+          "item_id": 70867,
+          "count": 1,
+          "name": "Gift of Condensed Might"
+        },
+        {
+          "item_id": 76530,
+          "count": 1,
+          "name": "Gift of Condensed Magic"
+        }
+      ]
+    },
+    {
+      "id": 82350,
+      "name": "Gift of Competitive Prowess",
+      "icon": "https://render.guildwars2.com/file/69B24461E9292791F558D0BDDAE2D9F1CE510D19/1767205.png",
+      "ingredients": [
+        {
+          "item_id": 82700,
+          "count": 1,
+          "name": "Record of League Victories"
+        },
+        {
+          "item_id": 20852,
+          "count": 1,
+          "name": "Eldritch Scroll"
+        },
+        {
+          "item_id": 19925,
+          "count": 50,
+          "name": "Obsidian Shard"
+        },
+        {
+          "item_id": 73137,
+          "count": 1,
+          "name": "Cube of Stabilized Dark Energy"
+        }
+      ]
+    },
+    {
+      "id": 84203,
+      "name": "Gift of Competitive Dedication",
+      "icon": "https://render.guildwars2.com/file/7AA79315EC7556EE2BD307E20AE39071CAA76EF4/1767203.png",
+      "ingredients": [
+        {
+          "item_id": 82471,
+          "count": 1,
+          "name": "Record of League Participation"
+        },
+        {
+          "item_id": 83872,
+          "count": 1,
+          "name": "Star of Glory"
+        },
+        {
+          "item_id": 83082,
+          "count": 1,
+          "name": "Glob of Condensed Spirit Energy"
+        },
+        {
+          "item_id": 82926,
+          "count": 1,
+          "name": "Jar of Distilled Glory"
+        }
+      ]
+    },
+    {
+      "id": 82746,
+      "name": "Gift of War Prosperity",
+      "icon": "https://render.guildwars2.com/file/FF36531138CD609728929AEBF646F4B72849D222/1766741.png",
+      "ingredients": [
+        {
+          "item_id": 19678,
+          "count": 1,
+          "name": "Gift of Battle"
+        },
+        {
+          "item_id": 19675,
+          "count": 15,
+          "name": "Mystic Clover"
+        },
+        {
+          "item_id": 70867,
+          "count": 1,
+          "name": "Gift of Condensed Might"
+        },
+        {
+          "item_id": 76530,
+          "count": 1,
+          "name": "Gift of Condensed Magic"
+        }
+      ]
+    },
+    {
+      "id": 84168,
+      "name": "Gift of War Prowess",
+      "icon": "https://render.guildwars2.com/file/1B5BC43409657C7F0C3DEE7C746D512AE9CB01F8/1766742.png",
+      "ingredients": [
+        {
+          "item_id": 83584,
+          "count": 1,
+          "name": "Legendary War Insight"
+        },
+        {
+          "item_id": 20852,
+          "count": 1,
+          "name": "Eldritch Scroll"
+        },
+        {
+          "item_id": 19925,
+          "count": 50,
+          "name": "Obsidian Shard"
+        },
+        {
+          "item_id": 73137,
+          "count": 1,
+          "name": "Cube of Stabilized Dark Energy"
+        }
+      ]
+    },
+    {
+      "id": 83259,
+      "name": "Gift of War Dedication",
+      "icon": "https://render.guildwars2.com/file/BD52D4F9396E52280A04225413CD295C039FCB39/1766740.png",
+      "ingredients": [
+        {
+          "item_id": 83620,
+          "count": 1,
+          "name": "Certificate of Honor"
+        },
+        {
+          "item_id": 84099,
+          "count": 1,
+          "name": "Certificate of Heroics"
+        },
+        {
+          "item_id": 83082,
+          "count": 1,
+          "name": "Glob of Condensed Spirit Energy"
+        },
+        {
+          "item_id": 71581,
+          "count": 250,
+          "name": "Memory of Battle"
+        }
+      ]
     }
   ]
 }
