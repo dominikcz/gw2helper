@@ -19,6 +19,7 @@ achievement_is_mastery_ice: To osiągnięcie daje punkty mistrzostwa Icebrood Sa
 achievement_is_mastery_jw: To osiągnięcie daje punkty mistrzostwa Janthir Wilds
 achievement_is_mastery_pof: To osiągnięcie daje punkty mistrzostwa Path of Fire
 achievement_is_mastery_soto: To osiągnięcie daje punkty mistrzostwa Secrets of the Obscure
+achievement_is_mastery_voe: To osiągnięcie daje punkty mistrzostwa Visions of Eternity
 achievement_is_mastery_tyria: To osiągnięcie daje punkty mistrzostwa Central Tyria
 achievement_is_title: To osiągnięcie daje tytuł
 achievements: Osiągnięcia
@@ -52,6 +53,7 @@ hot_mastery: Zdolności HoT
 icebrood_saga_mastery: Zdolności Icebrood Saga
 items_to_get: Przedmioty do zdobycia
 janthir_wilds_mastery: Zdolności Janthir Wilds
+visions_of_eternity_mastery: Zdolności Visions of Eternity
 list: Lista
 monthly_points: Punkty z miesięcznych
 not_completed: Nie zakończone
@@ -72,6 +74,7 @@ rewards_mastery_ice: Do zdobycia punkty mistrzostwa Icebrood Saga
 rewards_mastery_jw: Do zdobycia punkty mistrzostwa Janthir Wilds
 rewards_mastery_pof: Do zdobycia punkty mistrzostwa Path of Fire
 rewards_mastery_soto: Do zdobycia punkty mistrzostwa Secrets of the Obscure
+rewards_mastery_voe: Do zdobycia punkty mistrzostwa Visions of Eternity
 rewards_mastery_tyria: Do zdobycia punkty mistrzostwa Central Tyria
 rewards_title: Tytuł do zdobycia
 showing_out_of: wyświetlono {shown} z {total} kategorii

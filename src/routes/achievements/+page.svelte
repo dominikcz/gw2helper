@@ -14,7 +14,7 @@
 	import AchievGroup from '$lib/components/achievements/achievGroup.svelte';
 	import { sort, filteredAchievements, expandToDoList } from '$lib/components/achievements/achievements';
 	import AchievementFilters from '$lib/components/achievements/achievementFilters.svelte';
-	import { defaultFilters, applySettings } from '$lib/components/achievements/achievementFiltersUtils';
+	import { defaultFilters, applySettings, getSelectedMasteryRegions } from '$lib/components/achievements/achievementFiltersUtils';
 	import { t as _ } from '$lib/services/i18n';
 	import { grungeBorder } from '$lib/actions/grungeBorder';
 	import todoList from '$lib/services/todoList.svelte';
@@ -73,15 +73,7 @@
 		const withCoinsOK = !filters.withCoins || !!rewardsObj.coins;
 		const flags = achiev.flags ?? [];
 		const dailyWeeklyOK = (!filters.daily && !filters.weekly) || (filters.daily && flags.includes('Daily')) || (filters.weekly && flags.includes('Weekly'));
-		const requiredRegions: string[] = [];
-		if (filters.withMasteryCentral) requiredRegions.push('Tyria');
-		if (filters.withMasteryHoT) requiredRegions.push('Maguuma');
-		if (filters.withMasteryPoF) requiredRegions.push('Desert');
-		if (filters.withMasteryIce) requiredRegions.push('Tundra');
-		if (filters.withMasteryEoD) requiredRegions.push('Jade');
-		if (filters.withMasterySofO) requiredRegions.push('Sky');
-		if (filters.withMasteryJW) requiredRegions.push('Unknown');
-
+		const requiredRegions = getSelectedMasteryRegions(filters);
 		const withMasteryOK = !requiredRegions.length || !!mastery.find((x: MasteryReward) => requiredRegions.includes(x.region));
 		const filterOK = helperUtils.fullTextSearch(filter, achiev, ['name', 'desription', 'requirement', 'id']);
 

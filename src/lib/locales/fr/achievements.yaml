@@ -12,6 +12,7 @@ achievement_is_mastery_ice: Ce succès récompense des points de maîtrise Icebr
 achievement_is_mastery_jw: Ce succès récompense des points de maîtrise Janthir Wilds
 achievement_is_mastery_pof: Ce succès récompense des points de maîtrise Path of Fire
 achievement_is_mastery_soto: Ce succès récompense des points de maîtrise Secrets of The Obscure
+achievement_is_mastery_voe: Ce succès récompense des points de maîtrise Visions of Eternity
 achievement_is_mastery_tyria: Ce succès récompense des points de maîtrise Central Tyria
 achievement_is_title: Ce succès récompense un titre
 achievement_tasks_left: >-
@@ -49,6 +50,7 @@ hot_mastery: Maîtrise du HoT
 icebrood_saga_mastery: Icebrood Saga maîtrise
 items_to_get: Éléments à obtenir
 janthir_wilds_mastery: Janthir Wilds maîtrise
+visions_of_eternity_mastery: Visions of Eternity maîtrise
 list: Liste
 monthly_points: Points mensuels
 not_completed: Non achevée
@@ -68,6 +70,7 @@ rewards_mastery_ice: Points de maîtrise Icebrood Saga à gagner
 rewards_mastery_jw: Points de maîtrise Janthir Wilds à gagner
 rewards_mastery_pof: Points de maîtrise Path of Fire à gagner
 rewards_mastery_soto: Points de maîtrise Secrets of the Obscure à gagner
+rewards_mastery_voe: Points de maîtrise Visions of Eternity à gagner
 rewards_mastery_tyria: Points de maîtrise Central Tyria à gagner
 rewards_title: Titre à gagner
 showing_out_of: montrant les catégories {shown} sur {total}

@@ -19,6 +19,7 @@ achievement_is_mastery_ice: Este logro otorga Icebrood Saga puntos de maestría
 achievement_is_mastery_jw: Este logro otorga Janthir Wilds puntos de maestría
 achievement_is_mastery_pof: Este logro otorga Path of Fire puntos de maestría
 achievement_is_mastery_soto: Este logro otorga Secrets of the Obscure puntos de maestría
+achievement_is_mastery_voe: Este logro otorga Visions of Eternity puntos de maestría
 achievement_is_mastery_tyria: Este logro otorga Central Tyria puntos de maestría
 achievement_is_title: Este logro otorga un título como recompensa
 achievements: Logros
@@ -49,6 +50,7 @@ hot_mastery: Maestría en HoT
 icebrood_saga_mastery: Maestría en Icebrood Saga
 items_to_get: Artículos para conseguir
 janthir_wilds_mastery: Maestría en Janthir Wilds
+visions_of_eternity_mastery: Maestría en Visions of Eternity
 list: Lista
 monthly_points: Puntos mensuales
 not_completed: No terminada
@@ -68,6 +70,7 @@ rewards_mastery_ice: Puntos de maestría Icebrood Saga que se ganarán
 rewards_mastery_jw: Puntos de maestría Janthir Wilds que se ganarán
 rewards_mastery_pof: Puntos de maestría Path of Fire que se ganarán
 rewards_mastery_soto: Puntos de maestría Secrets of the Obscure que se ganarán
+rewards_mastery_voe: Puntos de maestría Visions of Eternity que se ganarán
 rewards_mastery_tyria: Puntos de maestría Central Tyria que se ganarán
 rewards_title: Título por ganar
 showing_out_of: mostrando {shown} categorías de {total}

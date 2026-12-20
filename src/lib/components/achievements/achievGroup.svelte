@@ -114,13 +114,23 @@
 						/>
 					</div>
 				{/if}
-				{#if category.rewards_to_get.has('mastery_unknown')}
+				{#if category.rewards_to_get.has('mastery_wild') || category.rewards_to_get.has('mastery_unknown')}
 					<div class="reward-item">
-						<span>{category.rewards_to_get.get('mastery_unknown')}</span>
+						<span>{(category.rewards_to_get.get('mastery_wild') ?? 0) + (category.rewards_to_get.get('mastery_unknown') ?? 0)}</span>
 						<img
 							src={asset('/assets/rewards/Mastery_point_Janthir_Wilds.png')}
 							alt="mastery points Janthir Wilds"
 							title={$_('achievements.rewards_mastery_jw')}
+						/>
+					</div>
+				{/if}
+				{#if category.rewards_to_get.has('mastery_magic')}
+					<div class="reward-item">
+						<span>{category.rewards_to_get.get('mastery_magic')}</span>
+						<img
+							src={asset('/assets/rewards/Mastery_point_Visions_of_Eternity.png')}
+							alt="mastery points Visions of Eternity"
+							title={$_('achievements.rewards_mastery_voe')}
 						/>
 					</div>
 				{/if}

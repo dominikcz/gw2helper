@@ -164,6 +164,20 @@ describe('achievementRewards', () => {
 		expect(container.querySelector('img[src*="Mastery_point_End_of_Dragons"]')).toBeInTheDocument();
 	});
 
+	it('shows Janthir Wilds mastery icon for the Wild API region', () => {
+		const { container } = render(AchievementRewards, {
+			props: { type: 'Default', rewardsObj: { mastery: [{ region: 'Wild' }] } },
+		});
+		expect(container.querySelector('img[src*="Mastery_point_Janthir_Wilds"]')).toBeInTheDocument();
+	});
+
+	it('shows a Visions of Eternity mastery reward for the Magic API region', () => {
+		const { container } = render(AchievementRewards, {
+			props: { type: 'Default', rewardsObj: { mastery: [{ region: 'Magic' }] } },
+		});
+		expect(container.querySelector('img[src*="Mastery_point_Visions_of_Eternity"]')).toBeInTheDocument();
+	});
+
 	it('shows bits progress bar counts', () => {
 		const { container } = render(AchievementRewards, {
 			props: { type: 'Default', bits: [1, 2, 3], bitsDone: [1], pointsToGet: 0 },

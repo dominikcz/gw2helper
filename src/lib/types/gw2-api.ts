@@ -20,6 +20,17 @@ export interface ApiAccountDto {
     last_modified?: ApiIsoDate;
 }
 
+export interface ApiAccountMasteryTotalDto {
+    region: string;
+    spent: number;
+    earned: number;
+}
+
+export interface ApiAccountMasteryPointsDto {
+    totals: ApiAccountMasteryTotalDto[];
+    unlocked: number[];
+}
+
 export interface ApiAccountAchievementDto {
     id: number;
     bits?: number[];

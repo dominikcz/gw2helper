@@ -36,6 +36,7 @@ export type AchievementSettings = {
     withMasteryEoD?: boolean;
     withMasterySofO?: boolean;
     withMasteryJW?: boolean;
+    withMasteryVoE?: boolean;
     withTitles?: boolean;
     withItems?: boolean;
     withCoins?: boolean;

@@ -11,6 +11,7 @@ achievement_is_mastery_ice: 此成就奖励 Icebrood Saga 点精通点数
 achievement_is_mastery_jw: 此成就奖励 Janthir Wilds 点精通点数
 achievement_is_mastery_pof: 此成就奖励 Path of Fire 点精通点数
 achievement_is_mastery_soto: 此成就奖励 Secrets of the Obscure 点精通点数
+achievement_is_mastery_voe: 此成就奖励 Visions of Eternity 精通点数
 achievement_is_mastery_tyria: 此成就奖励 Central Tyria 点精通点数
 achievement_is_title: 此成就奖励一个头衔
 achievement_tasks_left: |-
@@ -46,6 +47,7 @@ hot_mastery: 高超的手艺
 icebrood_saga_mastery: 冰冻萨加的掌握
 items_to_get: 要得到的项目
 janthir_wilds_mastery: 扬蒂尔·怀斯掌握
+visions_of_eternity_mastery: Visions of Eternity 精通
 list: 列表
 monthly_points: 每月点数
 not_completed: 未完成
@@ -65,6 +67,7 @@ rewards_mastery_ice: 此类别奖励 Icebrood Saga 精通点数
 rewards_mastery_jw: 此类别奖励 Janthir Wilds 精通点数
 rewards_mastery_pof: 此类别奖励 Path of Fire 精通点数
 rewards_mastery_soto: 此类别奖励 Secrets of the Obscure 精通点数
+rewards_mastery_voe: 此类别奖励 Visions of Eternity 精通点数
 rewards_mastery_tyria: 此类别奖励 Central Tyria 精通点数
 rewards_title: 赢得冠军
 showing_out_of: 显示 {shown} 类别中的 {total}

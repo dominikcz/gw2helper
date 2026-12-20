@@ -3,6 +3,19 @@ type AccountGuilds = {
     guilds?: string[];
 };
 
+type AccountAccess = {
+    access?: string[];
+};
+
+type MasteryPoints = {
+    totals?: Array<{ region: string }>;
+};
+
+export function hasExpansionAccess(account: AccountAccess, content: string, masteryPoints?: MasteryPoints | null): boolean {
+    if (account.access?.includes(content)) return true;
+    return content === 'VisionsOfEternity' && !!masteryPoints?.totals?.some((total) => total.region === 'Visions of Eternity');
+}
+
 export function collectUniqueGuildIds(account: AccountGuilds): string[] {
     return [...new Set([...(account.guild_leader || []), ...(account.guilds || [])])];
 }

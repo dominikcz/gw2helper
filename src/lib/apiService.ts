@@ -47,6 +47,7 @@ import type {
     AccountWithLocalDates,
     ApiAccountAchievementDto,
     ApiAccountDto,
+    ApiAccountMasteryPointsDto,
     ApiAchievementCategoryDto,
     ApiAchievementDto,
     ApiAchievementRewardDto,
@@ -473,6 +474,10 @@ const expandOutbidQuantities = async (
 const account = async (): Promise<AccountWithLocalDates> => {
     const _acc = await apiClient<AccountData>("/v2/account", `v=${SCHEMA_VERSION}`);
     return withLocalAccountDates(_acc) as AccountWithLocalDates;
+};
+
+const accountMasteryPoints = async (): Promise<ApiAccountMasteryPointsDto> => {
+    return apiClient<ApiAccountMasteryPointsDto>('/v2/account/mastery/points', 'v=latest');
 };
 
 const sharedInventory = async (): Promise<ExpandedItem[]> => {
@@ -991,6 +996,7 @@ export default {
     bank,
     items,
     account,
+    accountMasteryPoints,
     guildItems,
     materials,
     achievements,

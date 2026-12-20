@@ -9,7 +9,8 @@
 	import InfoBlock from '$lib/components/infoBlock/infoBlock.svelte';
 	import { onMount } from 'svelte';
 	import type { PageData } from './$types';
-	import type { AccountWithLocalDates } from '$lib/types/gw2-api';
+	import type { AccountWithLocalDates, ApiAccountMasteryPointsDto } from '$lib/types/gw2-api';
+	import { hasExpansionAccess } from '$lib/services/api/domains/account-characters-guilds';
 
 	interface Props {
 		data: PageData;
@@ -17,6 +18,7 @@
 
 	let { data }: Props = $props();
 	let perm = $state<string[]>([]);
+	let masteryPoints = $state<ApiAccountMasteryPointsDto | null>(null);
 
 	const expansions: Array<{
 		access: string;
@@ -40,7 +42,9 @@
 	}
 
 	onMount(async () => {
-		perm = await data.tokenInfo.permissions;
+		const [tokenInfo, points] = await Promise.all([data.tokenInfo, data.masteryPoints]);
+		perm = tokenInfo.permissions;
+		masteryPoints = points;
 	});
 </script>
 
@@ -72,7 +76,7 @@
 						link={`https://wiki.guildwars2.com/wiki/${exp.wikiSlug}`}
 						linkTitle={$_('common.read_more_on_wiki')}
 						class="autotooltip"
-						active={has(result, exp.access)}
+						active={hasExpansionAccess(result, exp.access, masteryPoints)}
 					/>
 				{/if}
 			{/each}

@@ -13,7 +13,7 @@ export interface CachedEntity {
 
 export type RendererPayload = number[] | { bitsDone?: number[]; done?: boolean } | undefined;
 
-export type MasteryRegion = 'Tyria' | 'Maguuma' | 'Desert' | 'Tundra' | 'Jade' | 'Sky' | 'Unknown' | string;
+export type MasteryRegion = 'Tyria' | 'Maguuma' | 'Desert' | 'Tundra' | 'Jade' | 'Sky' | 'Wild' | 'Magic' | 'Unknown' | string;
 
 export interface CoinReward {
     count: number;

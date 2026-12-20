@@ -17,6 +17,7 @@ achievement_is_mastery_ice: This achievement rewards Icebrood Saga mastery point
 achievement_is_mastery_jw: This achievement rewards Janthir Wilds mastery points
 achievement_is_mastery_pof: This achievement rewards Path of Fire mastery points
 achievement_is_mastery_soto: This achievement rewards Secrets of the Obscure mastery points
+achievement_is_mastery_voe: This achievement rewards Visions of Eternity mastery points
 achievement_is_mastery_tyria: This achievement rewards Central Tyria mastery points
 achievement_is_title: This achievement rewards a title
 achievements: Achievements
@@ -49,6 +50,7 @@ hot_mastery: HoT mastery
 icebrood_saga_mastery: Icebrood Saga mastery
 items_to_get: Items to get
 janthir_wilds_mastery: Janthir Wilds mastery
+visions_of_eternity_mastery: Visions of Eternity mastery
 list: List
 monthly_points: Monthly points
 not_completed: Not completed
@@ -68,6 +70,7 @@ rewards_mastery_ice: This category rewards Icebrood Saga mastery points
 rewards_mastery_jw: This category rewards Janthir Wilds mastery points
 rewards_mastery_pof: This category rewards Path of Fire mastery points
 rewards_mastery_soto: This category rewards Secrets of the Obscure mastery points
+rewards_mastery_voe: This category rewards Visions of Eternity mastery points
 rewards_mastery_tyria: This category rewards Central Tyria mastery points
 rewards_title: This category rewards a title
 showing_out_of: showing {shown} categories out of {total}

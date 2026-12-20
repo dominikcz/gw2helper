@@ -103,6 +103,8 @@
 				return asset('/assets/rewards/Mastery_point_Secrets_of_the_Obscure.png');
 			case 'Wild':
 				return asset('/assets/rewards/Mastery_point_Janthir_Wilds.png');
+			case 'Magic':
+				return asset('/assets/rewards/Mastery_point_Visions_of_Eternity.png');
 			default:
 				return asset('/assets/rewards/Achievements_Summary.png');
 		}
@@ -124,8 +126,10 @@
 				return $_('achievements.achievement_is_mastery_soto');
 			case 'Wild':
 				return $_('achievements.achievement_is_mastery_jw');
+			case 'Magic':
+				return $_('achievements.achievement_is_mastery_voe');
 			default:
-				return $_('achievements.achievement_is_mastery_jw');
+				return $_('achievements.achievement_is_mastery_tyria');
 		}
 	}
 </script>
@@ -312,9 +316,14 @@
 									<span>{$_('achievements.achievement_is_mastery_soto')}</span>
 								</RewardRow>
 							{/if}
-							{#if rewards.mastery?.find((x: MasteryReward) => x.region == 'Unknown')}
+							{#if rewards.mastery?.find((x: MasteryReward) => x.region == 'Wild' || x.region == 'Unknown')}
 								<RewardRow icon={asset('/assets/rewards/Mastery_point_Janthir_Wilds.png')} alt="mastery JW">
 									<span>{$_('achievements.achievement_is_mastery_jw')}</span>
+								</RewardRow>
+							{/if}
+							{#if rewards.mastery?.find((x: MasteryReward) => x.region == 'Magic')}
+								<RewardRow icon={asset('/assets/rewards/Mastery_point_Visions_of_Eternity.png')} alt="mastery VoE">
+									<span>{$_('achievements.achievement_is_mastery_voe')}</span>
 								</RewardRow>
 							{/if}
 						{/if}

@@ -102,12 +102,21 @@
 				/>
 			</div>
 		{/if}
-		{#if rewardsObj.mastery.find((x: { region: string }) => x.region == 'Unknown')}
+		{#if rewardsObj.mastery.find((x: MasteryReward) => x.region == 'Wild' || x.region == 'Unknown')}
 			<div class="reward-item">
 				<img
 					src={asset('/assets/rewards/Mastery_point_Janthir_Wilds.png')}
 					alt="mastery points Janthir Wilds"
 					title={$_('achievements.achievement_is_mastery_jw')}
+				/>
+			</div>
+		{/if}
+		{#if rewardsObj.mastery.find((x: MasteryReward) => x.region == 'Magic')}
+			<div class="reward-item">
+				<img
+					src={asset('/assets/rewards/Mastery_point_Visions_of_Eternity.png')}
+					alt="mastery points Visions of Eternity"
+					title={$_('achievements.achievement_is_mastery_voe')}
 				/>
 			</div>
 		{/if}

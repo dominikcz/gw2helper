@@ -17,6 +17,7 @@ achievement_is_mastery_ice: Dieser Erfolg belohnt Icebrood Saga-Meisterschaftspu
 achievement_is_mastery_jw: Dieser Erfolg belohnt Janthir Wilds-Meisterschaftspunkte
 achievement_is_mastery_pof: Dieser Erfolg belohnt Path of Fire-Meisterschaftspunkte
 achievement_is_mastery_soto: Dieser Erfolg belohnt Secrets of the Obscure-Meisterschaftspunkte
+achievement_is_mastery_voe: Dieser Erfolg belohnt Visions of Eternity-Meisterschaftspunkte
 achievement_is_mastery_tyria: Dieser Erfolg belohnt Central Tyria-Meisterschaftspunkte
 achievement_is_title: Dieser Erfolg belohnt einen Titel
 achievements: Erfolge
@@ -49,6 +50,7 @@ hot_mastery: HoT Mastering
 icebrood_saga_mastery: Die Eisbrood-Saga Beherrschunge
 items_to_get: Gegenstände zu erhalten
 janthir_wilds_mastery: Janthir Wilds Beherrschunge
+visions_of_eternity_mastery: Visions of Eternity Beherrschunge
 list: Liste
 monthly_points: Monatliche Punkte
 not_completed: Nicht abgeschlossen
@@ -68,6 +70,7 @@ rewards_mastery_ice: Es müssen Icebrood Saga-Meisterschaftspunkte verdient werd
 rewards_mastery_jw: Es müssen Janthir Wilds-Meisterschaftspunkte verdient werden
 rewards_mastery_pof: Es müssen Path of Fire-Meisterschaftspunkte verdient werden
 rewards_mastery_soto: Es müssen Secrets of the Obscure-Meisterschaftspunkte verdient werden
+rewards_mastery_voe: Es müssen Visions of Eternity-Meisterschaftspunkte verdient werden
 rewards_mastery_tyria: Es müssen Central Tyria-Meisterschaftspunkte verdient werden
 rewards_title: Titel zu gewinnen
 showing_out_of: '{shown} Kategorien aus {total} anzeigen'

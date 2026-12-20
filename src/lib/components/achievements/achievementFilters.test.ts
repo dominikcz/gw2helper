@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { render } from '@testing-library/svelte';
 import AchievementFilters from './achievementFilters.svelte';
-import { defaultFilters, applySettings, type AchievFilterState } from './achievementFiltersUtils';
+import { defaultFilters, applySettings, getSelectedMasteryRegions, type AchievFilterState } from './achievementFiltersUtils';
 
 function makeFilters(): AchievFilterState {
 	return { ...defaultFilters };
@@ -13,9 +13,9 @@ describe('AchievementFilters', () => {
 		expect(container.querySelector('fieldset')).toBeInTheDocument();
 	});
 
-	it('renders 14 checkboxes', () => {
+	it('renders 15 checkboxes', () => {
 		const { container } = render(AchievementFilters, { props: { filters: makeFilters() } });
-		expect(container.querySelectorAll('input[type="checkbox"]')).toHaveLength(14);
+		expect(container.querySelectorAll('input[type="checkbox"]')).toHaveLength(15);
 	});
 
 	it('renders 3 radio buttons for sortBy', () => {
@@ -47,6 +47,16 @@ describe('applySettings', () => {
 		const filters = makeFilters();
 		applySettings(filters, { unknownKey: true } as never);
 		expect(filters.notCompleted).toBe(true);
+	});
+});
+
+describe('getSelectedMasteryRegions', () => {
+	it('maps Janthir Wilds and Visions of Eternity to the documented API regions', () => {
+		const filters = makeFilters();
+		filters.withMasteryJW = true;
+		filters.withMasteryVoE = true;
+
+		expect(getSelectedMasteryRegions(filters)).toEqual(['Wild', 'Unknown', 'Magic']);
 	});
 });
 
