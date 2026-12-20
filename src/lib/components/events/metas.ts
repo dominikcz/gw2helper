@@ -1,7 +1,7 @@
 
 // extracted from https://wiki.guildwars2.com/wiki/Event_timers
 // https://wiki.guildwars2.com/index.php?title=Widget:Event_timer/data.json&action=raw
-// last update: 2026-05-15
+// last update: 2026-12-20
 // ------------------------------------------------------------
 
 // Event names, schedules, colours
@@ -969,7 +969,7 @@ export const wikiData = {
         "category": "Living World Season 2",
         "name": "Dry Top",
         "segments": {
-            "1": {
+            "0": {
                 "name": "Crash Site",
                 "link": "Crash Site (meta event)",
                 "bg": [
@@ -978,7 +978,7 @@ export const wikiData = {
                     132
                 ]
             },
-            "2": {
+            "1": {
                 "name": "Sandstorm",
                 "link": "Sandstorm!",
                 "chatlink": "[\u0026BIAHAAA=]",
@@ -993,11 +993,11 @@ export const wikiData = {
             "partial": [],
             "pattern": [
                 {
-                    "r": 1,
+                    "r": 0,
                     "d": 40
                 },
                 {
-                    "r": 2,
+                    "r": 1,
                     "d": 20
                 }
             ]
@@ -1007,7 +1007,7 @@ export const wikiData = {
         "category": "Heart of Thorns",
         "name": "Verdant Brink",
         "segments": {
-            "1": {
+            "0": {
                 "name": "Day: Securing Verdant Brink",
                 "link": "Securing Verdant Brink",
                 "bg": [
@@ -1016,7 +1016,7 @@ export const wikiData = {
                     132
                 ]
             },
-            "2": {
+            "1": {
                 "name": "Night: Night and the Enemy",
                 "link": "Night and the Enemy",
                 "bg": [
@@ -1025,7 +1025,7 @@ export const wikiData = {
                     98
                 ]
             },
-            "3": {
+            "2": {
                 "name": "Night Bosses",
                 "link": "Night and the Enemy",
                 "chatlink": "[\u0026BAgIAAA=]",
@@ -1039,25 +1039,25 @@ export const wikiData = {
         "sequences": {
             "partial": [
                 {
-                    "r": 2,
+                    "r": 1,
                     "d": 10
                 },
                 {
-                    "r": 3,
+                    "r": 2,
                     "d": 20
                 }
             ],
             "pattern": [
                 {
-                    "r": 1,
+                    "r": 0,
                     "d": 75
                 },
                 {
-                    "r": 2,
+                    "r": 1,
                     "d": 25
                 },
                 {
-                    "r": 3,
+                    "r": 2,
                     "d": 20
                 }
             ]
@@ -1067,8 +1067,8 @@ export const wikiData = {
         "category": "Heart of Thorns",
         "name": "Auric Basin",
         "segments": {
-            "1": {
-                "name": "Pylons",
+            "0": {
+                "name": "Defending Tarir (Pylons)",
                 "link": "Defending Tarir",
                 "chatlink": "[\u0026BN0HAAA=]",
                 "bg": [
@@ -1077,7 +1077,7 @@ export const wikiData = {
                     132
                 ]
             },
-            "2": {
+            "1": {
                 "name": "Challenges",
                 "link": "Battle in Tarir",
                 "chatlink": "[\u0026BGwIAAA=]",
@@ -1087,8 +1087,8 @@ export const wikiData = {
                     98
                 ]
             },
-            "3": {
-                "name": "Octovine",
+            "2": {
+                "name": "Battle in Tarir (Octovine)",
                 "link": "Battle in Tarir",
                 "chatlink": "[\u0026BAIIAAA=]",
                 "bg": [
@@ -1097,7 +1097,7 @@ export const wikiData = {
                     66
                 ]
             },
-            "4": {
+            "3": {
                 "name": "Reset",
                 "link": "A Moment's Rest",
                 "bg": [
@@ -1110,37 +1110,37 @@ export const wikiData = {
         "sequences": {
             "partial": [
                 {
-                    "r": 1,
+                    "r": 0,
                     "d": 45
                 },
                 {
-                    "r": 2,
+                    "r": 1,
                     "d": 15
                 },
                 {
-                    "r": 3,
+                    "r": 2,
                     "d": 20
                 },
                 {
-                    "r": 4,
+                    "r": 3,
                     "d": 10
                 }
             ],
             "pattern": [
                 {
-                    "r": 1,
+                    "r": 0,
                     "d": 75
                 },
                 {
-                    "r": 2,
+                    "r": 1,
                     "d": 15
                 },
                 {
-                    "r": 3,
+                    "r": 2,
                     "d": 20
                 },
                 {
-                    "r": 4,
+                    "r": 3,
                     "d": 10
                 }
             ]
@@ -1150,8 +1150,8 @@ export const wikiData = {
         "category": "Heart of Thorns",
         "name": "Tangled Depths",
         "segments": {
-            "1": {
-                "name": "Help the Outposts",
+            "0": {
+                "name": "Advancing Across Tangled Roots (Outposts)",
                 "link": "Advancing Across Tangled Roots",
                 "bg": [
                     231,
@@ -1159,7 +1159,7 @@ export const wikiData = {
                     132
                 ]
             },
-            "2": {
+            "1": {
                 "name": "Prep",
                 "link": "King of the Jungle",
                 "bg": [
@@ -1168,8 +1168,8 @@ export const wikiData = {
                     98
                 ]
             },
-            "3": {
-                "name": "Chak Gerent",
+            "2": {
+                "name": "King of the Jungle (Chak Gerent)",
                 "link": "King of the Jungle",
                 "chatlink": "[\u0026BPUHAAA=]",
                 "bg": [
@@ -1182,29 +1182,29 @@ export const wikiData = {
         "sequences": {
             "partial": [
                 {
-                    "r": 1,
+                    "r": 0,
                     "d": 25
                 },
                 {
-                    "r": 2,
+                    "r": 1,
                     "d": 5
                 },
                 {
-                    "r": 3,
+                    "r": 2,
                     "d": 20
                 }
             ],
             "pattern": [
                 {
-                    "r": 1,
+                    "r": 0,
                     "d": 95
                 },
                 {
-                    "r": 2,
+                    "r": 1,
                     "d": 5
                 },
                 {
-                    "r": 3,
+                    "r": 2,
                     "d": 20
                 }
             ]
@@ -1214,19 +1214,19 @@ export const wikiData = {
         "category": "Heart of Thorns",
         "name": "Dragon's Stand",
         "segments": {
-            "1": {
-                "name": "Start advancing on the Blighting Towers",
+            "0": {
+                "name": "(continued)",
                 "link": "Advancing on the Blighting Towers",
-                "chatlink": "[\u0026BBAIAAA=]",
                 "bg": [
                     190,
                     215,
                     66
                 ]
             },
-            "2": {
-                "name": "(continued)",
+            "1": {
+                "name": "Start advancing on the Blighting Towers",
                 "link": "Advancing on the Blighting Towers",
+                "chatlink": "[\u0026BBAIAAA=]",
                 "bg": [
                     190,
                     215,
@@ -1237,7 +1237,7 @@ export const wikiData = {
         "sequences": {
             "partial": [
                 {
-                    "r": 2,
+                    "r": 0,
                     "d": 90
                 }
             ],
@@ -2683,7 +2683,7 @@ export const wikiData = {
             "partial": [
                 {
                     "r": 0,
-                    "d": 70
+                    "d": 75
                 }
             ],
             "pattern": [
@@ -2694,6 +2694,48 @@ export const wikiData = {
                 {
                     "r": 0,
                     "d": 95
+                }
+            ]
+        }
+    },
+    "voe-lh": {
+        "category": "Visions of Eternity",
+        "name": "Leyspring Hollows",
+        "segments": {
+            "0": {
+                "name": "",
+                "bg": [
+                    250,
+                    160,
+                    125
+                ]
+            },
+            "1": {
+                "name": "Depths of Cruelty",
+                "link": "Depths of Cruelty",
+                "chatlink": "[\u0026BDYQAAA=]",
+                "bg": [
+                    242,
+                    126,
+                    84
+                ]
+            }
+        },
+        "sequences": {
+            "partial": [
+                {
+                    "r": 0,
+                    "d": 120
+                }
+            ],
+            "pattern": [
+                {
+                    "r": 1,
+                    "d": 30
+                },
+                {
+                    "r": 0,
+                    "d": 150
                 }
             ]
         }
@@ -2820,6 +2862,16 @@ export const wikiData = {
                     100,
                     100
                 ]
+            },
+            "3": {
+                "name": "Nexus of Eternity",
+                "link": "Convergence: Nexus of Eternity",
+                "chatlink": "[\u0026BB8QAAA=]",
+                "bg": [
+                    215,
+                    100,
+                    100
+                ]
             }
         },
         "sequences": {
@@ -2831,7 +2883,15 @@ export const wikiData = {
                 },
                 {
                     "r": 0,
-                    "d": 80
+                    "d": 50
+                },
+                {
+                    "r": 3,
+                    "d": 10
+                },
+                {
+                    "r": 0,
+                    "d": 20
                 },
                 {
                     "r": 2,
