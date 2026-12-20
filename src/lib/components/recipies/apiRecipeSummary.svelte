@@ -49,8 +49,8 @@
 		{#if recipe.ingredients?.length}
 			<div class="api-ings">
 				{#each recipe.ingredients as ing (ing.item_id ?? ing.id)}
-					{@const ingredientId = ing.item_id ?? ing.id ?? 0}
-					{@const resolved = resolvedItems[ingredientId]}
+					{const ingredientId = $derived(ing.item_id ?? ing.id ?? 0)}
+					{const resolved = $derived(resolvedItems[ingredientId])}
 					<div class="api-ing-row">
 						<span class="ing-count-label">{ing.count}×</span>
 						{#if resolved?.icon}<img src={resolved.icon} alt="" class="ing-icon-sm" />{/if}

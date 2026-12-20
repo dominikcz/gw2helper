@@ -11,6 +11,7 @@
 	import IngredientsTable from '#lib/components/legendary/ingredientsTable.svelte';
 	import { autotooltip } from '#lib/actions/autotooltip';
 	import { makeItemTooltipRenderer } from '#lib/components/items/itemTooltipRenderer';
+	import { fromAction } from 'svelte/attachments';
 
 	interface Props {
 		data: PageData;
@@ -75,7 +76,7 @@
 	<h1>{$_('legendary.legendary')}</h1>
 	<p>{$_('layout.no_token')}</p>
 {:else}
-	<div use:autotooltip={tooltipOptions}>
+	<div {@attach fromAction(autotooltip, () => tooltipOptions)}>
 	<p>
 		<a class="back-link" href={resolve('/legendary/')}>
 			<img src={asset('assets/Game_menu_return_icon.png')} alt="" aria-hidden="true" />

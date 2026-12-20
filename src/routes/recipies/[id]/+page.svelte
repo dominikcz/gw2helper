@@ -468,8 +468,8 @@
 	<div class="section">
 		<h2>Ingredients</h2>
 		{#each form.ingredients as ing, i (i)}
-			{@const search = ingSearches[i]}
-			{@const resolved = resolvedItems[ing.item_id]}
+			{const search = $derived(ingSearches[i])}
+			{const resolved = $derived(resolvedItems[ing.item_id])}
 			<div class="ingredient-row">
 				<input type="number" bind:value={ing.count} placeholder="Count" class="ing-count" min="1" />
 				<div class="ing-item">

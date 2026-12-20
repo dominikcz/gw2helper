@@ -72,12 +72,12 @@
 	</thead>
 	<tbody>
 		{#each rows as row (row.id)}
-			{@const info = itemInfo(row.id)}
-			{@const wiki = wikiHref(row.id)}
-			{@const rowCost = _rowEffectiveCost(row)}
-			{@const rowFreeUnits = _effectiveDecision(row) !== 'vendor' ? row.vendorFreeUnits : 0}
-			{@const rowPaidMissing = row.missing > 0 ? Math.max(0, row.missing - rowFreeUnits) : 0}
-			<tr class:done={row.missing === 0}>
+			{const info = $derived(itemInfo(row.id))}
+			{const wiki = $derived(wikiHref(row.id))}
+			{const rowCost = $derived(_rowEffectiveCost(row))}
+			{const rowFreeUnits = $derived(_effectiveDecision(row) !== 'vendor' ? row.vendorFreeUnits : 0)}
+			{const rowPaidMissing = $derived(row.missing > 0 ? Math.max(0, row.missing - rowFreeUnits) : 0)}
+			<tr class={{ done: row.missing === 0 }}>
 				<td class="num-col">
 					{#if rowFreeUnits > 0 && row.missing > 0}
 						<span class="missing-paid">{rowPaidMissing}</span>

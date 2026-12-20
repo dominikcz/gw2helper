@@ -139,14 +139,12 @@
 </div>
 
 {#snippet recipeNode(node: RecipeTreeNode, path: string)}
-{@const pathMetric = treeMetricsByPath.get(path)}
-{@const missingCost = pathMetric?.cost ?? null}
-{@const missingCount = pathMetric?.missing ?? nodeMissing(node.id, node.count)}
+{const pathMetric = $derived(treeMetricsByPath.get(path))}
+{const missingCost = $derived(pathMetric?.cost ?? null)}
+{const missingCount = $derived(pathMetric?.missing ?? nodeMissing(node.id, node.count))}
 <li>
 	<div
-		class="node-row"
-		class:owned={missingCount <= 0}
-		class:not-owned={missingCount > 0}
+		class={['node-row', { owned: missingCount <= 0, 'not-owned': missingCount > 0 }]}
 		onclick={(event) => onNodeRowClick(event, node, path)}
 		onkeydown={(event) => onNodeRowKeydown(event, node, path)}
 		role="button"
@@ -154,7 +152,7 @@
 		aria-expanded={canExpandNode(node, path) ? isExpanded(path) : undefined}
 	>
 		{#if canExpandNode(node, path)}
-			<span class="tree-toggle" class:expanded={isExpanded(path)} aria-hidden="true">►</span>
+			<span class={['tree-toggle', { expanded: isExpanded(path) }]} aria-hidden="true">►</span>
 		{:else}
 			<span class="tree-leaf" aria-hidden="true"></span>
 		{/if}
@@ -183,7 +181,7 @@
 			>
 				{#if missingCost != null && missingCost >= 0 && missingCount > 0}
 					<span class="node-cost"><Price value={missingCost} /></span>
-					{@const nodeRow = rowById.get(node.id)}
+					{const nodeRow = $derived(rowById.get(node.id))}
 					{#if nodeRow && missingCount > 0}
 						<span class="node-strategy" title="Optimal acquisition">
 							<AcquisitionStrategyOptions
@@ -292,34 +290,6 @@
 
 	.tree-toggle.expanded {
 		transform: rotate(90deg);
-	}
-
-	.currency-leaf {
-		display: inline-flex;
-		align-items: center;
-		gap: 0.35rem;
-	}
-
-	.currency-leaf-icon {
-		width: 1.6rem;
-		height: 1.6rem;
-		object-fit: contain;
-	}
-
-	.currency-leaf-label {
-		font-size: 0.95rem;
-	}
-
-	.unresolved-ingredient {
-		font-style: italic;
-		opacity: 0.85;
-	}
-
-	.currency-icon {
-		width: 1.2rem;
-		height: 1.2rem;
-		object-fit: contain;
-		vertical-align: middle;
 	}
 
 	.node-progress {
