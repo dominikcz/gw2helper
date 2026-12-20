@@ -1,4 +1,4 @@
-import utils from '$lib/utils';
+import utils from '#lib/utils';
 
 const DEF_SOUND = 'trumpet';
 const DEF_IN_ADVANCE = 5;

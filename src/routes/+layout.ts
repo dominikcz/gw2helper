@@ -5,12 +5,12 @@ export const trailingSlash = 'always';
 
 import type { LayoutLoad } from './$types';
 
-import utils from "$lib/utils";
-import apiService from "$lib/apiService";
-import Logger from '$lib/logger';
+import utils from "#lib/utils";
+import apiService from "#lib/apiService";
+import Logger from '#lib/logger';
 
-import { loadTranslations, t as _ } from '$lib/services/i18n';
-import ReminderSettings from "$lib/services/reminderSettings.svelte";
+import { loadTranslations, t as _ } from '#lib/services/i18n';
+import ReminderSettings from "#lib/services/reminderSettings.svelte";
 
 // @ts-ignore vite define
 Logger.always(__NAME__, __VERSION__);
@@ -26,7 +26,7 @@ export const load: LayoutLoad = async ({ fetch, url }) => {
 
 	const key = await utils.readApiKey();
 	Logger.always('api key', { key });
-	// const apiService = await import("$lib/apiService.ts");
+	// const apiService = await import("#lib/apiService.ts");
 	let apiLang = await utils.readApiLang();
 	/** @type {string[]} */
 	const apiKeyHist = await utils.getKeyHist();

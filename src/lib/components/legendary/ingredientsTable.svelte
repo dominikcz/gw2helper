@@ -1,18 +1,18 @@
 <script lang="ts">
 	import { SvelteMap } from 'svelte/reactivity';
-	import Price from '$lib/components/currencies/price.svelte';
-	import ItemLabel from '$lib/components/items/itemLabel.svelte';
-	import AcquisitionStrategyOptions from '$lib/components/legendary/acquisitionStrategyOptions.svelte';
-	import VendorCost from '$lib/components/legendary/vendorCost.svelte';
-	import { t as _ } from '$lib/services/i18n';
-	import helperUtils from '$lib/utils/helper-utils';
-	import type { IngredientRow, ItemSummary } from '$lib/legendary/calculator-types';
+	import Price from '#lib/components/currencies/price.svelte';
+	import ItemLabel from '#lib/components/items/itemLabel.svelte';
+	import AcquisitionStrategyOptions from '#lib/components/legendary/acquisitionStrategyOptions.svelte';
+	import VendorCost from '#lib/components/legendary/vendorCost.svelte';
+	import { t as _ } from '#lib/services/i18n';
+	import helperUtils from '#lib/utils/helper-utils';
+	import type { IngredientRow, ItemSummary } from '#lib/legendary/calculator-types';
 	import {
 		rowTpUnit, rowCraftUnit, rowVendorUnit,
 		rowHasSource, rowHasMultipleSources,
 		effectiveDecision, rowUnit, rowEffectiveCost,
 		type PriceMode,
-	} from '$lib/legendary/display';
+	} from '#lib/legendary/display';
 
 	interface Props {
 		rows: IngredientRow[];

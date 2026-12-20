@@ -1,19 +1,19 @@
 <script lang="ts">
 	import { SvelteMap, SvelteSet } from 'svelte/reactivity';
-	import Price from '$lib/components/currencies/price.svelte';
-	import ItemLabel from '$lib/components/items/itemLabel.svelte';
-	import Progress from '$lib/components/progress/progress.svelte';
-	import AcquisitionStrategyOptions from '$lib/components/legendary/acquisitionStrategyOptions.svelte';
-	import { t as _ } from '$lib/services/i18n';
-	import helperUtils from '$lib/utils/helper-utils';
-	import type { RecipeTreeNode, IngredientRow, ItemSummary } from '$lib/legendary/calculator-types';
+	import Price from '#lib/components/currencies/price.svelte';
+	import ItemLabel from '#lib/components/items/itemLabel.svelte';
+	import Progress from '#lib/components/progress/progress.svelte';
+	import AcquisitionStrategyOptions from '#lib/components/legendary/acquisitionStrategyOptions.svelte';
+	import { t as _ } from '#lib/services/i18n';
+	import helperUtils from '#lib/utils/helper-utils';
+	import type { RecipeTreeNode, IngredientRow, ItemSummary } from '#lib/legendary/calculator-types';
 	import {
 		rowTpUnit, rowCraftUnit, rowVendorUnit,
 		rowHasSource, rowHasMultipleSources,
 		effectiveDecision,
 		computeTreeMetrics,
 		type PriceMode,
-	} from '$lib/legendary/display';
+	} from '#lib/legendary/display';
 
 	interface Props {
 		recipeTree: RecipeTreeNode;

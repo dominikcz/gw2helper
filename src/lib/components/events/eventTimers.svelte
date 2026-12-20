@@ -1,14 +1,14 @@
 <script lang="ts">
-	import helperUtils from '$lib/utils/helper-utils';
+	import helperUtils from '#lib/utils/helper-utils';
 	import { onMount } from 'svelte';
-	import wxdates from '$lib/wxjs_dates';
+	import wxdates from '#lib/wxjs_dates';
 	import eventsUtils from './eventsUtils';
-	import Clock from '$lib/services/clock.svelte';
-	import themeWatcher from '$lib/stores/themeWatcher';
+	import Clock from '#lib/services/clock.svelte';
+	import themeWatcher from '#lib/stores/themeWatcher';
 	import EventTimerItem from './eventTimerItem.svelte';
 	import EventTimerTime from './eventTimerTime.svelte';
-	import { t as _ } from '$lib/services/i18n';
-	import utils from '$lib/utils';
+	import { t as _ } from '#lib/services/i18n';
+	import utils from '#lib/utils';
 
 	/** @type {{showEventTimes?: boolean, showChatLinks?: boolean, showCategories?: boolean, showHeadings?: boolean, autoScroll?: boolean, updateInterval?: number}} */
 	let { showEventTimes = true, showChatLinks = false, showCategories = true, showHeadings = true, autoScroll = false, updateInterval = 10 } = $props();
@@ -88,7 +88,7 @@
 </script>
 
 <div class="event-timer" bind:this={eventsRef}>
-	<div class="category time-container" class:no-headings={!showHeadings}>
+	<div class={{ 'category time-container': true, 'no-headings': !showHeadings }}>
 		<div class="event-bar compact">
 			<div class="event-pointer" title={$_('events.current_time')} style="left: {currentTimePos}%; height: {pointerHeight}px">
 				<span class="event-pointer-time" style="right: inherit;">{eventsUtils.getHour(currTime.value)}</span>
@@ -98,8 +98,8 @@
 	</div>
 
 	{#snippet category(eventsList: EventListItem[])}
-		<div class="category" class:no-headings={!showHeadings}>
-			{#each eventsList as event}
+		<div class={{ category: true, 'no-headings': !showHeadings }}>
+			{#each eventsList as event (event.name)}
 				{#if showHeadings}
 					{#if event.link}
 						<a class="heading" href={helperUtils.wikiLink(event.link)} target="_blank" title={`${event.name} - ${$_('common.read_more_on_wiki')}`}
@@ -114,7 +114,7 @@
 		</div>
 	{/snippet}
 
-	{#each eventsUtils.getEntries(dt0) as [cat, eventsList]}
+	{#each eventsUtils.getEntries(dt0) as [cat, eventsList] (cat)}
 		{#if showCategories}
 			<details class="secondary" open={getCatState(cat)} ontoggle={(ev) => hndCatToggle(cat, ev)}>
 				<summary>{cat}</summary>
@@ -125,7 +125,7 @@
 		{/if}
 	{/each}
 
-	<div class="category time-container bottom" class:no-headings={!showHeadings}>
+	<div class={{ 'category time-container bottom': true, 'no-headings': !showHeadings }}>
 		<EventTimerTime {dt0} />
 	</div>
 </div>

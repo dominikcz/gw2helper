@@ -1,9 +1,9 @@
 import i18n from '@sveltekit-i18n/base';
 import parser from '@sveltekit-i18n/parser-icu';
 
-import languages from '$lib/locales/languages.json';
-import Logger from '$lib/logger';
-import utils from '$lib/utils';
+import languages from '#lib/locales/languages.json';
+import Logger from '#lib/logger';
+import utils from '#lib/utils';
 
 const namespaces = ['common', 'home', 'layout', 'account', 'achievements', 'characters', 'daily', 'events', 'guilds', 'items', 'materials', 'trading-post', 'legendary'];
 

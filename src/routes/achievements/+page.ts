@@ -2,8 +2,8 @@ export const ssr = false;
 
 import type { PageLoad } from './$types';
 
-import utils from '$lib/utils';
-import type { AchievementsData } from '$lib/components/achievements/achievements';
+import utils from '#lib/utils';
+import type { AchievementsData } from '#lib/components/achievements/achievements';
 
 const EMPTY_ACHIEVEMENTS: AchievementsData & { rewards_to_get: Map<string, number> } = {
 	completed: 0,

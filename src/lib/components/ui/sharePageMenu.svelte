@@ -2,8 +2,8 @@
 	import { asset } from '$app/paths';
 	import { onMount } from 'svelte';
 	import { toast } from '@zerodevx/svelte-toast';
-	import { t as _ } from '$lib/services/i18n';
-	import ShareMenu from '$lib/components/ui/shareMenu.svelte';
+	import { t as _ } from '#lib/services/i18n';
+	import ShareMenu from '#lib/components/ui/shareMenu.svelte';
 
 	interface Props {
 		apiKey: string;
@@ -127,7 +127,7 @@
 		aria-label={$_('layout.share.page.this_page')}
 		title={$_('layout.share.page.prompt')}
 	>
-		<span class="share-icon" aria-hidden="true" style={`--share-sprite: url(${asset('/assets/mail-sprite.png')})`}></span>
+		<span class="share-icon" aria-hidden="true" style={`--share-sprite: url(${asset('assets/mail-sprite.png')})`}></span>
 	</button>
 	{#if showShareMenu}
 		<ShareMenu

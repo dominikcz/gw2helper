@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
-import eventsUtils from '$lib/components/events/eventsUtils';
+import eventsUtils from '#lib/components/events/eventsUtils';
 
-vi.mock('$lib/stores/themeWatcher', () => ({
+vi.mock('#lib/stores/themeWatcher', () => ({
 	default: () => {
 		const { readable } = require('svelte/store');
 		return readable(false);
@@ -52,49 +52,49 @@ describe('events', () => {
 
 	describe('eventTimerTime', () => {
 		it('loads module', async () => {
-			const mod = await import('$lib/components/events/eventTimerTime.svelte');
+			const mod = await import('#lib/components/events/eventTimerTime.svelte');
 			expect(mod.default).toBeTruthy();
 		});
 	});
 
 	describe('eventItem', () => {
 		it('loads module', async () => {
-			const mod = await import('$lib/components/events/eventItem.svelte');
+			const mod = await import('#lib/components/events/eventItem.svelte');
 			expect(mod.default).toBeTruthy();
 		});
 	});
 
 	describe('eventsList', () => {
 		it('loads module', async () => {
-			const mod = await import('$lib/components/events/eventsList.svelte');
+			const mod = await import('#lib/components/events/eventsList.svelte');
 			expect(mod.default).toBeTruthy();
 		});
 	});
 
 	describe('eventsCategory', () => {
 		it('loads module', async () => {
-			const mod = await import('$lib/components/events/eventsCategory.svelte');
+			const mod = await import('#lib/components/events/eventsCategory.svelte');
 			expect(mod.default).toBeTruthy();
 		});
 	});
 
 	describe('eventTimerItem', () => {
 		it('loads module', async () => {
-			const mod = await import('$lib/components/events/eventTimerItem.svelte');
+			const mod = await import('#lib/components/events/eventTimerItem.svelte');
 			expect(mod.default).toBeTruthy();
 		});
 	});
 
 	describe('eventTimers', () => {
 		it('loads module', async () => {
-			const mod = await import('$lib/components/events/eventTimers.svelte');
+			const mod = await import('#lib/components/events/eventTimers.svelte');
 			expect(mod.default).toBeTruthy();
 		});
 	});
 
 	describe('eventReminders', () => {
 		it('loads module', async () => {
-			const mod = await import('$lib/components/events/eventReminders.svelte');
+			const mod = await import('#lib/components/events/eventReminders.svelte');
 			expect(mod.default).toBeTruthy();
 		});
 	});

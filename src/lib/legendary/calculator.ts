@@ -48,7 +48,7 @@ export async function loadWikiWeaponRecipes(): Promise<Map<number, CacheRecipe>>
 	try {
 		console.log('Loading wiki weapon recipes...');
 		
-		const response = await fetch(asset('/data/legendary/weapons.json'));
+		const response = await fetch(asset('data/legendary/weapons.json'));
 		if (!response.ok) {
 			throw new Error(`Failed to load weapons.json: ${response.status}`);
 		}
@@ -93,7 +93,7 @@ export async function loadWikiComponents(): Promise<Map<number, ComponentData>> 
 	try {
 		console.log('Loading wiki components...');
 		
-		const response = await fetch(asset('/data/legendary/common.json'));
+		const response = await fetch(asset('data/legendary/common.json'));
 		if (!response.ok) {
 			throw new Error(`Failed to load common.json: ${response.status}`);
 		}

@@ -1,10 +1,11 @@
 <script lang="ts">
-	import wxdates from '$lib/wxjs_dates';
-	import WizardsVaultObjective from '$lib/components/wizardsVault/wizardsVaultObjective.svelte';
-	import AstralAcclaim from '$lib/components/branding/astralAcclaim.svelte';
-	import Clock from '$lib/services/clock.svelte';
-	import { t as _ } from '$lib/services/i18n';
-	import { grungeBorder } from '$lib/actions/grungeBorder';
+	import wxdates from '#lib/wxjs_dates';
+	import WizardsVaultObjective from '#lib/components/wizardsVault/wizardsVaultObjective.svelte';
+	import AstralAcclaim from '#lib/components/branding/astralAcclaim.svelte';
+	import Clock from '#lib/services/clock.svelte';
+	import { t as _ } from '#lib/services/i18n';
+	import { grungeBorder } from '#lib/actions/grungeBorder';
+	import { fromAction } from 'svelte/attachments';
 	import Progress from '../progress/progress.svelte';
 
 	type Objective = {
@@ -54,7 +55,7 @@
 	});
 </script>
 
-<details use:grungeBorder>
+<details {@attach fromAction(grungeBorder)}>
 	<summary
 		>{title}
 		<div class="info">
@@ -66,7 +67,7 @@
 		</div>
 	</summary>
 	<article>
-		{#each data.objectives as value}
+		{#each data.objectives as value (value)}
 			<WizardsVaultObjective {value} />
 		{/each}
 	</article>

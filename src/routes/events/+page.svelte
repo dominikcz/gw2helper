@@ -1,13 +1,13 @@
 <script lang="ts">
-	import EventTimers from '$lib/components/events/eventTimers.svelte';
-	import EventReminders from '$lib/components/events/eventReminders.svelte';
-	import utils from '$lib/utils';
+	import EventTimers from '#lib/components/events/eventTimers.svelte';
+	import EventReminders from '#lib/components/events/eventReminders.svelte';
+	import utils from '#lib/utils';
 	import { onMount } from 'svelte';
-	import Tabs from '$lib/components/tabs/tabs.svelte';
-	import Tab from '$lib/components/tabs/tab.svelte';
-	import { TabPanel } from '$lib/components/tabs/tabs';
-	import eventsUtils from '$lib/components/events/eventsUtils';
-	import { t as _ } from '$lib/services/i18n';
+	import Tabs from '#lib/components/tabs/tabs.svelte';
+	import Tab from '#lib/components/tabs/tab.svelte';
+	import { TabPanel } from '#lib/components/tabs/tabs';
+	import eventsUtils from '#lib/components/events/eventsUtils';
+	import { t as _ } from '#lib/services/i18n';
 	import type { PageData } from './$types';
 
 	let { data = $bindable() }: { data: PageData } = $props();

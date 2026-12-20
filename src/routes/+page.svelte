@@ -1,14 +1,14 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import helperUtils from '$lib/utils/helper-utils';
-	import Awaiter from '$lib/components/ui/awaiter.svelte';
-	import SearchInput from '$lib/components/search/searchInput.svelte';
-	import utils from '$lib/utils';
-	import Currencies from '$lib/components/currencies/currencies.svelte';
-	import { t as _ } from '$lib/services/i18n';
-	import DeliveryBox from '$lib/components/trading-post/deliveryBox.svelte';
+	import helperUtils from '#lib/utils/helper-utils';
+	import Awaiter from '#lib/components/ui/awaiter.svelte';
+	import SearchInput from '#lib/components/search/searchInput.svelte';
+	import utils from '#lib/utils';
+	import Currencies from '#lib/components/currencies/currencies.svelte';
+	import { t as _ } from '#lib/services/i18n';
+	import DeliveryBox from '#lib/components/trading-post/deliveryBox.svelte';
 	import type { PageData } from './$types';
-	import type { DeliveryData, WalletCurrency } from '$lib/types/gw2-api';
+	import type { DeliveryData, WalletCurrency } from '#lib/types/gw2-api';
 
 	interface Props {
 		data: PageData;

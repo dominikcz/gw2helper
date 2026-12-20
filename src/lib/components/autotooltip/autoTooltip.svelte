@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { nonpassive } from 'svelte/legacy';
+	import { fromAction } from 'svelte/attachments';
 
 	import { autoTooltipInit } from './autotooltip-utils';
 	import type { AutoTooltipRenderer } from './autotooltip-utils';
@@ -32,6 +33,10 @@
 	let lastTappedTooltipTime = 0;
 
 	let touchMode = 'ontouchstart' in window;
+
+	function nonpassiveWindow(node: Window, options: Parameters<typeof nonpassive>[1]) {
+		nonpassive(node as unknown as HTMLElement, options);
+	}
 
 	window.__autotooltip = {
 		customRenderers: {},
@@ -459,14 +464,14 @@
 	onmouseleave={mouseLeave}
 	onmousemovecapture={mouseMove}
 	onclickcapture={clickCapture}
-	use:nonpassive={['touchstart', () => touchStart as EventListener]}
+	{@attach fromAction(nonpassiveWindow, () => ['touchstart', () => touchStart as EventListener] as [string, () => EventListener])}
 	ontouchmove={touchMove}
 	ontouchend={touchEnd}
 	ontouchcancel={touchCancel}
 />
 
 <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_noninteractive_element_interactions, a11y_no_static_element_interactions-->
-<div bind:this={ref} ontouchstart={tooltipTouchStart} onclickcapture={tooltipClickCapture} class:visible class:left class:above class:vertical class:under class:sticky class={autotooltipClass}>
+<div bind:this={ref} ontouchstart={tooltipTouchStart} onclickcapture={tooltipClickCapture} class={[autotooltipClass, { visible, left, above, vertical, under, sticky }]}>
 </div>
 
 <style lang="scss">

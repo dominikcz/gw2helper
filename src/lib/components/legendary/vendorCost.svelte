@@ -1,8 +1,8 @@
 <script lang="ts">
-	import ItemLabel from '$lib/components/items/itemLabel.svelte';
-	import { t as _ } from '$lib/services/i18n';
-	import helperUtils from '$lib/utils/helper-utils';
-	import type { ItemAcquisition, ItemSummary, VendorCost as VendorCostType } from '$lib/legendary/calculator-types';
+	import ItemLabel from '#lib/components/items/itemLabel.svelte';
+	import { t as _ } from '#lib/services/i18n';
+	import helperUtils from '#lib/utils/helper-utils';
+	import type { ItemAcquisition, ItemSummary, VendorCost as VendorCostType } from '#lib/legendary/calculator-types';
 
 	interface Props {
 		acquisition: ItemAcquisition;

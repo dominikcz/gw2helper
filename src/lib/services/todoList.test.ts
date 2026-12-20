@@ -3,7 +3,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 const readAchievementsToDo = vi.fn<() => Promise<number[]>>();
 const saveAchievementsToDo = vi.fn<(list: number[]) => Promise<void>>();
 
-vi.mock('$lib/utils', () => ({
+vi.mock('#lib/utils', () => ({
 	default: {
 		readAchievementsToDo,
 		saveAchievementsToDo,
@@ -11,7 +11,7 @@ vi.mock('$lib/utils', () => ({
 }));
 
 async function loadTodoList() {
-	const mod = await import('$lib/services/todoList.svelte');
+	const mod = await import('#lib/services/todoList.svelte');
 	return mod.default;
 }
 

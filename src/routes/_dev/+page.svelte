@@ -1,8 +1,8 @@
 <script lang="ts">
-	import Chip from '$lib/components/chips/chip.svelte';
-	import Chips from '$lib/components/chips/chips.svelte';
-	import ItemTooltip from '$lib/components/items/itemTooltip.svelte';
-	import Clock from '$lib/services/clock.svelte';
+	import Chip from '#lib/components/chips/chip.svelte';
+	import Chips from '#lib/components/chips/chips.svelte';
+	import ItemTooltip from '#lib/components/items/itemTooltip.svelte';
+	import Clock from '#lib/services/clock.svelte';
 
 	let options0 = ['item 1a', 'item 2a', 'item 3a'];
 	let choice0 = $state([]);

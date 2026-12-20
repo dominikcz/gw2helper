@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { render } from '@testing-library/svelte';
-import Currencies from '$lib/components/currencies/currencies.svelte';
-import Currency from '$lib/components/currencies/currency.svelte';
-import Price from '$lib/components/currencies/price.svelte';
+import Currencies from '#lib/components/currencies/currencies.svelte';
+import Currency from '#lib/components/currencies/currency.svelte';
+import Price from '#lib/components/currencies/price.svelte';
 
 function buildCurrency(overrides = {}) {
 	return {

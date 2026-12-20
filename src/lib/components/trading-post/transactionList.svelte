@@ -1,17 +1,21 @@
 <script lang="ts">
-	import wxdates from '$lib/wxjs_dates';
-	import Item from '$lib/components/items/item.svelte';
-	import Price from '$lib/components/currencies/price.svelte';
-	import { autotooltip } from '$lib/actions/autotooltip';
-	import { itemTooltipRenderer } from '$lib/components/items/itemTooltipRenderer';
-	import { t as _ } from '$lib/services/i18n';
-	import type { ApiCommercePriceOfferDto, TransactionCurrentItem } from '$lib/types/gw2-api';
+	import wxdates from '#lib/wxjs_dates';
+	import Item from '#lib/components/items/item.svelte';
+	import Price from '#lib/components/currencies/price.svelte';
+	import { autotooltip } from '#lib/actions/autotooltip';
+	import { itemTooltipRenderer } from '#lib/components/items/itemTooltipRenderer';
+	import { t as _ } from '#lib/services/i18n';
+	import { fromAction } from 'svelte/attachments';
+	import type { ApiCommercePriceOfferDto, TransactionCurrentItem } from '#lib/types/gw2-api';
 
-	export let items: TransactionCurrentItem[] = [];
-	export let offerType = '';
+	let { items = [], offerType = '' }: { items?: TransactionCurrentItem[]; offerType?: string } = $props();
+
+	function offerFor(item: TransactionCurrentItem): ApiCommercePriceOfferDto {
+		return item[offerType as keyof TransactionCurrentItem] as ApiCommercePriceOfferDto;
+	}
 
 	function isOutbid(item: TransactionCurrentItem): boolean {
-		const offer = item[offerType as keyof TransactionCurrentItem] as ApiCommercePriceOfferDto | undefined;
+		const offer = offerFor(item);
 		if (!offer?.unit_price) {
 			return false;
 		}
@@ -42,7 +46,7 @@
 	};
 </script>
 
-<div class="container autotooltip autotooltip-sticky" use:autotooltip={tooltipOptions}>
+<div class="container autotooltip autotooltip-sticky" {@attach fromAction(autotooltip, () => tooltipOptions)}>
 	<table>
 		<caption></caption>
 		<thead>
@@ -56,16 +60,14 @@
 		</thead>
 		<tbody>
 			{#each items as item, index (`${item.id}-${index}`)}
-				{@const offer = item[offerType as keyof TransactionCurrentItem] as ApiCommercePriceOfferDto}
-				{@const outbid = isOutbid(item)}
-				<tr class:outbid={outbid}>
+				<tr class={{ outbid: isOutbid(item) }}>
 					<td class="item">
 						<Item {item} />
 						<span class="item-name">{item.name}</span>
 					</td>
 					<td>
 						<Price value={item.price} />
-						{#if outbid}
+						{#if isOutbid(item)}
 							<div class="status outbid">
 								{$_(outbidLabelKey())} ({$_('trading-post.ordered_qty_value', { value: item.outbid_quantity ?? 0 })})
 							</div>
@@ -75,10 +77,10 @@
 						{wxdates.friendlyDurationTillNow(new Date(item.created), false)}
 					</td>
 					<td class="offer" data-label={$_('trading-post.best_offer')}>
-						<Price value={offer.unit_price} />
+						<Price value={offerFor(item).unit_price} />
 					</td>
 					<td class="offer-qty" data-label={$_(orderedColumnLabelKey())}>
-						{$_('trading-post.ordered_qty_value', { value: offer.quantity })}
+						{$_('trading-post.ordered_qty_value', { value: offerFor(item).quantity })}
 					</td>
 				</tr>
 			{:else}
@@ -93,12 +95,12 @@
 </div>
 
 <style lang="scss">
-	// .transaction-list {
-	// 	display: flex;
-	// 	flex-flow: column nowrap;
-	// 	row-gap: 0.6em;
-	// 	padding: 0.625em;
-	// }
+	/* .transaction-list {
+		display: flex;
+		flex-flow: column nowrap;
+		row-gap: 0.6em;
+		padding: 0.625em;
+	} */
 
 	.item {
 		display: flex;
@@ -204,7 +206,7 @@
 
 		tbody {
 			border: 2px solid var(--color-tertiary);
-			// background-color: rgba(255, 255, 255, 0.2);
+			/* background-color: rgba(255, 255, 255, 0.2); */
 		}
 
 		table tr {

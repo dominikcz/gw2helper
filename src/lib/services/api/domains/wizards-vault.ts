@@ -1,4 +1,4 @@
-import type { WizardsVaultCategoryData } from '$lib/types/gw2-api';
+import type { WizardsVaultCategoryData } from '#lib/types/gw2-api';
 
 export function sortWizardsVaultObjectives(resp: WizardsVaultCategoryData): WizardsVaultCategoryData {
     const byClaimed = Object.groupBy((resp.objectives || []), (x) => String(Boolean(x.claimed))) as Record<string, NonNullable<WizardsVaultCategoryData['objectives']>>;

@@ -1,4 +1,4 @@
-import wxtypes from '$lib/wxjs_types';
+import wxtypes from '#lib/wxjs_types';
 
 const ls: Storage = typeof window != 'undefined'
     ? window.localStorage

@@ -113,7 +113,7 @@
 		<a class="nav-btn left" href={'#'} onclick={navLeft} onkeydown={navLeft} role="button" tabindex="0"><ArrowBack /></a>
 	{/if}
 	{#each items as item, i}
-		<a href={item.slug} data-sveltekit-preload-data="tap" class:active={isItemActive(item.slug)}>{item.label}</a>
+		<a href={item.slug} data-sveltekit-preload-data="tap" class={{ active: isItemActive(item.slug) }}>{item.label}</a>
 	{/each}
 	{#if showScrollButtons && navRightVisible}
 		<a class="nav-btn right" href={'#'} onclick={navRight} onkeydown={navRight} role="button" tabindex="0"><ArrowForward /></a>

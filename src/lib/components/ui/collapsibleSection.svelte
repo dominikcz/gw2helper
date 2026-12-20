@@ -1,6 +1,7 @@
 <script lang="ts">
-	import { grungeBorder } from '$lib/actions/grungeBorder';
-	import { autotooltip } from '$lib/actions/autotooltip';
+	import { grungeBorder } from '#lib/actions/grungeBorder';
+	import { autotooltip } from '#lib/actions/autotooltip';
+	import { fromAction } from 'svelte/attachments';
 
 	interface Props {
 		summary: string;
@@ -26,10 +27,10 @@
 </script>
 
 <details
-	class={`${className}${tooltip ? ' autotooltip' : ''}${tooltip && stickyTooltip ? ' autotooltip-sticky' : ''}`.trim()}
+	class={[className, { autotooltip: tooltip, 'autotooltip-sticky': tooltip && stickyTooltip }]}
 	{open}
-	use:grungeBorder
-	use:autotooltip={tooltip ? tooltipOptions : undefined}
+	{@attach fromAction(grungeBorder)}
+	{@attach fromAction(autotooltip, () => (tooltip ? tooltipOptions : undefined))}
 >
 	<summary>
 		{summary}

@@ -1,5 +1,5 @@
 <script lang="ts">
-	import Price from '$lib/components/currencies/price.svelte';
+	import Price from '#lib/components/currencies/price.svelte';
 
 	type AcquisitionSource = 'tp' | 'craft' | 'vendor' | 'none';
 

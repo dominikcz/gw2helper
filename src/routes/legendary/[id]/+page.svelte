@@ -1,16 +1,16 @@
 <script lang="ts">
 	import { asset, resolve } from '$app/paths';
 	import { SvelteMap } from 'svelte/reactivity';
-	import Awaiter from '$lib/components/ui/awaiter.svelte';
-	import ItemLabel from '$lib/components/items/itemLabel.svelte';
-	import { t as _ } from '$lib/services/i18n';
-	import helperUtils from '$lib/utils/helper-utils';
+	import Awaiter from '#lib/components/ui/awaiter.svelte';
+	import ItemLabel from '#lib/components/items/itemLabel.svelte';
+	import { t as _ } from '#lib/services/i18n';
+	import helperUtils from '#lib/utils/helper-utils';
 	import type { PageData } from './$types';
-	import type { RecipeTreeNode } from '$lib/legendary/calculator-types';
-	import RecipeTree from '$lib/components/legendary/recipeTree.svelte';
-	import IngredientsTable from '$lib/components/legendary/ingredientsTable.svelte';
-	import { autotooltip } from '$lib/actions/autotooltip';
-	import { makeItemTooltipRenderer } from '$lib/components/items/itemTooltipRenderer';
+	import type { RecipeTreeNode } from '#lib/legendary/calculator-types';
+	import RecipeTree from '#lib/components/legendary/recipeTree.svelte';
+	import IngredientsTable from '#lib/components/legendary/ingredientsTable.svelte';
+	import { autotooltip } from '#lib/actions/autotooltip';
+	import { makeItemTooltipRenderer } from '#lib/components/items/itemTooltipRenderer';
 
 	interface Props {
 		data: PageData;
@@ -78,13 +78,13 @@
 	<div use:autotooltip={tooltipOptions}>
 	<p>
 		<a class="back-link" href={resolve('/legendary/')}>
-			<img src={asset('/assets/Game_menu_return_icon.png')} alt="" aria-hidden="true" />
+			<img src={asset('assets/Game_menu_return_icon.png')} alt="" aria-hidden="true" />
 			<span>{$_('legendary.back_to_legendary')}</span>
 		</a>
 	</p>
 
 	<section class="legendary-hero grunge-border">
-		<img class="hero-art" src={asset('/assets/550px-Legendary_unlock_book.png')} alt="" aria-hidden="true" />
+		<img class="hero-art" src={asset('assets/550px-Legendary_unlock_book.png')} alt="" aria-hidden="true" />
 		<ItemLabel
 			class="hero-item"
 			showRarity={false}

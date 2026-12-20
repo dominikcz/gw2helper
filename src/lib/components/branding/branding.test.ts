@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { render } from '@testing-library/svelte';
-import AstralAcclaim from '$lib/components/branding/astralAcclaim.svelte';
+import AstralAcclaim from '#lib/components/branding/astralAcclaim.svelte';
 
 describe('branding', () => {
 	describe('astralAcclaim', () => {

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { normalizeLookupName, pickBestSearchItem, uniqueLookupNames, type WikiSearchItem } from '$lib/utils/wikiImport';
+import { normalizeLookupName, pickBestSearchItem, uniqueLookupNames, type WikiSearchItem } from '#lib/utils/wikiImport';
 
 function item(id: number, name: string): WikiSearchItem {
 	return { id, name, icon: null, rarity: 'Basic' };

@@ -1,5 +1,6 @@
 <script lang="ts">
-	import { grungeBorder } from '$lib/actions/grungeBorder';
+	import { grungeBorder } from '#lib/actions/grungeBorder';
+	import { fromAction } from 'svelte/attachments';
 	import EventsList from './eventsList.svelte';
 	type EventItem = {
 		name: string;
@@ -22,7 +23,7 @@
 	let { events, category = '', showChatLinks = false, onToggleWatched = () => {} }: Props = $props();
 </script>
 
-<details open use:grungeBorder>
+<details open {@attach fromAction(grungeBorder)}>
 	<summary>{category}</summary>
 	<EventsList {events} {showChatLinks} {onToggleWatched} />
 </details>

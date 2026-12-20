@@ -1,4 +1,4 @@
-import type { AchievementSettings } from '$lib/utils';
+import type { AchievementSettings } from '#lib/utils';
 
 export interface AchievFilterState {
 	notCompleted: boolean;

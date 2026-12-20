@@ -1,4 +1,4 @@
-import Logger from '$lib/logger';
+import Logger from '#lib/logger';
 
 export interface TokenInfo {
     id: string;

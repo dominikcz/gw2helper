@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { render } from '@testing-library/svelte';
-import ArrowBack from '$lib/components/navigation/arrowBack.svelte';
-import ArrowForward from '$lib/components/navigation/arrowForward.svelte';
+import ArrowBack from '#lib/components/navigation/arrowBack.svelte';
+import ArrowForward from '#lib/components/navigation/arrowForward.svelte';
 
 describe('navigation', () => {
 	describe('arrowBack', () => {

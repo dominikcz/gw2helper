@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import { render } from '@testing-library/svelte';
-import WidgetImg from '$lib/components/widgets/widgetImg.svelte';
-import WidgetInfo from '$lib/components/widgets/widgetInfo.svelte';
-import WidgetsGroup from '$lib/components/widgets/widgetsGroup.svelte';
-import { TEST_ICON } from '$lib/test-assets';
+import WidgetImg from '#lib/components/widgets/widgetImg.svelte';
+import WidgetInfo from '#lib/components/widgets/widgetInfo.svelte';
+import WidgetsGroup from '#lib/components/widgets/widgetsGroup.svelte';
+import { TEST_ICON } from '#lib/test-assets';
 
 describe('widgets', () => {
 	describe('widgetImg', () => {

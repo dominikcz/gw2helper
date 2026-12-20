@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import '$lib/wxjs_dates'; // load Date prototype extensions
+import '#lib/wxjs_dates'; // load Date prototype extensions
 import { Period, getTimerTarget, currentDay, currentWeek } from './dailyUtils';
 
 describe('getTimerTarget', () => {

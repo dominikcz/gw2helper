@@ -1,12 +1,13 @@
 <script lang="ts">
-	import WidgetInfo from '$lib/components/widgets/widgetInfo.svelte';
-	import ItemsList from '$lib/components/items/itemsList.svelte';
+	import WidgetInfo from '#lib/components/widgets/widgetInfo.svelte';
+	import ItemsList from '#lib/components/items/itemsList.svelte';
 	import { resolve } from '$app/paths';
-	import Price from '$lib/components/currencies/price.svelte';
-	import { t as _ } from '$lib/services/i18n';
-	import { autotooltip } from '$lib/actions/autotooltip';
-	import { grungeBorder } from '$lib/actions/grungeBorder';
-import type { ExpandedItem } from '$lib/types/gw2-api';
+	import Price from '#lib/components/currencies/price.svelte';
+	import { t as _ } from '#lib/services/i18n';
+	import { autotooltip } from '#lib/actions/autotooltip';
+	import { grungeBorder } from '#lib/actions/grungeBorder';
+	import { fromAction } from 'svelte/attachments';
+import type { ExpandedItem } from '#lib/types/gw2-api';
 
 	interface Props {
 		showTradingPostLink?: boolean;
@@ -18,9 +19,9 @@ import type { ExpandedItem } from '$lib/types/gw2-api';
 </script>
 
 {#if coins || items.length}
-	<details open class="bltc" use:grungeBorder>
+	<details open class="bltc" {@attach fromAction(grungeBorder)}>
 		<summary>{$_('home.delivery_box')}</summary>
-		<div class="delivery-box autotooltip" use:autotooltip>
+		<div class="delivery-box autotooltip" {@attach fromAction(autotooltip, () => undefined)}>
 			{#if coins}
 				<WidgetInfo title={$_('home.coins_for_pickup')} value={`${coins}`}  id="bltc-coins">
 					{#snippet children({ value })}

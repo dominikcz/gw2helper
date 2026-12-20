@@ -1,22 +1,26 @@
 <script lang="ts">
-	import GuildEmblem from '$lib/components/branding/guildEmblem.svelte';
-	import Awaiter from '$lib/components/ui/awaiter.svelte';
-	import { t as _ } from '$lib/services/i18n';
-	import { grungeBorder } from '$lib/actions/grungeBorder';
+	import GuildEmblem from '#lib/components/branding/guildEmblem.svelte';
+	import Awaiter from '#lib/components/ui/awaiter.svelte';
+	import { t as _ } from '#lib/services/i18n';
+	import { grungeBorder } from '#lib/actions/grungeBorder';
+	import { fromAction } from 'svelte/attachments';
 	import type { PageData } from './$types';
-	import type { ApiGuildDto } from '$lib/types/gw2-api';
+	import type { ApiGuildDto } from '#lib/types/gw2-api';
 
 	let { data }: { data: PageData } = $props();
+
+	function emblemFor(guild: ApiGuildDto) {
+		return guild.emblem || { background: { id: 1, colors: [0] }, foreground: { id: 60, colors: [443] }, flags: [] };
+	}
 </script>
 
 <h1>{ $_('guilds.guilds') }</h1>
 <Awaiter promise={data.guilds} >
 	{#snippet children(result: ApiGuildDto[])}
 		{#each result as guild (guild.id)}
-			{@const emblem = guild.emblem || { background: { id: 1, colors: [0] }, foreground: { id: 60, colors: [443] }, flags: [] }}
-			<section class="guild-info" use:grungeBorder>
+			<section class="guild-info" {@attach fromAction(grungeBorder)}>
 				<div class="guild-header">
-					<GuildEmblem emblem={emblem as never} background="#777" />
+					<GuildEmblem emblem={emblemFor(guild) as never} background="#777" />
 					<div class="guild-h">
 						<h2>{guild.name} [{guild.tag}]</h2>
 						<blockquote>{guild.motd ? `“${guild.motd}”` : ''}</blockquote>

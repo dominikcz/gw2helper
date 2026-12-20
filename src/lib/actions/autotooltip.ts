@@ -1,5 +1,5 @@
-import { autoTooltipInit } from "$lib/components/autotooltip/autotooltip-utils";
-import type { AutoTooltipOptions as CoreAutoTooltipOptions } from "$lib/components/autotooltip/autotooltip-utils";
+import { autoTooltipInit } from "#lib/components/autotooltip/autotooltip-utils";
+import type { AutoTooltipOptions as CoreAutoTooltipOptions } from "#lib/components/autotooltip/autotooltip-utils";
 
 export function autotooltip(node: HTMLElement, options?: CoreAutoTooltipOptions) {
     autoTooltipInit(node, options);

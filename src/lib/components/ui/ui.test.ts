@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { render } from '@testing-library/svelte';
-import Linkable from '$lib/components/ui/linkable.svelte';
-import Wiki from '$lib/components/ui/wiki.svelte';
+import Linkable from '#lib/components/ui/linkable.svelte';
+import Wiki from '#lib/components/ui/wiki.svelte';
 
 describe('ui', () => {
 	describe('linkable', () => {

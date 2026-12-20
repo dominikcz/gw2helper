@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { render } from '@testing-library/svelte';
-import WatchState from '$lib/components/watch-state/watch-state.svelte';
+import WatchState from '#lib/components/watch-state/watch-state.svelte';
 
 describe('watch-state', () => {
 	describe('watch-state', () => {

@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { asset } from '$app/paths';
-	import helperUtils from '$lib/utils/helper-utils';
-	import { t as _ } from '$lib/services/i18n';
-	import type { AchievementBit, CachedEntity } from '$lib/types/achievements';
+	import helperUtils from '#lib/utils/helper-utils';
+	import { t as _ } from '#lib/services/i18n';
+	import type { AchievementBit, CachedEntity } from '#lib/types/achievements';
 	interface Props {
 		type: string;
 		bits?: AchievementBit[];
@@ -42,7 +42,7 @@
 {#snippet progressText(bits: AchievementBit[], bitsDone: number[])}
 	<ol>
 		{#each bits as item, idx (`text-${item.id ?? idx}-${idx}`)}
-			<li class:done={isBitDoneByIndexOrId(idx, item)}>{item.text}</li>
+			<li class={{ done: isBitDoneByIndexOrId(idx, item) }}>{item.text}</li>
 		{/each}
 	</ol>
 {/snippet}
@@ -50,13 +50,12 @@
 {#snippet progressItemSet(bits: AchievementBit[], bitsDone: number[])}
 	<div class="items condensed autotooltip autotooltip-sticky">
 		{#each bits as x, idx (`set-${x.id ?? idx}-${idx}`)}
-			{@const item = resolveBitEntity(x)}
-			{#if item?.icon}
-				<a href={helperUtils.wikiLink(item.name || '')} target="_blank" rel="noopener noreferrer" class="wiki-link">
-					<img alt={item.name} src={item.icon} class:done={isBitDoneByIndexOrId(idx, x)} />
+			{#if resolveBitEntity(x)?.icon}
+				<a href={helperUtils.wikiLink(resolveBitEntity(x)?.name || '')} target="_blank" rel="noopener noreferrer" class="wiki-link">
+					<img alt={resolveBitEntity(x)?.name} src={resolveBitEntity(x)?.icon} class={{ done: isBitDoneByIndexOrId(idx, x) }} />
 				</a>
 			{:else}
-				<img src={asset('/assets/Talk_question_mark_option.png')} alt="item id {x.id} not found" />
+				<img src={asset('assets/Talk_question_mark_option.png')} alt="item id {x.id} not found" />
 			{/if}
 		{/each}
 	</div>
@@ -65,13 +64,12 @@
 {#snippet progressItemSetDetailed(bits: AchievementBit[], bitsDone: number[])}
 	<ul class="item-set-detailed">
 		{#each bits as x, idx (`details-${x.id ?? idx}-${idx}`)}
-			{@const item = resolveBitEntity(x)}
-			<li class:done={isBitDoneByIndexOrId(idx, x)}>
-				{#if item?.icon}
-					<img alt={item.name} src={item.icon} class:done={isBitDoneByIndexOrId(idx, x)} />
+			<li class={{ done: isBitDoneByIndexOrId(idx, x) }}>
+				{#if resolveBitEntity(x)?.icon}
+					<img alt={resolveBitEntity(x)?.name} src={resolveBitEntity(x)?.icon} class={{ done: isBitDoneByIndexOrId(idx, x) }} />
 				{/if}
-				<a href={helperUtils.wikiLink(item?.name || x.text || '')} target="_blank" rel="noopener noreferrer" class="wiki-link-text">
-					{item?.name || x.text || $_('achievements.unknown_item')}
+				<a href={helperUtils.wikiLink(resolveBitEntity(x)?.name || x.text || '')} target="_blank" rel="noopener noreferrer" class="wiki-link-text">
+					{resolveBitEntity(x)?.name || x.text || $_('achievements.unknown_item')}
 				</a>
 			</li>
 		{/each}

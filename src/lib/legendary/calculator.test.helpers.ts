@@ -1,4 +1,3 @@
-import { getCurrentTest } from '@vitest/runner';
 import { describe, expect, it } from 'vitest';
 import { CalculationFor } from './calculation-scenario';
 import { fixtureExistsByItemName } from './test-helpers';
@@ -117,8 +116,12 @@ function assertIngredientsExact(ctx: CalculatorContext, parentName: string, expe
     expect(actual, `${parentName} ingredients with counts`).toEqual(normalizedExpected);
 }
 
+function isInsideTest(): boolean {
+    return Boolean(expect.getState().currentTestName);
+}
+
 export function expectRecipeIngredientsExactly(ctx: CalculatorContext, parentName: string, expected: ExpectedIngredient[]): void {
-    if (getCurrentTest()) {
+    if (isInsideTest()) {
         assertIngredientsExact(ctx, parentName, expected);
         return;
     }
@@ -197,7 +200,7 @@ function assertVendorCostContains(ctx: CalculatorContext, parentName: string, ex
 }
 
 export function expectVendorCostsContain(ctx: CalculatorContext, parentName: string, expectedCostNames: string[]): void {
-    if (getCurrentTest()) {
+    if (isInsideTest()) {
         assertVendorCostContains(ctx, parentName, expectedCostNames);
         return;
     }

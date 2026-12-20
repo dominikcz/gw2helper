@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { get } from 'svelte/store';
-import { alert } from '$lib/components/alert/alert';
+import { alert } from '#lib/components/alert/alert';
 
 describe('alert', () => {
 	describe('alert store', () => {

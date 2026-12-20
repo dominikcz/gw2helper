@@ -2,7 +2,7 @@ export const ssr = false;
 
 import type { PageLoad } from './$types';
 import { asset } from '$app/paths';
-import type { CharacterWithItems, ExpandedItem } from '$lib/types/gw2-api';
+import type { CharacterWithItems, ExpandedItem } from '#lib/types/gw2-api';
 import {
 	normalizeRecipeEntry,
 	appendItems,
@@ -18,7 +18,7 @@ import {
 	type ItemSummary,
 	type IngredientRow,
 	type PriceEntry,
-} from '$lib/legendary/calculator';
+} from '#lib/legendary/calculator';
 
 type LegendaryDetailsData = {
 	targetItemId: number;
@@ -52,7 +52,7 @@ async function loadLegendaryRecipePack(
 	fetchFn: (input: string) => Promise<Response>
 ): Promise<Map<number, CacheRecipe>> {
 	// Try static data first (for development), then assets
-	const res = await fetchFn(asset('/data/legendary/weapons.json')).catch(() => null);
+	const res = await fetchFn(asset('data/legendary/weapons.json')).catch(() => null);
 	if (!res?.ok) return new Map<number, CacheRecipe>();
 
 	const raw: unknown = await res.json().catch(() => null);

@@ -1,16 +1,16 @@
 <script lang="ts">
-	import helperUtils from '$lib/utils/helper-utils';
-	import Awaiter from '$lib/components/ui/awaiter.svelte';
-	import WidgetInfo from '$lib/components/widgets/widgetInfo.svelte';
-	import WidgetsGroup from '$lib/components/widgets/widgetsGroup.svelte';
-	import WidgetImg from '$lib/components/widgets/widgetImg.svelte';
+	import helperUtils from '#lib/utils/helper-utils';
+	import Awaiter from '#lib/components/ui/awaiter.svelte';
+	import WidgetInfo from '#lib/components/widgets/widgetInfo.svelte';
+	import WidgetsGroup from '#lib/components/widgets/widgetsGroup.svelte';
+	import WidgetImg from '#lib/components/widgets/widgetImg.svelte';
 	import { asset } from '$app/paths';
-	import { t as _ } from '$lib/services/i18n';
-	import InfoBlock from '$lib/components/infoBlock/infoBlock.svelte';
+	import { t as _ } from '#lib/services/i18n';
+	import InfoBlock from '#lib/components/infoBlock/infoBlock.svelte';
 	import { onMount } from 'svelte';
 	import type { PageData } from './$types';
-	import type { AccountWithLocalDates, ApiAccountMasteryPointsDto } from '$lib/types/gw2-api';
-	import { hasExpansionAccess } from '$lib/services/api/domains/account-characters-guilds';
+	import type { AccountWithLocalDates, ApiAccountMasteryPointsDto } from '#lib/types/gw2-api';
+	import { hasExpansionAccess } from '#lib/services/api/domains/account-characters-guilds';
 
 	interface Props {
 		data: PageData;
@@ -72,7 +72,7 @@
 				{#if !exp.showOnlyWhenOwned || has(result, exp.access)}
 					<WidgetImg
 						title={$_(exp.titleKey)}
-						url={asset(`/assets/${exp.imgFile}`)}
+						url={asset(`assets/${exp.imgFile}`)}
 						link={`https://wiki.guildwars2.com/wiki/${exp.wikiSlug}`}
 						linkTitle={$_('common.read_more_on_wiki')}
 						class="autotooltip"
@@ -84,8 +84,8 @@
 
 		{#if perm.includes('progression')}
 			<WidgetsGroup name={$_('account.levels')}>
-				<WidgetInfo title={$_('account.fractals')} value={result.fractal_level ?? 0} image={asset('/assets/rewards/Daily_Fractals.png')} />
-				<WidgetInfo title="WvW" value={result.wvw_rank ?? 0} image={asset('/assets/rewards/WvW_Ability_Point.png')} />
+				<WidgetInfo title={$_('account.fractals')} value={result.fractal_level ?? 0} image={asset('assets/rewards/Daily_Fractals.png')} />
+				<WidgetInfo title="WvW" value={result.wvw_rank ?? 0} image={asset('assets/rewards/WvW_Ability_Point.png')} />
 			</WidgetsGroup>
 		{:else}
 			<InfoBlock caption={$_('account.info.hint')}>{@html $_('account.info.hint-content')}</InfoBlock>

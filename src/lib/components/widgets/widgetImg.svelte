@@ -21,15 +21,15 @@
 
 </script>
 
-<div class="widget image {className}" {...rest} >
+<div class={['widget image', className]} {...rest} >
 	{#if link}
 		<a href={link} title={linkTitle || ''} target="_blank">
 			<div class="title">{title}</div>
-			<img src={url} alt="logo" class:active={active}/>
+			<img src={url} alt="logo" class={{ active }}/>
 		</a>
 	{:else}
 		<div class="title">{title}</div>
-		<img src={url} alt="logo" class:active={active}/>
+		<img src={url} alt="logo" class={{ active }}/>
 	{/if}
 </div>
 

@@ -1,5 +1,5 @@
-import { sum } from '$lib/utils';
-import type { LegendariesData, LegendaryItemSummary, LegendaryTrinketsBySubtype } from '$lib/types/gw2-api';
+import { sum } from '#lib/utils';
+import type { LegendariesData, LegendaryItemSummary, LegendaryTrinketsBySubtype } from '#lib/types/gw2-api';
 
 export const minReqWeapons: Record<string, number> = {
 	Axe: 2,

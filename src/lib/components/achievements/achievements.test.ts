@@ -1,9 +1,9 @@
 import { afterEach, describe, expect, it } from 'vitest';
 import { cleanup, render } from '@testing-library/svelte';
-import AchievementProgress from '$lib/components/achievements/achievementProgress.svelte';
-import AchievementRewards from '$lib/components/achievements/achievementRewards.svelte';
-import Achievement from '$lib/components/achievements/achievement.svelte';
-import { TEST_ICON } from '$lib/test-assets';
+import AchievementProgress from '#lib/components/achievements/achievementProgress.svelte';
+import AchievementRewards from '#lib/components/achievements/achievementRewards.svelte';
+import Achievement from '#lib/components/achievements/achievement.svelte';
+import { TEST_ICON } from '#lib/test-assets';
 
 afterEach(() => {
 	cleanup();

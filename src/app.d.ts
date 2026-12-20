@@ -1,4 +1,4 @@
-import type { AutoTooltipRenderer } from '$lib/components/autotooltip/autotooltip-utils';
+import type { AutoTooltipRenderer } from '#lib/components/autotooltip/autotooltip-utils';
 
 // See https://kit.svelte.dev/docs/types#app
 // for information about these interfaces

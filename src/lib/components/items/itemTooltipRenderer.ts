@@ -1,7 +1,7 @@
 import ItemTooltip from "./itemTooltip.svelte";
 import { mount, unmount } from "svelte";
-import apiService from "$lib/apiService";
-import type { ItemRendererParams, ItemTooltipData } from "$lib/types/items";
+import apiService from "#lib/apiService";
+import type { ItemRendererParams, ItemTooltipData } from "#lib/types/items";
 
 type ApiServiceLike = {
     itemsCache: (id: string | number) => ItemTooltipData | null | undefined;

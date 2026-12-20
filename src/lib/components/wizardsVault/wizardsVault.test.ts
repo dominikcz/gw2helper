@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { render } from '@testing-library/svelte';
-import WizardsVaultObjective from '$lib/components/wizardsVault/wizardsVaultObjective.svelte';
+import WizardsVaultObjective from '#lib/components/wizardsVault/wizardsVaultObjective.svelte';
 
 describe('wizardsVault', () => {
 	describe('wizardsVaultObjective', () => {
@@ -65,7 +65,7 @@ describe('wizardsVault', () => {
 
 	describe('wizardsVaultCategory', () => {
 		it('loads module', async () => {
-			const mod = await import('$lib/components/wizardsVault/wizardsVaultCategory.svelte');
+			const mod = await import('#lib/components/wizardsVault/wizardsVaultCategory.svelte');
 			expect(mod.default).toBeTruthy();
 		});
 	});

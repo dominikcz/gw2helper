@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { render } from '@testing-library/svelte';
-import InfoBlock from '$lib/components/infoBlock/infoBlock.svelte';
+import InfoBlock from '#lib/components/infoBlock/infoBlock.svelte';
 
 describe('infoBlock', () => {
 	describe('infoBlock', () => {

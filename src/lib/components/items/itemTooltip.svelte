@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import utils from "$lib/utils";
-	import helperUtils from '$lib/utils/helper-utils';
-	import { t as _ } from '$lib/services/i18n';
-	import ItemLabel from '$lib/components/items/itemLabel.svelte';
-	import type { ItemTooltipData } from '$lib/types/items';
+	import utils from "#lib/utils";
+	import helperUtils from '#lib/utils/helper-utils';
+	import { t as _ } from '#lib/services/i18n';
+	import ItemLabel from '#lib/components/items/itemLabel.svelte';
+	import type { ItemTooltipData } from '#lib/types/items';
 
 	interface Props {
 		item: ItemTooltipData;

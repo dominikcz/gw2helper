@@ -1,5 +1,5 @@
 import { wikiData } from './metas';
-import wxdates from '$lib/wxjs_dates';
+import wxdates from '#lib/wxjs_dates';
 
 type SegmentColor = number[] | number[][] | string;
 

@@ -1,5 +1,5 @@
 <script lang="ts">
-	import wxjs_types from '$lib/wxjs_types';
+	import wxjs_types from '#lib/wxjs_types';
 	import Chip from './chip.svelte';
 
 	type ChipValue = string | number;

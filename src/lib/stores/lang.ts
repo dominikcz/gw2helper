@@ -1,5 +1,5 @@
 import { writable } from 'svelte/store';
-import utils from '$lib/utils';
+import utils from '#lib/utils';
 
 function createStore() {
     const { subscribe, set: setInternal } = writable<string>('en');

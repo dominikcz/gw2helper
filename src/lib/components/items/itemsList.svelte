@@ -1,11 +1,13 @@
 <script lang="ts">
-	import Item from '$lib/components/items/item.svelte';
-	import helperUtils from '$lib/utils/helper-utils';
-	import Awaiter from '$lib/components/ui/awaiter.svelte';
-	import { autotooltip } from '$lib/actions/autotooltip';
+	import Item from '#lib/components/items/item.svelte';
+	import helperUtils from '#lib/utils/helper-utils';
+	import Awaiter from '#lib/components/ui/awaiter.svelte';
+	import { autotooltip } from '#lib/actions/autotooltip';
 	import { itemTooltipRenderer } from './itemTooltipRenderer';
-	import { t as _ } from '$lib/services/i18n';
-	import { grungeBorder } from '$lib/actions/grungeBorder';
+	import { t as _ } from '#lib/services/i18n';
+	import { grungeBorder } from '#lib/actions/grungeBorder';
+	import { fromAction } from 'svelte/attachments';
+	import type { Snippet } from 'svelte';
 
 	type ItemListEntry = {
 		id: number;
@@ -21,13 +23,27 @@
 		flags?: string[];
 	};
 
-	export let summary: string;
-	export let items: Promise<ItemListEntry[]> | ItemListEntry[];
-	export let filter: string = '';
-	export let useBorder: boolean = true;
-	export let additionalInfo: string = '';
-	export let filterFlags: boolean = false;
-	export let error: string = '';
+	interface Props {
+		summary: string;
+		items: Promise<ItemListEntry[]> | ItemListEntry[];
+		filter?: string;
+		useBorder?: boolean;
+		additionalInfo?: string;
+		filterFlags?: boolean;
+		error?: string;
+		noResults?: Snippet;
+	}
+
+	let {
+		summary,
+		items,
+		filter = '',
+		useBorder = true,
+		additionalInfo = '',
+		filterFlags = false,
+		error = '',
+		noResults,
+	}: Props = $props();
 
 	const fields_def = ['name', 'description', 'type', 'subtype', 'subdescr', 'rarity', 'count'];
 
@@ -46,7 +62,7 @@
 	}
 </script>
 
-<details class="searchable" open use:grungeBorder={{ grunge: useBorder }}>
+<details class="searchable" open {@attach fromAction(grungeBorder, () => ({ grunge: useBorder }))}>
 	<summary>{summary}</summary>
 	<article>
 		{#if error}
@@ -56,16 +72,18 @@
 		{:else}
 		<Awaiter promise={items}>
 			{#snippet children(result: ItemListEntry[])}
-				<div class="items autotooltip autotooltip-sticky" use:autotooltip={tooltipOptions}>
+				<div class="items autotooltip autotooltip-sticky" {@attach fromAction(autotooltip, () => tooltipOptions)}>
 					{#if additionalInfo}
 						<span class="additional-info">{additionalInfo}</span>
 					{/if}
 					{#each filterColletion(result, filter, filterFlags) as item, index (`${item.id}-${index}`)}
 						<Item {item} />
 					{:else}
-						<slot name="no-results">
+						{#if noResults}
+							{@render noResults()}
+						{:else}
 							<span class="no-results">{$_('common.nothing_found')}</span>
-						</slot>
+						{/if}
 					{/each}
 				</div>
 			{/snippet}

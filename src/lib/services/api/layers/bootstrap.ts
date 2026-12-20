@@ -1,4 +1,4 @@
-import type { CacheEntry } from '$lib/services/api/layers/cache';
+import type { CacheEntry } from '#lib/services/api/layers/cache';
 
 interface StorageLike {
     getObject<T>(key: string, fallback: T): Promise<T>;

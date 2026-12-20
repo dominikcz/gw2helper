@@ -1,4 +1,4 @@
-import wxjs_types from "$lib/wxjs_types";
+import wxjs_types from "#lib/wxjs_types";
 
 export type FilterOptions = {
     nonZero?: boolean,

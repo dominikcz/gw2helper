@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { render } from '@testing-library/svelte';
-import Chip from '$lib/components/chips/chip.svelte';
-import Chips from '$lib/components/chips/chips.svelte';
+import Chip from '#lib/components/chips/chip.svelte';
+import Chips from '#lib/components/chips/chips.svelte';
 
 describe('chips', () => {
 	describe('chip', () => {

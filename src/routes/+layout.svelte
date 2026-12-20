@@ -1,37 +1,37 @@
 <script lang="ts">
-	import '$lib/scss/gw2.scss';
+	import '#lib/scss/gw2.scss';
 	import { asset, resolve } from '$app/paths';
 	import { afterNavigate, invalidateAll } from '$app/navigation';
-	import { page } from '$app/stores';
+	import { page } from '$app/state';
 
-	import languages from '$lib/locales/languages.json';
-	import { t as _, locale } from '$lib/services/i18n';
+	import languages from '#lib/locales/languages.json';
+	import { t as _, locale } from '#lib/services/i18n';
 
-	import BackToTop from '$lib/components/navigation/backToTop.svelte';
-	import SearchInput from '$lib/components/search/searchInput.svelte';
-	import Reminders from '$lib/reminders';
+	import BackToTop from '#lib/components/navigation/backToTop.svelte';
+	import SearchInput from '#lib/components/search/searchInput.svelte';
+	import Reminders from '#lib/reminders';
 
 	import { Howl } from 'howler';
 
-	import utils from '$lib/utils';
+	import utils from '#lib/utils';
 
-	import Navigation from '$lib/components/navigation/navigation.svelte';
-	import Alert from '$lib/components/alert/alert.svelte';
-	import AutoTooltip from '$lib/components/autotooltip/autoTooltip.svelte';
+	import Navigation from '#lib/components/navigation/navigation.svelte';
+	import Alert from '#lib/components/alert/alert.svelte';
+	import AutoTooltip from '#lib/components/autotooltip/autoTooltip.svelte';
 	import { onMount } from 'svelte';
 
-	import eventsUtils from '$lib/components/events/eventsUtils';
-	import Clock from '$lib/services/clock.svelte';
-	import ScreenWakeService from '$lib/services/screenWake';
+	import eventsUtils from '#lib/components/events/eventsUtils';
+	import Clock from '#lib/services/clock.svelte';
+	import ScreenWakeService from '#lib/services/screenWake';
 	import { SvelteToast, toast } from '@zerodevx/svelte-toast';
-	import LocaleSwitch from '$lib/components/ui/localeSwitch.svelte';
-	import SharePageMenu from '$lib/components/ui/sharePageMenu.svelte';
+	import LocaleSwitch from '#lib/components/ui/localeSwitch.svelte';
+	import SharePageMenu from '#lib/components/ui/sharePageMenu.svelte';
 
 	interface LayoutData {
 		apiKey: string;
 		apiLang: string;
 		apiKeyHist: string[];
-		apiService: typeof import('$lib/apiService').default;
+		apiService: typeof import('#lib/apiService').default;
 		remindersSettings: { inAdvance: number; sound: SoundSpriteName };
 		tokenInfo: { name?: string; error?: string };
 		missingScopes?: string[];
@@ -74,25 +74,25 @@
 	};
 
 	let sounds = new Howl({
-		src: [asset('/assets/sounds/alarms.mp3')],
+		src: [asset('assets/sounds/alarms.mp3')],
 		sprite: soundSprites,
 	});
 
 	const devMode = utils.getQueryStringFlag('dev-mode');
 	const assetVars = [
-		`--asset-waypoint-sprite: url(${asset('/assets/waypoint-sprite.png')})`,
-		`--asset-footer-mask-inv: url(${asset('/assets/footer_mask_inv.png')})`,
-		`--asset-reward-done: url(${asset('/assets/rewards/done.png')})`,
-		`--asset-map-heart-sprite: url(${asset('/assets/rewards/map_heart-sprite.png')})`,
-		`--asset-report-icon: url(${asset('/assets/Report_icon.png')})`,
-		`--asset-loading-gray-inv: url(${asset('/assets/loading_gray_inv.png')})`,
-		`--asset-loading-gray: url(${asset('/assets/loading_gray.png')})`,
-		`--asset-trading-post: url(${asset('/assets/Trading_Post.png')})`,
-		`--asset-wizards-vault-wvw: url(${asset('/assets/rewards/Wizards_Vault_WvW.png')})`,
-		`--asset-wizards-vault-pvp: url(${asset('/assets/rewards/Wizards_Vault_PvP.png')})`,
-		`--asset-wizards-vault-pve: url(${asset('/assets/rewards/Wizards_Vault_PvE.png')})`,
-		`--asset-icon-arrow-back: url(${asset('/icons/arrow_back.png')})`,
-		`--asset-icon-arrow-forward: url(${asset('/icons/arrow_forward.png')})`,
+		`--asset-waypoint-sprite: url(${asset('assets/waypoint-sprite.png')})`,
+		`--asset-footer-mask-inv: url(${asset('assets/footer_mask_inv.png')})`,
+		`--asset-reward-done: url(${asset('assets/rewards/done.png')})`,
+		`--asset-map-heart-sprite: url(${asset('assets/rewards/map_heart-sprite.png')})`,
+		`--asset-report-icon: url(${asset('assets/Report_icon.png')})`,
+		`--asset-loading-gray-inv: url(${asset('assets/loading_gray_inv.png')})`,
+		`--asset-loading-gray: url(${asset('assets/loading_gray.png')})`,
+		`--asset-trading-post: url(${asset('assets/Trading_Post.png')})`,
+		`--asset-wizards-vault-wvw: url(${asset('assets/rewards/Wizards_Vault_WvW.png')})`,
+		`--asset-wizards-vault-pvp: url(${asset('assets/rewards/Wizards_Vault_PvP.png')})`,
+		`--asset-wizards-vault-pve: url(${asset('assets/rewards/Wizards_Vault_PvE.png')})`,
+		`--asset-icon-arrow-back: url(${asset('icons/arrow_back.png')})`,
+		`--asset-icon-arrow-forward: url(${asset('icons/arrow_forward.png')})`,
 	].join('; ');
 
 	afterNavigate(() => {
@@ -222,7 +222,7 @@
 	}
 	let tokenInfo = $derived(data.tokenInfo);
 	let missingScopes = $derived(data.missingScopes ?? []);
-	let active = $derived($page.url.pathname);
+	let active = $derived(page.url.pathname);
 	function pathParts(pathname: string): string[] {
 		const appRoot = resolve('/');
 		const trimmed = pathname.startsWith(appRoot) ? pathname.slice(appRoot.length) : pathname;
@@ -235,7 +235,7 @@
 
 	let title = $derived.by(() => {
 		const parts = pathParts(active);
-		const achievementName = ($page.data as { achievement?: { name?: string } }).achievement?.name;
+		const achievementName = (page.data as { achievement?: { name?: string } }).achievement?.name;
 		if (parts[0] === 'achievements' && /^\d+$/.test(parts[1] || '') && achievementName) {
 			return `${defaultTitle} - ${$_('layout.nav.achievements')} - ${achievementName}`;
 		}
@@ -292,7 +292,7 @@
 <div id="content-wrapper" style={assetVars}>
 	<div id="content">
 		<header>
-			<a href={resolve('/')}><img src={asset('/assets/heart.png')} alt="logo" /></a>
+			<a href={resolve('/')}><img src={asset('assets/heart.png')} alt="logo" /></a>
 			<div class="line">
 				<a href={resolve('/')} title={$_('layout.nav.home')}><h1>GW2 Helper</h1></a>
 				<small class="header-actions">

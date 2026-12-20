@@ -8,7 +8,7 @@
 	let { watched, title, onClick }: Props = $props();
 </script>
 
-<button class="watched-state" class:watched {title} onclick={onClick} aria-label="watched state"></button>
+<button class={['watched-state', { watched }]} {title} onclick={onClick} aria-label="watched state"></button>
 
 <style lang="scss">
 	.watched-state {

@@ -1,16 +1,16 @@
 import Logger from "./logger";
 import ls from "./wxjs_idb";
 import wx from "./wxjs_types";
-import { ACHIEVEMENTS_CACHE, ITEMS_CACHE, KEY_HIST, MINIS_CACHE, REQUESTS_CACHE, SKINS_CACHE } from "$lib/consts";
+import { ACHIEVEMENTS_CACHE, ITEMS_CACHE, KEY_HIST, MINIS_CACHE, REQUESTS_CACHE, SKINS_CACHE } from "#lib/consts";
 import { sum, getQueryStringFlag } from "./utils";
 import wxjs_types from "./wxjs_types";
 import { INACTIVE_ACHIEVEMENTS_CATEGORIES, SEASONAL_ACHIEVEMENTS_CATEGORIES, sumRewards } from "./components/achievements/achievements";
-import { getScopes, createScopeError } from "$lib/services/api/layers/authorization";
-import { additionalMapping, toHtml } from "$lib/services/api/layers/mapping";
-import { buildEntityCacheName, buildRequestCacheName } from "$lib/services/api/layers/cache-keys";
-import { getValidCacheEntry, persistCacheEntry, type CacheEntry } from "$lib/services/api/layers/cache";
-import { clearCacheStorage, loadEntityCaches, loadRequestCache } from "$lib/services/api/layers/bootstrap";
-import { readAndNormalizeSettings, type GW2HelperSettings } from "$lib/services/api/layers/settings";
+import { getScopes, createScopeError } from "#lib/services/api/layers/authorization";
+import { additionalMapping, toHtml } from "#lib/services/api/layers/mapping";
+import { buildEntityCacheName, buildRequestCacheName } from "#lib/services/api/layers/cache-keys";
+import { getValidCacheEntry, persistCacheEntry, type CacheEntry } from "#lib/services/api/layers/cache";
+import { clearCacheStorage, loadEntityCaches, loadRequestCache } from "#lib/services/api/layers/bootstrap";
+import { readAndNormalizeSettings, type GW2HelperSettings } from "#lib/services/api/layers/settings";
 import {
     createApiRuntimeState,
     createDefaultApiClientOptions,
@@ -19,7 +19,7 @@ import {
     shouldSkipInit,
     type ApiClientOptions,
     type TokenInfo,
-} from "$lib/services/api/layers/runtime";
+} from "#lib/services/api/layers/runtime";
 import {
     decodeApiResponseData,
     throwApiResponseError,
@@ -28,21 +28,21 @@ import {
     toRequestKey,
     toScopeRequest,
     withLanguageQuery,
-} from "$lib/services/api/layers/transport";
-import { mapTransactionsForCurrent, sumQuantitiesByItemAndPrice } from "$lib/services/api/domains/transactions";
-import { sortWizardsVaultObjectives } from "$lib/services/api/domains/wizards-vault";
-import { buildLegendariesData } from "$lib/services/api/domains/legendaries";
-import { buildCharacterItemCollection, collectItemIds, normalizeNonNullItems } from "$lib/services/api/domains/items-materials";
-import { collectUniqueGuildIds, mapCharactersWithCrafting, withLocalAccountDates } from "$lib/services/api/domains/account-characters-guilds";
-import { applyCurrencyOrder, buildDeprecatedCurrencyOverlay } from "$lib/services/api/domains/wallet";
+} from "#lib/services/api/layers/transport";
+import { mapTransactionsForCurrent, sumQuantitiesByItemAndPrice } from "#lib/services/api/domains/transactions";
+import { sortWizardsVaultObjectives } from "#lib/services/api/domains/wizards-vault";
+import { buildLegendariesData } from "#lib/services/api/domains/legendaries";
+import { buildCharacterItemCollection, collectItemIds, normalizeNonNullItems } from "#lib/services/api/domains/items-materials";
+import { collectUniqueGuildIds, mapCharactersWithCrafting, withLocalAccountDates } from "#lib/services/api/domains/account-characters-guilds";
+import { applyCurrencyOrder, buildDeprecatedCurrencyOverlay } from "#lib/services/api/domains/wallet";
 import {
     buildIgnoredAchievementIds,
     collectUncategorizedAchievementIds,
     normalizeAccountAchievements,
     normalizeAchievementCategories,
-} from "$lib/services/api/domains/achievements";
-import type { AchievementBit } from "$lib/types/achievements";
-import type { ItemTooltipData } from "$lib/types/items";
+} from "#lib/services/api/domains/achievements";
+import type { AchievementBit } from "#lib/types/achievements";
+import type { ItemTooltipData } from "#lib/types/items";
 import type {
     AccountWithLocalDates,
     ApiAccountAchievementDto,
@@ -75,8 +75,8 @@ import type {
     TransactionCurrentItem,
     WalletCurrency,
     WizardsVaultCategoryData,
-} from "$lib/types/gw2-api";
-import type { AchievementsData } from "$lib/components/achievements/achievements";
+} from "#lib/types/gw2-api";
+import type { AchievementsData } from "#lib/components/achievements/achievements";
 
 const defaultApiUrl = "https://api.guildwars2.com";
 const mockApiUrl = "http://localhost:3000";
@@ -369,7 +369,9 @@ const _getGuilds = async (full: boolean = false): Promise<ApiGuildDto[]> => {
 
 const guildItems = async (): Promise<GuildStashData[]> => {
     const items: GuildStashData[] = [];
-    const guilds = await _getGuilds(false);
+    const account = await apiClient<AccountData>("/v2/account", "");
+    const guildLeaderIds = collectUniqueGuildIds({ guild_leader: account.guild_leader || [] });
+    const guilds = await Promise.all(guildLeaderIds.map((id) => apiClient<ApiGuildDto>(`/v2/guild/${id}`, "")));
     for (const guild of guilds) {
         try {
             let stashRaw: unknown = await apiClient<unknown>(`/v2/guild/${guild.id}/stash`, "");

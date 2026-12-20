@@ -1,6 +1,6 @@
-import idb from "$lib/wxjs_idb";
-import ls from "$lib/wxjs_localstorage";
-import Logger from "$lib/logger";
+import idb from "#lib/wxjs_idb";
+import ls from "#lib/wxjs_localstorage";
+import Logger from "#lib/logger";
 
 import {
     KEY_NAME,
@@ -16,7 +16,7 @@ import {
     WALLET_ORDER,
     API_LANG,
     LANG
-} from "$lib/consts";
+} from "#lib/consts";
 
 export type WalletSettings = { showDepreciated?: boolean };
 export type EventTimerSettings = {

@@ -1,12 +1,13 @@
 <script lang="ts">
-	import { autotooltip } from '$lib/actions/autotooltip';
-	import { grungeBorder } from '$lib/actions/grungeBorder';
+	import { autotooltip } from '#lib/actions/autotooltip';
+	import { grungeBorder } from '#lib/actions/grungeBorder';
 	import { asset } from '$app/paths';
-	import Awaiter from '$lib/components/ui/awaiter.svelte';
+	import Awaiter from '#lib/components/ui/awaiter.svelte';
 	import { itemTooltipRenderer } from '../items/itemTooltipRenderer';
-	import { t as _ } from '$lib/services/i18n';
-	import { sum } from '$lib/utils';
-	import SearchInput from '$lib/components/search/searchInput.svelte';
+	import { t as _ } from '#lib/services/i18n';
+	import { sum } from '#lib/utils';
+	import SearchInput from '#lib/components/search/searchInput.svelte';
+	import { fromAction } from 'svelte/attachments';
 
 	type ItemUsage = {
 		count: number;
@@ -242,15 +243,15 @@
 </script>
 
 {#snippet itemAdvice(adv: ItemAdvice, idx: number)}
-	<div class="item-cleanup" class:odd={idx % 2}>
+	<div class={{ 'item-cleanup': true, odd: idx % 2 }}>
 		<figure class={`cleanup-item rarity rarity-${adv.item.rarity.toLowerCase()}`}>
 			<span data-autotooltip-renderer="img.item" data-autotooltip-id={adv.item.id} data-autotooltip-params={JSON.stringify({ count: sum(adv.usage, 'count') })}>
 				<img alt={adv.item.name} src={adv.item.icon} loading="lazy" decoding="async" fetchpriority="low" />
 			</span>
 		</figure>
 		<ul>
-			{#each adv.usage as usage}
-				<li class:highlight={usage.source == char}>{usage.count} - {sourceLabel(usage.source)}</li>
+			{#each adv.usage as usage, usageIndex (`${usage.source}-${usage.count}-${usageIndex}`)}
+				<li class={{ highlight: usage.source == char }}>{usage.count} - {sourceLabel(usage.source)}</li>
 			{/each}
 		</ul>
 		<span class="savings">{$_('items.cleanup.slots_to_save', { slots: adv.savings })}</span>
@@ -260,7 +261,7 @@
 <Awaiter promise={allData}>
 	{#snippet children(result: AdviceSummary)}
 		{#if result.stackSavings + result.getRidSavings > 0}
-			<details use:grungeBorder={{ grunge: true }}>
+			<details {@attach fromAction(grungeBorder, () => ({ grunge: true }))}>
 				<summary>{$_('items.cleanup.summary', { slots: result.stackSavings + result.getRidSavings })}</summary>
 				<article>
 					<!-- <img src={asset('/assets/150px-construction.png')} title={$_('common.under_construction')} width="150px" alt={$_('common.under_construction')} /> -->
@@ -269,22 +270,22 @@
 						<SearchInput name="char" id="char" bind:value={char} options={getCharacters(result.itemsToStack)} selectOnly={true} />
 					</p>
 
-					<details class="info" use:grungeBorder>
+					<details class="info" {@attach fromAction(grungeBorder)}>
 						<summary>{$_('items.cleanup.stackable_summary', { slots: result.stackSavings })}</summary>
-						<article use:autotooltip={tooltipOptions}>
+						<article {@attach fromAction(autotooltip, () => tooltipOptions)}>
 							<p>{$_('items.cleanup.stackable_description', { slots: result.stackSavings })}</p>
-							{#each filteredItems(result.itemsToStack) as item, idx}
+							{#each filteredItems(result.itemsToStack) as item, idx (item.item.id)}
 								{@render itemAdvice(item, idx)}
 							{/each}
 						</article>
 					</details>
-					<details class="info" use:grungeBorder>
+					<details class="info" {@attach fromAction(grungeBorder)}>
 						<summary>{$_('items.cleanup.get_rid_summary', { slots: result.getRidSavings })}</summary>
-						<article use:autotooltip={tooltipOptions}>
+						<article {@attach fromAction(autotooltip, () => tooltipOptions)}>
 							<p>
 								{$_('items.cleanup.get_rid_description', { slots: result.getRidSavings })}
 							</p>
-							{#each filteredItems(result.itemsToGetRidOf) as item, idx}
+							{#each filteredItems(result.itemsToGetRidOf) as item, idx (item.item.id)}
 								{@render itemAdvice(item, idx)}
 							{/each}
 						</article>

@@ -1,5 +1,5 @@
-import type { AchievementBit } from '$lib/types/achievements';
-import type { ItemTooltipData } from '$lib/types/items';
+import type { AchievementBit } from '#lib/types/achievements';
+import type { ItemTooltipData } from '#lib/types/items';
 
 export type ApiIsoDate = string;
 

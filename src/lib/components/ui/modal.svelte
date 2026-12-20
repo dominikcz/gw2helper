@@ -1,6 +1,6 @@
 <script lang="ts">
 	// based on https://svelte.dev/examples/modal
-	import { t as _ } from '$lib/services/i18n';
+	import { t as _ } from '#lib/services/i18n';
 
 	interface Props {
 		showModal: boolean;

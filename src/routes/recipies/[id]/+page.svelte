@@ -3,11 +3,11 @@
 	import { resolve } from '$app/paths';
 	import { beforeNavigate } from '$app/navigation';
 	import { onDestroy } from 'svelte';
-	import Price from '$lib/components/currencies/price.svelte';
-	import { normalizeLookupName, pickBestSearchItem, uniqueLookupNames } from '$lib/utils/wikiImport';
-	import RecipeBreadcrumb from '$lib/components/recipies/recipeBreadcrumb.svelte';
-	import RecipeOutputHero from '$lib/components/recipies/recipeOutputHero.svelte';
-	import ApiRecipeSummary from '$lib/components/recipies/apiRecipeSummary.svelte';
+	import Price from '#lib/components/currencies/price.svelte';
+	import { normalizeLookupName, pickBestSearchItem, uniqueLookupNames } from '#lib/utils/wikiImport';
+	import RecipeBreadcrumb from '#lib/components/recipies/recipeBreadcrumb.svelte';
+	import RecipeOutputHero from '#lib/components/recipies/recipeOutputHero.svelte';
+	import ApiRecipeSummary from '#lib/components/recipies/apiRecipeSummary.svelte';
 
 	interface Ingredient { item_id: number; count: number; }
 	interface VendorCost { amount: number; item_name: string; icon_url?: string; }

@@ -1,11 +1,11 @@
 <script lang="ts">
-	import Awaiter from '$lib/components/ui/awaiter.svelte';
-	import CollapsibleSection from '$lib/components/ui/collapsibleSection.svelte';
-	import DeliveryBox from '$lib/components/trading-post/deliveryBox.svelte';
-	import TransactionList from '$lib/components/trading-post/transactionList.svelte';
-	import { t as _ } from '$lib/services/i18n';
+	import Awaiter from '#lib/components/ui/awaiter.svelte';
+	import CollapsibleSection from '#lib/components/ui/collapsibleSection.svelte';
+	import DeliveryBox from '#lib/components/trading-post/deliveryBox.svelte';
+	import TransactionList from '#lib/components/trading-post/transactionList.svelte';
+	import { t as _ } from '#lib/services/i18n';
 	import type { PageData } from './$types';
-	import type { DeliveryData, TransactionCurrentItem } from '$lib/types/gw2-api';
+	import type { DeliveryData, TransactionCurrentItem } from '#lib/types/gw2-api';
 
 	let { data }: { data: PageData } = $props();
 </script>

@@ -1,11 +1,11 @@
 import type { PageLoad } from './$types';
-import type { AchievementsData } from '$lib/components/achievements/achievements';
+import type { AchievementsData } from '#lib/components/achievements/achievements';
 import {
 	EMPTY_ACCOUNT_DATA,
 	type AccountWithLocalDates,
 	type WalletCurrency,
 	type WizardsVaultCategoryData,
-} from '$lib/types/gw2-api';
+} from '#lib/types/gw2-api';
 
 export const load: PageLoad = async ({ fetch, parent }) => {
 	const { apiService, toDoList } = await parent();

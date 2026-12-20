@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import Item from '$lib/components/items/item.svelte';
+	import Item from '#lib/components/items/item.svelte';
 
 	interface Props {
 		id?: number;
@@ -49,16 +49,16 @@
 	}
 </script>
 
-<span class="item-label {className}">
+<span class={['item-label', className]}>
 	<Item item={iconItem} href={resolvedHref} {iconSize} {showRarity} />
 	{#if resolvedHref && linkCaption}
 		<a class="caption-link" href={resolvedHref} target="_blank" rel="noopener noreferrer" title={linkTitle}>
-			<span class="caption {rarityClass}" class:crossed>
+			<span class={['caption', rarityClass, { crossed }]}>
 				{#if showCount && count > 1 && !countOnIcon}{formatCount(count)}x {/if}{label}{#if showId && id != null} (id: {id}){/if}
 			</span>
 		</a>
 	{:else}
-		<span class="caption {rarityClass}" class:crossed>
+		<span class={['caption', rarityClass, { crossed }]}>
 			{#if showCount && count > 1 && !countOnIcon}{formatCount(count)}x {/if}{label}{#if showId && id != null} (id: {id}){/if}
 		</span>
 	{/if}

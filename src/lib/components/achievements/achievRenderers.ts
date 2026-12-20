@@ -1,8 +1,8 @@
-import apiService from "$lib/apiService";
+import apiService from "#lib/apiService";
 import AchievementProgress from "./achievementProgress.svelte";
 import { mount, unmount } from "svelte";
 
-import type { AchievementBit, CachedEntity, RendererPayload } from "$lib/types/achievements";
+import type { AchievementBit, CachedEntity, RendererPayload } from "#lib/types/achievements";
 
 type AchievementData = {
     type: string;

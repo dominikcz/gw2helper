@@ -1,9 +1,9 @@
 <script lang="ts">
-	import helperUtils from '$lib/utils/helper-utils';
+	import helperUtils from '#lib/utils/helper-utils';
 	import eventsUtils from './eventsUtils';
-	import { t as _ } from '$lib/services/i18n';
+	import { t as _ } from '#lib/services/i18n';
 	import WatchState from '../watch-state/watch-state.svelte';
-	import Reminders from '$lib/reminders';
+	import Reminders from '#lib/reminders';
 
 	type EventSegment = {
 		start: Date;
@@ -32,6 +32,14 @@
 	const remindersStore = reminders.$store;
 	const segments = $derived(Object.values(event.segments) as EventSegment[]);
 
+	function segmentWatched(segment: EventSegment) {
+		return reminders.isWatched($remindersStore, segment);
+	}
+
+	function segmentTitle(segment: EventSegment) {
+		return `${$_(segmentWatched(segment) ? 'events.click_to_remove' : 'events.click_to_add')} - ${segment.name}`;
+	}
+
 	function toggleSegmentWatched(segment: EventSegment) {
 		console.log('toggleSegmentWatched', segment);
 		const hour = eventsUtils.getHour(segment.start);
@@ -55,12 +63,9 @@
 </script>
 
 <div class="event-bar">
-	{#each segments as segment}
-	{@const _watched = reminders.isWatched($remindersStore, segment)}
-	{@const _title = `${$_(_watched ? 'events.click_to_remove' : 'events.click_to_add')} - ${segment.name}`}
+	{#each segments as segment (segment.start.getTime())}
 		<div
-			class="event"
-			class:real={segment.name}
+			class={['event', { real: Boolean(segment.name) }]}
 			title={segment.name}
 			style="width: {(segment.duration * 100) / 120}%; background: {eventsUtils.getColor(segment.bg, darkMode)};"
 		>
@@ -68,7 +73,7 @@
 				<div class="header">
 					<a href={helperUtils.wikiLink(segment.link)} target="_blank" title={`${segment.name} - ${$_('common.read_more_on_wiki')}`}>{segment.name}</a
 					>
-					<WatchState title={_title} watched={_watched} onClick={() => toggleSegmentWatched(segment)} />
+					<WatchState title={segmentTitle(segment)} watched={segmentWatched(segment)} onClick={() => toggleSegmentWatched(segment)} />
 				</div>
 				{#if showChatLinks && segment.chatlink}
 					<span class="chatlink">{segment.chatlink}</span>

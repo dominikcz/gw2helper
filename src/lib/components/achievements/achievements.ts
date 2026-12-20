@@ -1,5 +1,5 @@
-import helperUtils from "$lib/utils/helper-utils";
-import { sum } from "$lib/utils";
+import helperUtils from "#lib/utils/helper-utils";
+import { sum } from "#lib/utils";
 
 type SortBy = 'ap' | 'name' | 'order' | 'progress' | string;
 

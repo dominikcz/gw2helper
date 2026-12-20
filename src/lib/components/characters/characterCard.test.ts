@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { render } from '@testing-library/svelte';
-import CharacterCard from '$lib/components/characters/characterCard.svelte';
+import CharacterCard from '#lib/components/characters/characterCard.svelte';
 
 const mockChar = {
 	name: 'Aegnor',

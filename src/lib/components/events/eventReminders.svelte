@@ -1,14 +1,14 @@
 <script lang="ts">
 	import { asset } from '$app/paths';
 	import EventsList from './eventsList.svelte';
-	import SearchInput from '$lib/components/search/searchInput.svelte';
-	import helperUtils from '$lib/utils/helper-utils';
+	import SearchInput from '#lib/components/search/searchInput.svelte';
+	import helperUtils from '#lib/utils/helper-utils';
 	import EventsCategory from './eventsCategory.svelte';
 	import eventsUtils from './eventsUtils';
-	import Clock from '$lib/services/clock.svelte';
-	import Reminders from '$lib/reminders';
-	import utils from '$lib/utils';
-	import { t as _ } from '$lib/services/i18n';
+	import Clock from '#lib/services/clock.svelte';
+	import Reminders from '#lib/reminders';
+	import utils from '#lib/utils';
+	import { t as _ } from '#lib/services/i18n';
 
 	type ReminderEvent = {
 		name: string;
@@ -171,7 +171,7 @@
 <h2>{$_('events.watched.watched')}</h2>
 <EventsList events={getWatched(version)} onToggleWatched={hndToggleWatched} onAlarmsChange={hndAlarmsChange}>
 	{@html $_('events.watched.empty_list', {
-		image: `<img src="${asset('/assets/rewards/map_heart_empty.png')}" alt="not on list" class="icon-small" />`,
+		image: `<img src="${asset('assets/rewards/map_heart_empty.png')}" alt="not on list" class="icon-small" />`,
 	})}
 </EventsList>
 
@@ -181,7 +181,7 @@
 	<p>{$_('events.watched.notify_me', { inAdvance })}</p>
 	<div class="group">
 		<h4>{$_('events.watched.alarm_sound')}</h4>
-		{#each ['trumpet', 'squeeze', 'notif3', 'notif9'] as name}
+		{#each ['trumpet', 'squeeze', 'notif3', 'notif9'] as name (name)}
 			<label>
 				<input type="radio" name="sounds" value={name} bind:group={sound} />
 				{name}
@@ -203,10 +203,9 @@
 	<SearchInput bind:value={filter} name="filter" id="filter" placeholder={$_('common.list_too_long')} />
 </section>
 
-{#each Object.keys(events) as cat}
-	{@const notWatched = getNotWatched(events[cat], filter, sortBy as 'time' | 'name', version)}
-	{#if notWatched}
-		<EventsCategory events={notWatched} {showChatLinks} category={cat} onToggleWatched={hndToggleWatched} />
+{#each Object.keys(events) as cat (cat)}
+	{#if getNotWatched(events[cat], filter, sortBy as 'time' | 'name', version)}
+		<EventsCategory events={getNotWatched(events[cat], filter, sortBy as 'time' | 'name', version)} {showChatLinks} category={cat} onToggleWatched={hndToggleWatched} />
 	{/if}
 {/each}
 

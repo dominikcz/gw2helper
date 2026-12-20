@@ -1,7 +1,7 @@
-import { groupBy, mapFields } from '$lib/utils/helper-utils';
-import type { LegendariesData, LegendaryItemSummary } from '$lib/types/gw2-api';
+import { groupBy, mapFields } from '#lib/utils/helper-utils';
+import type { LegendariesData, LegendaryItemSummary } from '#lib/types/gw2-api';
 import { asset } from '$app/paths';
-import { EMPTY_LEGENDARIES_DATA } from '$lib/types/gw2-api';
+import { EMPTY_LEGENDARIES_DATA } from '#lib/types/gw2-api';
 
 type LegendaryEntry = {
     id: number;
@@ -63,7 +63,7 @@ export interface WikiWeapon {
 export async function loadLegendaryWeaponsFromWiki(): Promise<LegendariesData> {
     try {
         // Try static data first (for production)
-        let response = await fetch(asset('/data/legendary/weapons.json'));
+        let response = await fetch(asset('data/legendary/weapons.json'));
         if (!response.ok) {
             // Try src/lib path (for development)
             response = await fetch('/src/lib/legendary/weapons.json');

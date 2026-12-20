@@ -1,26 +1,27 @@
 <script lang="ts">
-	import helperUtils from '$lib/utils/helper-utils';
-	import SearchInput from '$lib/components/search/searchInput.svelte';
-	import Awaiter from '$lib/components/ui/awaiter.svelte';
-	import WidgetInfo from '$lib/components/widgets/widgetInfo.svelte';
-	import WidgetsGroup from '$lib/components/widgets/widgetsGroup.svelte';
-	import { sum } from '$lib/utils';
-	import utils from '$lib/utils';
+	import helperUtils from '#lib/utils/helper-utils';
+	import SearchInput from '#lib/components/search/searchInput.svelte';
+	import Awaiter from '#lib/components/ui/awaiter.svelte';
+	import WidgetInfo from '#lib/components/widgets/widgetInfo.svelte';
+	import WidgetsGroup from '#lib/components/widgets/widgetsGroup.svelte';
+	import { sum } from '#lib/utils';
+	import utils from '#lib/utils';
 	import { asset } from '$app/paths';
-	import Price from '$lib/components/currencies/price.svelte';
+	import Price from '#lib/components/currencies/price.svelte';
 	import { onMount } from 'svelte';
-	import { Tabs, TabPanel, Tab } from '$lib/components/tabs/tabs';
-	import AchievList from '$lib/components/achievements/achievList.svelte';
-	import AchievGroup from '$lib/components/achievements/achievGroup.svelte';
-	import { sort, filteredAchievements, expandToDoList } from '$lib/components/achievements/achievements';
-	import AchievementFilters from '$lib/components/achievements/achievementFilters.svelte';
-	import { defaultFilters, applySettings, getSelectedMasteryRegions } from '$lib/components/achievements/achievementFiltersUtils';
-	import { t as _ } from '$lib/services/i18n';
-	import { grungeBorder } from '$lib/actions/grungeBorder';
-	import todoList from '$lib/services/todoList.svelte';
+	import { Tabs, TabPanel, Tab } from '#lib/components/tabs/tabs';
+	import AchievList from '#lib/components/achievements/achievList.svelte';
+	import AchievGroup from '#lib/components/achievements/achievGroup.svelte';
+	import { sort, filteredAchievements, expandToDoList } from '#lib/components/achievements/achievements';
+	import AchievementFilters from '#lib/components/achievements/achievementFilters.svelte';
+	import { defaultFilters, applySettings, getSelectedMasteryRegions } from '#lib/components/achievements/achievementFiltersUtils';
+	import { t as _ } from '#lib/services/i18n';
+	import { grungeBorder } from '#lib/actions/grungeBorder';
+	import { fromAction } from 'svelte/attachments';
+	import todoList from '#lib/services/todoList.svelte';
 	import type { PageData } from './$types';
-	import type { AchievementSettings } from '$lib/utils';
-	import type { AchievementsData } from '$lib/components/achievements/achievements';
+	import type { AchievementSettings } from '#lib/utils';
+	import type { AchievementsData } from '#lib/components/achievements/achievements';
 
 	type AchievementsView = AchievementsData & { rewards_to_get: Map<string, number> };
 
@@ -84,7 +85,7 @@
 		utils.saveAchievementsSettings({ ...filters, todoSortBy });
 	}
 
-	function sortByTodoMode(items: import('$lib/components/achievements/achievements').AchievementLike[]): import('$lib/components/achievements/achievements').AchievementLike[] {
+	function sortByTodoMode(items: import('#lib/components/achievements/achievements').AchievementLike[]): import('#lib/components/achievements/achievements').AchievementLike[] {
 		if (todoSortBy === 'manual') {
 			const indexById: Record<number, number> = {};
 			todoList.todos.forEach((id, index) => {
@@ -112,43 +113,55 @@
 		}
 		void todoList.reorderByList(event.order);
 	}
+
+	function prepareAchievementsView(result: AchievementsData) {
+		const typedResult = result as AchievementsView;
+		const filteredResult = filteredAchievements(typedResult, filter, achievFilterCallback, null, filters);
+		return {
+			typedResult,
+			filteredResult,
+			sortedCategories: sort([...(filteredResult.categories as import('#lib/components/achievements/achievements').CategoryLike[])], filters.sortBy),
+			myItems: sortByTodoMode(expandToDoList(filteredResult, todoList.todos)),
+		};
+	}
 </script>
 
 <h1>{$_('achievements.achievements')}</h1>
 
-<img src={asset('/assets/150px-construction.png')} title={$_('common.under_construction')} width="150px" alt="under construction" />
+<img src={asset('assets/150px-construction.png')} title={$_('common.under_construction')} width="150px" alt="under construction" />
 
 <Awaiter promise={data.achievements as Promise<AchievementsData> | AchievementsData}>
 	{#snippet children(result: AchievementsData)}
-		{@const typedResult = result as AchievementsView}
-		{@const _result = filteredAchievements(typedResult, filter, achievFilterCallback, null, filters)}
-		{@const sortedCategories = sort([...( _result.categories as import('$lib/components/achievements/achievements').CategoryLike[] )], filters.sortBy)}
-		{@const myItems = sortByTodoMode(expandToDoList(_result, todoList.todos))}
+		{@render achievementsPage(prepareAchievementsView(result))}
+	{/snippet}
+</Awaiter>
+
+{#snippet achievementsPage({ typedResult, filteredResult, sortedCategories, myItems }: ReturnType<typeof prepareAchievementsView>)}
 		<WidgetsGroup name={$_('achievements.achievements_completed')}>
-			<WidgetInfo title={$_('achievements.achievements_completed')} value={typedResult.completed} image={asset('/assets/rewards/Monthly_Achievement.png')} />
-			<WidgetInfo title={$_('achievements.daily_points')} value={typedResult.daily_ap} image={asset('/assets/rewards/AP.png')} />
-			<WidgetInfo title={$_('achievements.monthly_points')} value={typedResult.monthly_ap} image={asset('/assets/rewards/AP.png')} />
+			<WidgetInfo title={$_('achievements.achievements_completed')} value={typedResult.completed} image={asset('assets/rewards/Monthly_Achievement.png')} />
+			<WidgetInfo title={$_('achievements.daily_points')} value={typedResult.daily_ap} image={asset('assets/rewards/AP.png')} />
+			<WidgetInfo title={$_('achievements.monthly_points')} value={typedResult.monthly_ap} image={asset('assets/rewards/AP.png')} />
 			<WidgetInfo
 				title={$_('achievements.points_from_achievements')}
 				value={String(sum(typedResult.categories, 'points_done'))}
-				image={asset('/assets/rewards/AP.png')}
+				image={asset('assets/rewards/AP.png')}
 			/>
 			<!-- <WidgetInfo title="Points total" value={result.monthly_ap + result.daily_ap + sum(result.categories, 'points_done')} image={resolve('/assets/rewards/AP.png')} /> -->
 		</WidgetsGroup>
 		<WidgetsGroup name={$_('achievements.achievements_todo')}>
-			<WidgetInfo title={$_('achievements.achievements_to_do')} value={String(typedResult.todo)} image={asset('/assets/rewards/Daily_Achievement.png')} />
-			<WidgetInfo title={$_('achievements.points_to_get')} value={String(sum(typedResult.categories, 'points_to_get'))} image={asset('/assets/rewards/AP.png')} />
+			<WidgetInfo title={$_('achievements.achievements_to_do')} value={String(typedResult.todo)} image={asset('assets/rewards/Daily_Achievement.png')} />
+			<WidgetInfo title={$_('achievements.points_to_get')} value={String(sum(typedResult.categories, 'points_to_get'))} image={asset('assets/rewards/AP.png')} />
 			<WidgetInfo
 				title={$_('achievements.titles_to_get')}
 				value={typedResult.rewards_to_get.get('title') ?? 0}
-				image={asset('/assets/rewards/Talk_collection_option.png')}
+				image={asset('assets/rewards/Talk_collection_option.png')}
 			/>
 			<WidgetInfo
 				title={$_('achievements.items_to_get')}
 				value={typedResult.rewards_to_get.get('item') ?? 0}
-				image={asset('/assets/rewards/Achievement_Chest_interface_icon.png')}
+				image={asset('assets/rewards/Achievement_Chest_interface_icon.png')}
 			/>
-			<WidgetInfo title={$_('achievements.gold_to_get')} value={typedResult.rewards_to_get.get('coins') ?? 0} image={asset('/assets/rewards/Merchant_crop.png')}>
+			<WidgetInfo title={$_('achievements.gold_to_get')} value={typedResult.rewards_to_get.get('coins') ?? 0} image={asset('assets/rewards/Merchant_crop.png')}>
 				{#snippet children({ value })}
 					<Price {value} />
 				{/snippet}
@@ -169,8 +182,8 @@
 						<SearchInput bind:value={filter} name="filter" id="filter" placeholder={$_('common.too_much_data')} />
 					</section>
 
-					<span>{$_('achievements.showing_out_of', { shown: _result.categories.length, total: typedResult.categories.length })}</span>
-					<div class="achiev-container" use:grungeBorder>
+					<span>{$_('achievements.showing_out_of', { shown: filteredResult.categories.length, total: typedResult.categories.length })}</span>
+					<div class="achiev-container" {@attach fromAction(grungeBorder)}>
 						{#each sortedCategories as category (category.id)}
 							<AchievGroup {category} {showApiLinks} sortBy={filters.sortBy} todoList={todoList.todos} onToggleTodo={(event: { id: number; todo: boolean }) => todoList.toggle(event)} />
 						{/each}
@@ -182,9 +195,9 @@
 					<fieldset class="settings todo-sort-settings">
 						<legend>{$_('common.settings')}</legend>
 						<div class="group">
-							<button type="button" class:active={todoSortBy === 'ap'} onclick={() => setTodoSortBy('ap')}>{$_('achievements.sort_by_points')}</button>
-							<button type="button" class:active={todoSortBy === 'progress'} onclick={() => setTodoSortBy('progress')}>{$_('achievements.detailed_progress')}</button>
-							<button type="button" class:active={todoSortBy === 'manual'} onclick={() => setTodoSortBy('manual')}>{$_('achievements.sort_by_in_game_order')}</button>
+							<button type="button" class={{ active: todoSortBy === 'ap' }} onclick={() => setTodoSortBy('ap')}>{$_('achievements.sort_by_points')}</button>
+							<button type="button" class={{ active: todoSortBy === 'progress' }} onclick={() => setTodoSortBy('progress')}>{$_('achievements.detailed_progress')}</button>
+							<button type="button" class={{ active: todoSortBy === 'manual' }} onclick={() => setTodoSortBy('manual')}>{$_('achievements.sort_by_in_game_order')}</button>
 						</div>
 					</fieldset>
 					<AchievList
@@ -193,13 +206,12 @@
 						onToggleTodo={(event: { id: number; todo: boolean }) => todoList.toggle(event)}
 						onReorder={hndTodoReorderByOrder}
 					>
-						{@html $_('achievements.empty_list', { img_url: asset('/assets/rewards/map_heart_empty.png') })}
+						{@html $_('achievements.empty_list', { img_url: asset('assets/rewards/map_heart_empty.png') })}
 					</AchievList>
 				</TabPanel>
 			</Tabs>
 		</section>
-	{/snippet}
-</Awaiter>
+{/snippet}
 
 <style lang="scss">
 	.tabs-container {

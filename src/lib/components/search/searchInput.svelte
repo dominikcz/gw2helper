@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { stopPropagation } from 'svelte/legacy';
 
-	import helperUtils from '$lib/utils/helper-utils';
+	import helperUtils from '#lib/utils/helper-utils';
 	interface Props {
 		debounceTime?: number;
 		value?: string;
@@ -52,7 +52,7 @@
 
 <svelte:window onclick={hndClick} />
 
-<div bind:this={ref} class:select-like={selectOnly}>
+<div bind:this={ref} class={{ 'select-like': selectOnly }}>
 	<input
 		type="search"
 		{id}
@@ -87,7 +87,7 @@
 				<!-- svelte-ignore a11y_click_events_have_key_events -->
 				<li
 					role="option"
-					class:selected={key === value}
+					class={{ selected: key === value }}
 					aria-selected={key === value}
 					onclick={() => {
 						value = key;

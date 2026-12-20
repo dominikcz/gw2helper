@@ -1,5 +1,5 @@
 import type { PageLoad } from './$types';
-import { buildLegendariesData, loadLegendaryWeaponsFromWiki } from '$lib/services/api/domains/legendaries';
+import { buildLegendariesData, loadLegendaryWeaponsFromWiki } from '#lib/services/api/domains/legendaries';
 
 export const load: PageLoad = async ({ fetch, parent }) => {
         const { apiService } = await parent();

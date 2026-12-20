@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { t as _ } from '$lib/services/i18n';
+	import { t as _ } from '#lib/services/i18n';
 	import { type AchievFilterState } from './achievementFiltersUtils';
 
 	interface Props {

@@ -1,13 +1,13 @@
 <script lang="ts">
-	import ItemsList from '$lib/components/items/itemsList.svelte';
-	import Awaiter from '$lib/components/ui/awaiter.svelte';
-	import SearchInput from '$lib/components/search/searchInput.svelte';
-	import SearchHelp from '$lib/components/search/searchHelp.svelte';
-	import { t as _ } from '$lib/services/i18n';
-	import { sum } from '$lib/utils';
-	import InventoryCleanupAdvice from '$lib/components/inventoryCleanupAdvice/inventoryCleanupAdvice.svelte';
+	import ItemsList from '#lib/components/items/itemsList.svelte';
+	import Awaiter from '#lib/components/ui/awaiter.svelte';
+	import SearchInput from '#lib/components/search/searchInput.svelte';
+	import SearchHelp from '#lib/components/search/searchHelp.svelte';
+	import { t as _ } from '#lib/services/i18n';
+	import { sum } from '#lib/utils';
+	import InventoryCleanupAdvice from '#lib/components/inventoryCleanupAdvice/inventoryCleanupAdvice.svelte';
 	import type { PageData } from './$types';
-	import type { ApiCharacterBagDto, CharacterWithItems, GuildStashData } from '$lib/types/gw2-api';
+	import type { ApiCharacterBagDto, CharacterWithItems, GuildStashData } from '#lib/types/gw2-api';
 
 	interface Props {
 		data: PageData;
@@ -48,6 +48,17 @@
 			.flat()
 			.filter((x: unknown | null) => x === null).length;
 	}
+
+	function bagStats(char: CharacterWithItems) {
+		const allBags = char.bags || [];
+		const bags = allBags.filter(Boolean) as Array<{ size: number }>;
+		return {
+			allBags,
+			bags,
+			capacity: sum(bags, 'size'),
+			available: availableSlots(allBags),
+		};
+	}
 </script>
 
 <h1>{$_('items.items')}</h1>
@@ -73,7 +84,7 @@
 <h3>{$_('items.guild_items')}</h3>
 <Awaiter promise={data.guildItems}>
 	{#snippet children(result: GuildStashData[])}
-		{#each result as guild}
+		{#each result as guild (guild.name)}
 			<ItemsList summary={guild.name} items={guild.stash} error={guild.error} {filter} {filterFlags} />
 		{/each}
 	{/snippet}
@@ -82,15 +93,11 @@
 <h3>{$_('items.characters_items')}</h3>
 <Awaiter promise={data.charactersItems}>
 	{#snippet children(result: CharacterWithItems[])}
-		{#each result as char}
-			{@const allBags = char.bags || []}
-			{@const bags = allBags.filter(Boolean) as Array<{ size: number }>}
-			{@const capacity = sum(bags, 'size')}
-			{@const available = availableSlots(allBags)}
+		{#each result as char (char.name)}
 			<!-- `${char.name} - ${char.bags.length} bags (${}) - ${sum(char.bags, 'size')} slots total` -->
 			<ItemsList
-				summary={$_('items.bags.summary', { name: char.name, available, capacity })}
-				additionalInfo={$_('items.bags.details', { count: allBags.length, sizes: sizes(bags), capacity })}
+				summary={$_('items.bags.summary', { name: char.name, available: bagStats(char).available, capacity: bagStats(char).capacity })}
+				additionalInfo={$_('items.bags.details', { count: bagStats(char).allBags.length, sizes: sizes(bagStats(char).bags), capacity: bagStats(char).capacity })}
 				items={char._items}
 				{filter}
 				{filterFlags}

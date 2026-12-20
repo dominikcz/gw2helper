@@ -1,4 +1,4 @@
-import utils from '$lib/utils';
+import utils from '#lib/utils';
 
 type TodoToggleEvent = { id: number; todo: boolean };
 type TodoMoveEvent = { id: number; direction: -1 | 1 };

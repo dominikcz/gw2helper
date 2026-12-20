@@ -1,9 +1,10 @@
 <script lang="ts">
 	import { asset } from '$app/paths';
-	import helperUtils from '$lib/utils/helper-utils';
-	import { t as _ } from '$lib/services/i18n';
-	import { grungeBorder } from '$lib/actions/grungeBorder';
-	import type { ApiCharacterDto } from '$lib/types/gw2-api';
+	import helperUtils from '#lib/utils/helper-utils';
+	import { t as _ } from '#lib/services/i18n';
+	import { grungeBorder } from '#lib/actions/grungeBorder';
+	import { fromAction } from 'svelte/attachments';
+	import type { ApiCharacterDto } from '#lib/types/gw2-api';
 
 	interface Props {
 		char: ApiCharacterDto;
@@ -13,13 +14,14 @@
 
 	const days = $derived(helperUtils.tillBirthday(char.created || new Date().toISOString()));
 	const gender = $derived((char.gender || '').toLowerCase());
+	const crafting = $derived((char.crafting || []).filter((x): x is NonNullable<typeof x> => x != null));
 
 	function professionIcon(name: string) {
-		return asset(`/assets/professions/${name}_icon.png`);
+		return asset(`assets/professions/${name}_icon.png`);
 	}
 
 	function craftIcon(name: string) {
-		return asset(`/assets/craft/map_crafting_${name.toLowerCase()}.png`);
+		return asset(`assets/craft/map_crafting_${name.toLowerCase()}.png`);
 	}
 
 	function iconScale(createdAt: string) {
@@ -33,7 +35,7 @@
 	}
 </script>
 
-<details use:grungeBorder open>
+<details {@attach fromAction(grungeBorder)} open>
 	<summary>{char.name}</summary>
 	<article class="character">
 		<section>
@@ -45,9 +47,8 @@
 			<div class="sect-info">
 				<div class="info">{char.gender || '-'} {char.race || '-'}</div>
 				{#if char.crafting}
-					{@const crafting = char.crafting.filter((x): x is NonNullable<typeof x> => x != null)}
 					<ul class="info icons">
-						{#each crafting as craft}
+						{#each crafting as craft (craft.discipline)}
 							<li><img src={craftIcon(craft.discipline || 'unknown')} alt="craft.discipline" />{craft.discipline || '-'}: {craft.rating}</li>
 						{:else}
 							<li class="no-results">{$_('characters.no_crafting_professions')}</li>
@@ -60,7 +61,7 @@
 		</section>
 		<section>
 			<div class="sect-prof">
-				<img src={asset('/assets/Present_quaggan_icon.png')} alt="present" style:width={iconScale(char.created || new Date().toISOString())} />
+				<img src={asset('assets/Present_quaggan_icon.png')} alt="present" style:width={iconScale(char.created || new Date().toISOString())} />
 			</div>
 			<div class="sect-info">
 				<div class="counter">{$_('characters.years', { age: helperUtils.age(char.created || new Date().toISOString()) })}</div>
@@ -70,7 +71,7 @@
 		</section>
 		<section>
 			<div class="sect-prof">
-				<img src={asset('/assets/Grave_Finisher.png')} alt="gravestone" />
+				<img src={asset('assets/Grave_Finisher.png')} alt="gravestone" />
 			</div>
 			<div class="sect-info">
 				<div class="info">{$_('characters.died', { gender })}</div>

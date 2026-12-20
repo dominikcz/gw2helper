@@ -1,9 +1,10 @@
 <script lang="ts">
 
-	import Price from '$lib/components/currencies/price.svelte';
-	import helperUtils from '$lib/utils/helper-utils';
+	import Price from '#lib/components/currencies/price.svelte';
+	import helperUtils from '#lib/utils/helper-utils';
     import { dragHandle } from 'svelte-dnd-action';
-	import { t as _ } from '$lib/services/i18n';
+	import { fromAction } from 'svelte/attachments';
+	import { t as _ } from '#lib/services/i18n';
 	interface Props {
 		currency: {
 			id: number;
@@ -29,16 +30,16 @@
 	}
 </script>
 
-<div class="currency autotooltip" class:depreciated={currency.depreciated} title={getTitle(currency)} data-autotooltip-class="autotooltip-wide">
+<div class={['currency autotooltip', { depreciated: currency.depreciated }]} title={getTitle(currency)} data-autotooltip-class="autotooltip-wide">
 	<span>
-		<span class="handle" use:dragHandle aria-label={`drag-handle for ${currency.name}`}>&#8942;</span>
+		<span class="handle" {@attach fromAction(dragHandle)} aria-label={`drag-handle for ${currency.name}`}>&#8942;</span>
         <span class="currency-name autotooltip" title={getTitle(currency)}>{currency.name}</span>
     </span>
 	<div class="currency-value">
 		{#if currency.id == 1}
 			<Price value={currency.value} />
 		{:else}
-			<span class:karma={currency.id == 2} class:gems={currency.id == 4}>{formatValue(currency.value || 0)}</span>
+			<span class={{ karma: currency.id == 2, gems: currency.id == 4 }}>{formatValue(currency.value || 0)}</span>
 			<img
 				src={currency.icon}
 				alt={currency.name}

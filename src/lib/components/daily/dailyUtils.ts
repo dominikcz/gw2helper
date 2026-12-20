@@ -1,4 +1,4 @@
-import wxdates from '$lib/wxjs_dates';
+import wxdates from '#lib/wxjs_dates';
 
 export enum Period {
 	daily = 'daily',

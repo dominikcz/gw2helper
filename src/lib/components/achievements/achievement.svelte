@@ -1,13 +1,14 @@
 <script lang="ts">
-	import helperUtils from '$lib/utils/helper-utils';
+	import helperUtils from '#lib/utils/helper-utils';
 	import { asset, resolve } from '$app/paths';
 	import { dragHandle } from 'svelte-dnd-action';
-	import Wiki from '$lib/components/ui/wiki.svelte';
-	import { getQueryStringFlag } from '$lib/utils';
-	import { t as _ } from '$lib/services/i18n';
+	import { fromAction } from 'svelte/attachments';
+	import Wiki from '#lib/components/ui/wiki.svelte';
+	import { getQueryStringFlag } from '#lib/utils';
+	import { t as _ } from '#lib/services/i18n';
 	import AchievementRewards from './achievementRewards.svelte';
 	import { ACHIEVEMENT_LINKS } from './achievements';
-	import type { RewardsObj } from '$lib/types/achievements';
+	import type { RewardsObj } from '#lib/types/achievements';
 
 	type Tier = {
 		count: number;
@@ -82,11 +83,10 @@
 
 <div class="achiev {done ? 'done' : ''}">
 	{#if showDragHandle}
-		<span class="drag-handle" use:dragHandle aria-label={`drag-handle for ${name}`} title="Drag to reorder">⋮⋮</span>
+		<span class="drag-handle" {@attach fromAction(dragHandle)} aria-label={`drag-handle for ${name}`} title="Drag to reorder">⋮⋮</span>
 	{/if}
 	<div
-		class="head"
-		class:autotooltip={showTooltip}
+		class={['head', { autotooltip: showTooltip }]}
 		data-autotooltip-renderer={showTooltip ? 'achiev.progress' : undefined}
 		data-autotooltip-id={showTooltip ? id : undefined}
 		data-autotooltip-params={showTooltip ? JSON.stringify(bitsDone) : undefined}
@@ -103,7 +103,7 @@
 		{#if flags && flags.includes('Hidden')}
 			<img
 				class="icon"
-				src={asset('/assets/rewards/Achievements_Watch_List.png')}
+				src={asset('assets/rewards/Achievements_Watch_List.png')}
 				alt="hidden achievement"
 				title={$_('achievements.achievement_is_hidden')}
 			/>

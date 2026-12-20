@@ -1,8 +1,8 @@
 export const ssr = false;
 
 import type { PageLoad } from './$types';
-import type { AchievementBit } from '$lib/types/achievements';
-import type { AchievementLike, AchievementsData, CategoryLike } from '$lib/components/achievements/achievements';
+import type { AchievementBit } from '#lib/types/achievements';
+import type { AchievementLike, AchievementsData, CategoryLike } from '#lib/components/achievements/achievements';
 
 type AchievementsView = AchievementsData & { rewards_to_get: Map<string, number> };
 

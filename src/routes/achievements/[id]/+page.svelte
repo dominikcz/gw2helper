@@ -1,19 +1,19 @@
 <script lang="ts">
 	import { asset, resolve } from '$app/paths';
-	import apiService from '$lib/apiService';
-	import Achievement from '$lib/components/achievements/achievement.svelte';
-	import AchievementProgress from '$lib/components/achievements/achievementProgress.svelte';
-	import RewardRow from '$lib/components/achievements/rewardRow.svelte';
-	import Item from '$lib/components/items/item.svelte';
-	import Linkable from '$lib/components/ui/linkable.svelte';
-	import Price from '$lib/components/currencies/price.svelte';
-	import { t as _ } from '$lib/services/i18n';
-	import helperUtils from '$lib/utils/helper-utils';
+	import apiService from '#lib/apiService';
+	import Achievement from '#lib/components/achievements/achievement.svelte';
+	import AchievementProgress from '#lib/components/achievements/achievementProgress.svelte';
+	import RewardRow from '#lib/components/achievements/rewardRow.svelte';
+	import Item from '#lib/components/items/item.svelte';
+	import Linkable from '#lib/components/ui/linkable.svelte';
+	import Price from '#lib/components/currencies/price.svelte';
+	import { t as _ } from '#lib/services/i18n';
+	import helperUtils from '#lib/utils/helper-utils';
 	import { onMount } from 'svelte';
-	import todoList from '$lib/services/todoList.svelte';
-	import type { AchievementLike, CategoryLike } from '$lib/components/achievements/achievements';
-	import type { AchievementBit, MasteryReward, RewardsObj } from '$lib/types/achievements';
-	import type { ApiAchievementRewardDto } from '$lib/types/gw2-api';
+	import todoList from '#lib/services/todoList.svelte';
+	import type { AchievementLike, CategoryLike } from '#lib/components/achievements/achievements';
+	import type { AchievementBit, MasteryReward, RewardsObj } from '#lib/types/achievements';
+	import type { ApiAchievementRewardDto } from '#lib/types/gw2-api';
 
 	type AchievementWithBitsDone = AchievementLike & { bits_done?: number[] };
 	interface Props {
@@ -34,6 +34,35 @@
 	let rewardItems = $state<Array<{ id: number; name?: string; icon?: string; rarity?: string }>>([]);
 	let rewardTitles = $state<Array<{ id: number; name?: string }>>([]);
 	let enrichmentLoadSeq = 0;
+
+	const achiev = $derived(data.achievement as AchievementWithBitsDone);
+	const bits = $derived((achiev?.bits || []) as AchievementBit[]);
+	const bitsDone = $derived(achiev?.bits_done || []);
+	const current = $derived(Number(achiev?.current || 0));
+	const max = $derived(Number(achiev?.max || 0));
+	const pointsToGet = $derived(Number(achiev?.points_to_get || 0));
+	const tiers = $derived((achiev?.tiers || []) as Array<{ count: number; points?: number }>);
+	const rewards = $derived((achiev?.rewardsObj || {}) as RewardsObj);
+	const rewardsRaw = $derived((achiev?.rewards || []) as ApiAchievementRewardDto[]);
+	const prerequisites = $derived(data.prerequisites || []);
+	const rewardItemsMap = $derived(new Map((rewardItems || []).map((x) => [Number(x.id), x])));
+	const rewardTitlesMap = $derived(new Map((rewardTitles || []).map((x) => [Number(x.id), x])));
+	const titleRewards = $derived(rewardsRaw.filter((reward) => reward.type === 'Title' && reward.id != null));
+	const itemRewards = $derived(rewardsRaw.filter((reward) => reward.type === 'Item' && reward.id != null));
+	const coinRewards = $derived(rewardsRaw.filter((reward) => reward.type === 'Coins'));
+	const masteryRewards = $derived(rewardsRaw.filter((reward) => reward.type === 'Mastery'));
+	const hasRewardBreakdown = $derived(
+		String(achiev?.type || 'Default') === 'ItemSet' ||
+		titleRewards.length > 0 ||
+		itemRewards.length > 0 ||
+		coinRewards.length > 0 ||
+		masteryRewards.length > 0 ||
+		rewards.title ||
+		rewards.item ||
+		pointsToGet > 0 ||
+		Boolean(prerequisites.length)
+	);
+	const hasProgressSection = $derived(bits.length > 0);
 
 	onMount(() => {
 		void (async () => {
@@ -87,26 +116,34 @@
 		return current >= count;
 	}
 
+	function rewardItemFor(reward: ApiAchievementRewardDto) {
+		return rewardItemsMap.get(Number(reward.id || 0));
+	}
+
+	function rewardTitleFor(reward: ApiAchievementRewardDto) {
+		return rewardTitlesMap.get(Number(reward.id || 0));
+	}
+
 	function masteryIcon(region?: string) {
 		switch (region) {
 			case 'Tyria':
-				return asset('/assets/rewards/Mastery_point_Central_Tyria.png');
+				return asset('assets/rewards/Mastery_point_Central_Tyria.png');
 			case 'Maguuma':
-				return asset('/assets/rewards/Mastery_point_Heart_of_Thorns.png');
+				return asset('assets/rewards/Mastery_point_Heart_of_Thorns.png');
 			case 'Desert':
-				return asset('/assets/rewards/Mastery_point_Path_of_Fire.png');
+				return asset('assets/rewards/Mastery_point_Path_of_Fire.png');
 			case 'Tundra':
-				return asset('/assets/rewards/Mastery_point_Icebrood_Saga.png');
+				return asset('assets/rewards/Mastery_point_Icebrood_Saga.png');
 			case 'Jade':
-				return asset('/assets/rewards/Mastery_point_End_of_Dragons.png');
+				return asset('assets/rewards/Mastery_point_End_of_Dragons.png');
 			case 'Sky':
-				return asset('/assets/rewards/Mastery_point_Secrets_of_the_Obscure.png');
+				return asset('assets/rewards/Mastery_point_Secrets_of_the_Obscure.png');
 			case 'Wild':
-				return asset('/assets/rewards/Mastery_point_Janthir_Wilds.png');
+				return asset('assets/rewards/Mastery_point_Janthir_Wilds.png');
 			case 'Magic':
-				return asset('/assets/rewards/Mastery_point_Visions_of_Eternity.png');
+				return asset('assets/rewards/Mastery_point_Visions_of_Eternity.png');
 			default:
-				return asset('/assets/rewards/Achievements_Summary.png');
+				return asset('assets/rewards/Achievements_Summary.png');
 		}
 	}
 
@@ -136,7 +173,7 @@
 
 			<p>
 				<a class="back-link" href={resolve('/achievements/')}>
-					<img src={asset('/assets/Game_menu_return_icon.png')} alt="back" />
+					<img src={asset('assets/Game_menu_return_icon.png')} alt="back" />
 					<span>{$_('achievements.back_to_list')}</span>
 				</a>
 			</p>
@@ -145,33 +182,6 @@
 	<h1>{$_('achievements.achievements')}</h1>
 	<p class="no-results">{$_('achievements.details_not_found')}</p>
 {:else}
-	{@const achiev = data.achievement}
-	{@const bits = (achiev.bits || []) as AchievementBit[]}
-	{@const bitsDone = achiev.bits_done || []}
-	{@const current = Number(achiev.current || 0)}
-	{@const max = Number(achiev.max || 0)}
-	{@const pointsToGet = Number(achiev.points_to_get || 0)}
-	{@const tiers = (achiev.tiers || []) as Array<{ count: number; points?: number }>}
-	{@const rewards = (achiev.rewardsObj || {}) as RewardsObj}
-	{@const rewardsRaw = (achiev.rewards || []) as ApiAchievementRewardDto[]}
-	{@const prerequisites = data.prerequisites || []}
-	{@const rewardItemsMap = new Map((rewardItems || []).map((x) => [Number(x.id), x]))}
-	{@const rewardTitlesMap = new Map((rewardTitles || []).map((x) => [Number(x.id), x]))}
-	{@const titleRewards = rewardsRaw.filter((r) => r.type === 'Title' && r.id != null)}
-	{@const itemRewards = rewardsRaw.filter((r) => r.type === 'Item' && r.id != null)}
-	{@const coinRewards = rewardsRaw.filter((r) => r.type === 'Coins')}
-	{@const masteryRewards = rewardsRaw.filter((r) => r.type === 'Mastery')}
-	{@const hasRewardBreakdown =
-		String(achiev.type || 'Default') === 'ItemSet' ||
-		titleRewards.length > 0 ||
-		itemRewards.length > 0 ||
-		coinRewards.length > 0 ||
-		masteryRewards.length > 0 ||
-		rewards.title ||
-		rewards.item ||
-		pointsToGet > 0 ||
-		Boolean(prerequisites.length)}
-	{@const hasProgressSection = bits.length > 0}
 	<section class="achiev-details-page">
 		<div class="page-head">
 			{#if data.category?.name}
@@ -207,51 +217,47 @@
 					<h3>{$_('achievements.rewards_breakdown')}</h3>
 					<ul class="reward-list">
 						{#if String(achiev.type || 'Default') === 'ItemSet'}
-							<RewardRow icon={asset('/assets/rewards/Talk_collection_option.png')} alt="collection">
+							<RewardRow icon={asset('assets/rewards/Talk_collection_option.png')} alt="collection">
 								<span>{$_('achievements.achievement_is_collection')}</span>
 							</RewardRow>
 						{/if}
 
 						{#if titleRewards.length}
 							{#each titleRewards as reward, idx (`title-${reward.id ?? idx}-${idx}`)}
-								{@const titleId = Number(reward.id || 0)}
-								{@const title = rewardTitlesMap.get(titleId)}
-								<RewardRow icon={asset('/assets/rewards/Title_icon.png')} alt="title">
+								<RewardRow icon={asset('assets/rewards/Title_icon.png')} alt="title">
 									<span>{$_('achievements.achievement_is_title')}</span>
-									{#if title?.name}
-										<Linkable link={helperUtils.wikiLink(title.name)} rel="noopener noreferrer">{title.name}</Linkable>
+									{#if rewardTitleFor(reward)?.name}
+										<Linkable link={helperUtils.wikiLink(rewardTitleFor(reward)?.name || '')} rel="noopener noreferrer">{rewardTitleFor(reward)?.name}</Linkable>
 									{:else}
 										<span>{$_('achievements.reward_title_with_id', { id: reward.id })}</span>
 									{/if}
 								</RewardRow>
 							{/each}
 						{:else if rewards.title}
-							<RewardRow icon={asset('/assets/rewards/Title_icon.png')} alt="title">
+							<RewardRow icon={asset('assets/rewards/Title_icon.png')} alt="title">
 								<span>{$_('achievements.achievement_is_title')}</span>
 							</RewardRow>
 						{/if}
 
 						{#if itemRewards.length}
-							<RewardRow className="reward-row-items" icon={asset('/assets/rewards/Achievement_Chest_interface_icon.png')} alt="item">
+							<RewardRow className="reward-row-items" icon={asset('assets/rewards/Achievement_Chest_interface_icon.png')} alt="item">
 								<div class="reward-items-content">
 									<span>{$_('achievements.achievement_is_item')}</span>
 									<ul class="reward-items-list">
 										{#each itemRewards as reward, idx (`item-${reward.id ?? idx}-${idx}`)}
-											{@const itemId = Number(reward.id || 0)}
-											{@const item = rewardItemsMap.get(itemId)}
 											<li class="reward-item-entry">
 												<div class="reward-item-preview">
 													<Item
 														item={{
-															id: itemId,
-															name: item?.name,
-															icon: item?.icon,
-															rarity: item?.rarity,
+															id: Number(reward.id || 0),
+															name: rewardItemFor(reward)?.name,
+															icon: rewardItemFor(reward)?.icon,
+															rarity: rewardItemFor(reward)?.rarity,
 															count: reward.count || 1,
 														}}
 													/>
-													<Linkable link={helperUtils.wikiLink(item?.name || `item ${itemId}`)} rel="noopener noreferrer">
-														{item?.name || $_('achievements.reward_item_with_id', { id: reward.id, count: reward.count || 1 })}
+													<Linkable link={helperUtils.wikiLink(rewardItemFor(reward)?.name || `item ${Number(reward.id || 0)}`)} rel="noopener noreferrer">
+														{rewardItemFor(reward)?.name || $_('achievements.reward_item_with_id', { id: reward.id, count: reward.count || 1 })}
 													</Linkable>
 												</div>
 											</li>
@@ -260,20 +266,20 @@
 								</div>
 							</RewardRow>
 						{:else if rewards.item}
-							<RewardRow icon={asset('/assets/rewards/Achievement_Chest_interface_icon.png')} alt="item">
+							<RewardRow icon={asset('assets/rewards/Achievement_Chest_interface_icon.png')} alt="item">
 								<span>{$_('achievements.achievement_is_item')}</span>
 							</RewardRow>
 						{/if}
 
 						{#if coinRewards.length}
 							{#each coinRewards as reward, idx (`coins-${idx}`)}
-								<RewardRow icon={asset('/assets/rewards/Gold_coin_highres.png')} alt="coins">
+								<RewardRow icon={asset('assets/rewards/Gold_coin_highres.png')} alt="coins">
 									<span>{$_('achievements.giving_gold')}</span>
 									<Price value={reward.count || 0} />
 								</RewardRow>
 							{/each}
 						{:else if rewards.coins?.length}
-							<RewardRow icon={asset('/assets/rewards/Gold_coin_highres.png')} alt="coins">
+							<RewardRow icon={asset('assets/rewards/Gold_coin_highres.png')} alt="coins">
 								<span>{$_('achievements.giving_gold')}</span>
 								<Price value={rewards.coins[0].count} />
 							</RewardRow>
@@ -287,55 +293,55 @@
 							{/each}
 						{:else}
 							{#if rewards.mastery?.find((x: MasteryReward) => x.region == 'Tyria')}
-								<RewardRow icon={asset('/assets/rewards/Mastery_point_Central_Tyria.png')} alt="mastery Tyria">
+								<RewardRow icon={asset('assets/rewards/Mastery_point_Central_Tyria.png')} alt="mastery Tyria">
 									<span>{$_('achievements.achievement_is_mastery_tyria')}</span>
 								</RewardRow>
 							{/if}
 							{#if rewards.mastery?.find((x: MasteryReward) => x.region == 'Maguuma')}
-								<RewardRow icon={asset('/assets/rewards/Mastery_point_Heart_of_Thorns.png')} alt="mastery HoT">
+								<RewardRow icon={asset('assets/rewards/Mastery_point_Heart_of_Thorns.png')} alt="mastery HoT">
 									<span>{$_('achievements.achievement_is_mastery_hot')}</span>
 								</RewardRow>
 							{/if}
 							{#if rewards.mastery?.find((x: MasteryReward) => x.region == 'Desert')}
-								<RewardRow icon={asset('/assets/rewards/Mastery_point_Path_of_Fire.png')} alt="mastery PoF">
+								<RewardRow icon={asset('assets/rewards/Mastery_point_Path_of_Fire.png')} alt="mastery PoF">
 									<span>{$_('achievements.achievement_is_mastery_pof')}</span>
 								</RewardRow>
 							{/if}
 							{#if rewards.mastery?.find((x: MasteryReward) => x.region == 'Tundra')}
-								<RewardRow icon={asset('/assets/rewards/Mastery_point_Icebrood_Saga.png')} alt="mastery Icebrood">
+								<RewardRow icon={asset('assets/rewards/Mastery_point_Icebrood_Saga.png')} alt="mastery Icebrood">
 									<span>{$_('achievements.achievement_is_mastery_ice')}</span>
 								</RewardRow>
 							{/if}
 							{#if rewards.mastery?.find((x: MasteryReward) => x.region == 'Jade')}
-								<RewardRow icon={asset('/assets/rewards/Mastery_point_End_of_Dragons.png')} alt="mastery EoD">
+								<RewardRow icon={asset('assets/rewards/Mastery_point_End_of_Dragons.png')} alt="mastery EoD">
 									<span>{$_('achievements.achievement_is_mastery_eod')}</span>
 								</RewardRow>
 							{/if}
 							{#if rewards.mastery?.find((x: MasteryReward) => x.region == 'Sky')}
-								<RewardRow icon={asset('/assets/rewards/Mastery_point_Secrets_of_the_Obscure.png')} alt="mastery SotO">
+								<RewardRow icon={asset('assets/rewards/Mastery_point_Secrets_of_the_Obscure.png')} alt="mastery SotO">
 									<span>{$_('achievements.achievement_is_mastery_soto')}</span>
 								</RewardRow>
 							{/if}
 							{#if rewards.mastery?.find((x: MasteryReward) => x.region == 'Wild' || x.region == 'Unknown')}
-								<RewardRow icon={asset('/assets/rewards/Mastery_point_Janthir_Wilds.png')} alt="mastery JW">
+								<RewardRow icon={asset('assets/rewards/Mastery_point_Janthir_Wilds.png')} alt="mastery JW">
 									<span>{$_('achievements.achievement_is_mastery_jw')}</span>
 								</RewardRow>
 							{/if}
 							{#if rewards.mastery?.find((x: MasteryReward) => x.region == 'Magic')}
-								<RewardRow icon={asset('/assets/rewards/Mastery_point_Visions_of_Eternity.png')} alt="mastery VoE">
+								<RewardRow icon={asset('assets/rewards/Mastery_point_Visions_of_Eternity.png')} alt="mastery VoE">
 									<span>{$_('achievements.achievement_is_mastery_voe')}</span>
 								</RewardRow>
 							{/if}
 						{/if}
 
 						{#if pointsToGet > 0}
-							<RewardRow className="ap-left" icon={asset('/assets/rewards/AP.png')} alt="AP">
+							<RewardRow className="ap-left" icon={asset('assets/rewards/AP.png')} alt="AP">
 								<span>{$_('achievements.achievement_can_get', { pointsToGet })}</span>
 							</RewardRow>
 						{/if}
 
 						{#if max}
-							<RewardRow icon={asset('/assets/rewards/Achievements_Summary.png')} alt="progress">
+							<RewardRow icon={asset('assets/rewards/Achievements_Summary.png')} alt="progress">
 								<span>{$_('achievements.exact_progress', { current: Math.min(current, max), max })}</span>
 							</RewardRow>
 						{/if}
@@ -347,7 +353,7 @@
 							{#each prerequisites as req, idx (`prereq-${req.id}-${idx}`)}
 								<li class="prerequisite-item">
 									<img
-										src={asset(req.done ? '/assets/rewards/map_heart_full.png' : '/assets/rewards/map_heart_empty.png')}
+										src={asset(req.done ? 'assets/rewards/map_heart_full.png' : 'assets/rewards/map_heart_empty.png')}
 										alt={req.done ? 'completed prerequisite' : 'not completed prerequisite'}
 									/>
 									<a href={resolve(`/achievements/${req.id}/`)}>
@@ -383,13 +389,13 @@
 					<h3>{$_('achievements.tier_progress')}</h3>
 					<ul class="tiers">
 						{#each tiers as tier, idx (tier.count + '-' + idx)}
-							<li class:done={tierDone(current, Number(tier.count || 0))}>
+							<li class={{ done: tierDone(current, Number(tier.count || 0)) }}>
 								<span>{$_('achievements.tier_target', { count: tier.count })}</span>
 								{#if tier.points}
 									<ul>
 										<li class="reward-row ap-left">
 											<span>+{tier.points}</span>
-											<img src={asset('/assets/rewards/AP.png')} alt="AP" />
+											<img src={asset('assets/rewards/AP.png')} alt="AP" />
 										</li>
 									</ul>
 								{/if}

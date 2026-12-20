@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { asset } from '$app/paths';
-	import helperUtils from '$lib/utils/helper-utils';
-	import { getQueryStringFlag } from '$lib/utils';
-	import type { ItemBaseData } from '$lib/types/items';
+	import helperUtils from '#lib/utils/helper-utils';
+	import { getQueryStringFlag } from '#lib/utils';
+	import type { ItemBaseData } from '#lib/types/items';
 	interface Props {
 		item: ItemBaseData;
 		/** Override the icon link. undefined = auto wiki link, null/'' = no link */
@@ -39,13 +39,13 @@
 			{#if linkHref}
 				<a href={linkHref} target="_blank">
 					{#if item.icon}
-						<img alt={item.name} src={item.icon} class:locked={item.locked} loading="lazy" decoding="async" fetchpriority="low" />
+						<img alt={item.name} src={item.icon} class={{ locked: item.locked }} loading="lazy" decoding="async" fetchpriority="low" />
 					{:else}
 						<span class="icon-placeholder"></span>
 					{/if}
 				</a>
 			{:else if item.icon}
-				<img alt={item.name} src={item.icon} class:locked={item.locked} loading="lazy" decoding="async" fetchpriority="low" class="no-link" />
+				<img alt={item.name} src={item.icon} class={['no-link', { locked: item.locked }]} loading="lazy" decoding="async" fetchpriority="low" />
 			{:else}
 				<span class="icon-placeholder"></span>
 			{/if}
@@ -53,11 +53,11 @@
 		{#if showApiLinks}<figcaption class="api-link"><a href={helperUtils.apiItemLink(item.id)} target="_blank">api</a></figcaption>{/if}
 	{:else if showApiLinks}
 		<a href={helperUtils.apiItemLink(item.id)} target="_blank">
-			<img alt="invalid id: {item.id}" src={asset('/assets/Talk_question_mark_option.png')} />
+			<img alt="invalid id: {item.id}" src={asset('assets/Talk_question_mark_option.png')} />
 		</a>
 		<figcaption class="api-link"><a href={helperUtils.apiItemLink(item.id)} target="_blank">api</a></figcaption>
 	{:else}
-		<img alt="invalid id: {item.id}" src={asset('/assets/Talk_question_mark_option.png')} class="no-link" />
+		<img alt="invalid id: {item.id}" src={asset('assets/Talk_question_mark_option.png')} class="no-link" />
 		<figcaption class="id-label">id: {item.id}</figcaption>
 	{/if}
 	{#if (item.count ?? 0) > 1}<figcaption>{formatCount(item.count ?? 0)}</figcaption>{/if}

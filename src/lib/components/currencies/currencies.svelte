@@ -1,10 +1,12 @@
 <script lang="ts">
-	import { autotooltip } from '$lib/actions/autotooltip';
+	import { autotooltip } from '#lib/actions/autotooltip';
 	import { dragHandleZone } from 'svelte-dnd-action';
+	import type { DndZoneAttributes } from 'svelte-dnd-action';
 	import { flip } from 'svelte/animate';
-	import helperUtils from '$lib/utils/helper-utils';
+	import { fromAction } from 'svelte/attachments';
+	import helperUtils from '#lib/utils/helper-utils';
 	import Currency from './currency.svelte';
-	import type { WalletCurrency } from '$lib/types/gw2-api';
+	import type { WalletCurrency } from '#lib/types/gw2-api';
 
 	interface Props {
 		items?: WalletCurrency[];
@@ -22,9 +24,14 @@
 			order,
 		});
 	}
+
+	const dndEvents: DndZoneAttributes<WalletCurrency> = {
+		onconsider: handleSort,
+		onfinalize: handleSort,
+	};
 </script>
 
-<section class="wallet autotooltip" use:autotooltip use:dragHandleZone={{ items, flipDurationMs }} onconsider={handleSort} onfinalize={handleSort}>
+<section class="wallet autotooltip" {@attach fromAction(autotooltip, () => undefined)} {@attach fromAction(dragHandleZone, () => ({ items, flipDurationMs }))} {...dndEvents}>
 	{#each items as currency (currency.id)}
 		<a href={helperUtils.wikiLink(currency.name)} target="_blank" class="autotooltip" animate:flip={{ duration: flipDurationMs }}>
 			<Currency {currency} />

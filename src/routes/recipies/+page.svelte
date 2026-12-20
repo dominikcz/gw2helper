@@ -1,9 +1,9 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { resolve } from '$app/paths';
-	import { page } from '$app/stores';
+	import { page } from '$app/state';
 	import { goto } from '$app/navigation';
-	import ItemLabel from '$lib/components/items/itemLabel.svelte';
+	import ItemLabel from '#lib/components/items/itemLabel.svelte';
 
 	interface Item {
 		id: number;
@@ -59,7 +59,7 @@
 
 	// Sync state from URL search params (restores filters on back-navigation)
 	$effect(() => {
-		const params = $page.url.searchParams;
+		const params = page.url.searchParams;
 		query = params.get('q') ?? '';
 		rarity = params.get('rarity') ?? '';
 		itemType = params.get('type') ?? '';
@@ -71,7 +71,7 @@
 		if (rarity) params.set('rarity', rarity);
 		if (itemType) params.set('type', itemType);
 		const search = params.toString();
-		goto('?' + search, { replaceState: true, keepFocus: true, noScroll: true });
+		goto('?' + search, { replace: true, reset: false });
 	}
 
 	async function fetchItems() {
@@ -163,7 +163,7 @@
 				{:else}
 					<span class="badge-placeholder" aria-hidden="true"></span>
 				{/if}
-				<a href={resolve(`/recipies/${item.id}`) + ($page.url.search ? `?back=${encodeURIComponent($page.url.search)}` : '')} class="btn" class:btn-edit={item.hasRecipe} class:btn-create={!item.hasRecipe}>{item.hasRecipe ? 'Edit' : 'Create'}</a>
+				<a href={resolve(`/recipies/${item.id}`) + (page.url.search ? `?back=${encodeURIComponent(page.url.search)}` : '')} class={['btn', { 'btn-edit': item.hasRecipe, 'btn-create': !item.hasRecipe }]}>{item.hasRecipe ? 'Edit' : 'Create'}</a>
 			</div>
 			<span class="row-sep"></span>
 		{/each}

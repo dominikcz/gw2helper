@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { render } from '@testing-library/svelte';
-import SearchInput from '$lib/components/search/searchInput.svelte';
+import SearchInput from '#lib/components/search/searchInput.svelte';
 
 describe('search', () => {
 	describe('searchInput', () => {
@@ -40,7 +40,7 @@ describe('search', () => {
 
 	describe('searchHelp', () => {
 		it('loads module', async () => {
-			const mod = await import('$lib/components/search/searchHelp.svelte');
+			const mod = await import('#lib/components/search/searchHelp.svelte');
 			expect(mod.default).toBeTruthy();
 		});
 	});

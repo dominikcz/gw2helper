@@ -1,9 +1,10 @@
 <script lang="ts">
-	import { autotooltip } from '$lib/actions/autotooltip';
+	import { autotooltip } from '#lib/actions/autotooltip';
 	import { dragHandleZone } from 'svelte-dnd-action';
 	import { flip } from 'svelte/animate';
-	import Achievement from '$lib/components/achievements/achievement.svelte';
-	import { t as _ } from '$lib/services/i18n';
+	import Achievement from '#lib/components/achievements/achievement.svelte';
+	import { t as _ } from '#lib/services/i18n';
+	import { fromAction } from 'svelte/attachments';
 	import { achievProgressRenderer } from './achievRenderers';
 	import type { AchievementLike } from './achievements';
 
@@ -45,7 +46,7 @@
 
 </script>
 
-<div class="achiev-list" use:autotooltip={tooltipOptions} use:dragHandleZone={{ items, flipDurationMs }} onconsider={handleConsider} onfinalize={handleFinalize}>
+<div class="achiev-list" {@attach fromAction(autotooltip, () => tooltipOptions)} {@attach fromAction(dragHandleZone, () => ({ items, flipDurationMs }))} onconsider={handleConsider} onfinalize={handleFinalize}>
 	{#each items as achiev (achiev.id)}
 		<div class="achiev-item" animate:flip={{ duration: flipDurationMs }}>
 			<Achievement

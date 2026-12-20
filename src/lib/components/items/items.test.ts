@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import { render } from '@testing-library/svelte';
-import Item from '$lib/components/items/item.svelte';
-import Legendary from '$lib/components/items/legendary.svelte';
-import ItemTooltip from '$lib/components/items/itemTooltip.svelte';
-import { TEST_ICON } from '$lib/test-assets';
+import Item from '#lib/components/items/item.svelte';
+import Legendary from '#lib/components/items/legendary.svelte';
+import ItemTooltip from '#lib/components/items/itemTooltip.svelte';
+import { TEST_ICON } from '#lib/test-assets';
 
 describe('items', () => {
 	describe('item', () => {
@@ -136,7 +136,7 @@ describe('items', () => {
 
 	describe('itemsList', () => {
 		it('loads module', async () => {
-			const mod = await import('$lib/components/items/itemsList.svelte');
+			const mod = await import('#lib/components/items/itemsList.svelte');
 			expect(mod.default).toBeTruthy();
 		});
 	});

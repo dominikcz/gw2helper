@@ -1,10 +1,10 @@
 <script lang="ts">
-	import Awaiter from '$lib/components/ui/awaiter.svelte';
-	import { t as _ } from '$lib/services/i18n';
-	import Legendary from '$lib/components/items/legendary.svelte';
-	import CollapsibleSection from '$lib/components/ui/collapsibleSection.svelte';
-	import { itemTooltipRenderer } from '$lib/components/items/itemTooltipRenderer';
-	import Progress from '$lib/components/progress/progress.svelte';
+	import Awaiter from '#lib/components/ui/awaiter.svelte';
+	import { t as _ } from '#lib/services/i18n';
+	import Legendary from '#lib/components/items/legendary.svelte';
+	import CollapsibleSection from '#lib/components/ui/collapsibleSection.svelte';
+	import { itemTooltipRenderer } from '#lib/components/items/itemTooltipRenderer';
+	import Progress from '#lib/components/progress/progress.svelte';
 	import {
 		minReqWeapons,
 		done,
@@ -12,9 +12,9 @@
 		completionTrinkets,
 		completionUpgrades,
 		completionWeapons,
-	} from '$lib/components/items/legendary-utils';
+	} from '#lib/components/items/legendary-utils';
 	import type { PageData } from './$types';
-	import type { LegendariesData, LegendaryItemSummary } from '$lib/types/gw2-api';
+	import type { LegendariesData, LegendaryItemSummary } from '#lib/types/gw2-api';
 
 	interface Props {
 		data: PageData;
@@ -38,7 +38,7 @@
 <h3>{$_('legendary.armor')}</h3>
 
 {#snippet unlocksList(caption: string, items: LegendaryItemSummary[], minReq = 1, restricted = false)}
-	<div class="equip" class:done={done(items, minReq)} class:restricted>
+	<div class={{ equip: true, done: done(items, minReq), restricted }}>
 		<h4>{caption}</h4>
 		<div class="unlocks">
 			{#each items as item (item.id)}
@@ -49,7 +49,6 @@
 {/snippet}
 
 {#snippet unlockGroup(armorTypeKey: 'light' | 'medium' | 'heavy', weightData: ArmorGroup)}
-	{@const progressArmor = completionArmor(weightData)}
 	<CollapsibleSection
 		summary={$_('legendary.armor_type.' + armorTypeKey)}
 		className=""
@@ -59,7 +58,7 @@
 	>
 		{#snippet summaryExtra()}
 			<div class="info">
-				<Progress value={progressArmor} max={armorPiecesCount} label={`${progressArmor} / ${armorPiecesCount}`} />
+				<Progress value={completionArmor(weightData)} max={armorPiecesCount} label={`${completionArmor(weightData)} / ${armorPiecesCount}`} />
 			</div>
 		{/snippet}
 		<article>
@@ -76,8 +75,6 @@
 
 <Awaiter promise={data.legendaries as Promise<LegendariesData> | LegendariesData}>
 	{#snippet children(result: LegendariesData)}
-		{@const progressTrinkets = completionTrinkets(result)}
-		{@const progressUpgrades = completionUpgrades(result)}
 		{@render unlockGroup('light', result.armor.Light)}
 		{@render unlockGroup('medium', result.armor.Medium)}
 		{@render unlockGroup('heavy', result.armor.Heavy)}
@@ -85,7 +82,7 @@
 		<CollapsibleSection summary={$_('legendary.trinkets')} tooltip={true} stickyTooltip={true} tooltipOptions={tooltipOptions}>
 			{#snippet summaryExtra()}
 				<div class="info">
-					<Progress value={progressTrinkets} max={5} label={`${progressTrinkets} / 5`} />
+					<Progress value={completionTrinkets(result)} max={5} label={`${completionTrinkets(result)} / 5`} />
 				</div>
 			{/snippet}
 			<article>
@@ -99,7 +96,7 @@
 		<CollapsibleSection summary={$_('legendary.upgrades')} tooltip={true} stickyTooltip={true} tooltipOptions={tooltipOptions}>
 			{#snippet summaryExtra()}
 				<div class="info">
-					<Progress value={progressUpgrades} max={3} label={`${progressUpgrades} / 3`} />
+					<Progress value={completionUpgrades(result)} max={3} label={`${completionUpgrades(result)} / 3`} />
 				</div>
 			{/snippet}
 			<article>
@@ -108,15 +105,14 @@
 		</CollapsibleSection>
 
 		<h3>{$_('legendary.weapons')}</h3>
-		{@const progressWeapons = completionWeapons(result.weapons)}
 		<CollapsibleSection summary={$_('legendary.weapons')} tooltip={true} stickyTooltip={true} tooltipOptions={tooltipOptions}>
 			{#snippet summaryExtra()}
 				<div class="info">
-					<Progress value={progressWeapons} max={24} label={`${progressWeapons} / 24`} />
+					<Progress value={completionWeapons(result.weapons)} max={24} label={`${completionWeapons(result.weapons)} / 24`} />
 				</div>
 			{/snippet}
 			<article>
-				{#each Object.keys(minReqWeapons) as x}
+				{#each Object.keys(minReqWeapons) as x (x)}
 					{@render unlocksList(x, result.weapons[x], minReqWeapons[x])}
 				{/each}
 			</article>
